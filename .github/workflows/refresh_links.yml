@@ -1,0 +1,51 @@
+name: Refresh links (روابط مدبلجة جديدة)
+
+on:
+  workflow_dispatch:
+    inputs:
+      series:
+        description: 'أسماء المسلسلات مفصولة بفاصلة'
+        required: false
+        default: 'الوريث,الوصال'
+
+concurrency:
+  group: shoof-refresh
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: 📥 Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: 🐍 Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: 'pip'
+
+      - name: 📦 Install deps
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: 🔎 Search sources
+        env:
+          SERIES: ${{ inputs.series }}
+        run: python tools/refresh_links.py "$SERIES"
+
+      - name: 📄 Commit report
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email 'github-actions[bot]@users.noreply.github.com'
+          git add -f data/refresh_report.json
+          git commit -q -m "refresh links report $(date -u +%FT%TZ)" || true
+          git pull -q --rebase origin main || true
+          git push -q origin HEAD:main || true
