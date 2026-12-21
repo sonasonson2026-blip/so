@@ -2148,34 +2148,37 @@
       }
     },
     "v.vidsp.net": {
-      "download": [],
+      "download": [
+        "ytdlp"
+      ],
       "extract": [
         "html_m3u8",
         "vidsp_player"
       ],
-      "extract_updated": "2026-12-21T16:52:21Z",
+      "extract_updated": "2026-12-21T17:07:23Z",
       "impersonation": "safari17_0",
-      "kind": "m3u8",
-      "last_ok": "2026-12-21T15:01:16Z",
+      "kind": "ytdlp",
+      "last_ok": "2026-12-21T17:17:09Z",
       "result": {
-        "fail": 180,
-        "ok": 1066
+        "fail": 183,
+        "ok": 1067
       },
       "stats": {
         "curl_segments": {
           "avg_sec": 0.0,
-          "fail": 92,
+          "fail": 93,
           "ok": 0
         },
         "ffmpeg": {
           "avg_sec": 0.0,
-          "fail": 92,
+          "fail": 93,
           "ok": 0
         },
         "ytdlp": {
-          "avg_sec": 0.0,
-          "fail": 247,
-          "ok": 0
+          "avg_sec": 525.95,
+          "fail": 251,
+          "last_ok": "2026-12-21T17:17:09Z",
+          "ok": 1
         }
       }
     },
@@ -2402,13 +2405,13 @@
       "kind": "ytdlp",
       "last_ok": "2026-10-15T19:55:47Z",
       "result": {
-        "fail": 27,
+        "fail": 28,
         "ok": 1
       },
       "stats": {
         "ytdlp": {
           "avg_sec": 1.14,
-          "fail": 27,
+          "fail": 28,
           "last_ok": "2026-10-15T19:55:47Z",
           "ok": 1
         }
@@ -3153,6 +3156,6 @@
       }
     }
   },
-  "updated": "2026-12-21T17:05:04Z",
+  "updated": "2026-12-21T17:21:39Z",
   "version": 1
 }
