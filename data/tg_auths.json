@@ -1,0 +1,38 @@
+{
+  "when": "2026-11-11T19:22:52Z",
+  "total": 7,
+  "killed": [],
+  "others": [
+    {
+      "system": "Linux 6.18.55+",
+      "country": "Groningen, The Netherlands",
+      "device": "CPython 3.13.15",
+      "active": "1794424650",
+      "current": true
+    },
+    {
+      "system": "",
+      "country": "Giza, Egypt",
+      "device": "Chrome 155",
+      "active": "1794422624",
+      "current": false
+    },
+    {
+      "system": "16 (36)",
+      "country": "Giza, Egypt",
+      "device": "Redmi Redmi 15",
+      "active": "1794422439",
+      "current": false
+    },
+    {
+      "system": "Linux 6.18.55+",
+      "country": "Taipei, Taiwan",
+      "device": "CPython 3.13.18",
+      "active": "1794328583",
+      "current": false
+    },
+    "SKIP(Telegram says: [406 FRESH_RESET_) Linux 6.18.15+deb13-",
+    "SKIP(Telegram says: [406 FRESH_RESET_) Linux 6.18.15+deb13-",
+    "SKIP(Telegram says: [406 FRESH_RESET_) Linux 6.18.12+deb13-"
+  ]
+}

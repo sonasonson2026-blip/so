@@ -1,0 +1,80 @@
+{
+  "ok": true,
+  "block_publish": false,
+  "checks": {
+    "secrets": {
+      "ok": true
+    },
+    "telegram": {
+      "ok": true,
+      "user": "Sona"
+    },
+    "sources": {
+      "ok": true,
+      "detail": {
+        "u3seq": {
+          "ok": true,
+          "ms": 104,
+          "error": ""
+        },
+        "yam": {
+          "ok": true,
+          "ms": 348,
+          "error": ""
+        },
+        "egybest": {
+          "ok": true,
+          "ms": 768,
+          "error": ""
+        }
+      },
+      "disabled": []
+    },
+    "disk": {
+      "ok": true,
+      "free_gb": 85.2
+    },
+    "queue": {
+      "ok": true,
+      "total": 230,
+      "pending": 230,
+      "updated_at": "2026-10-18T14:29:23.799833+00:00"
+    }
+  },
+  "source_health": {
+    "sources": {
+      "u3seq": {
+        "last_at": "2026-10-18T14:55:27.641097+00:00",
+        "last_ms": 103.6,
+        "ok": true,
+        "fails": 0,
+        "ok_count": 87,
+        "items": 0,
+        "last_error": ""
+      },
+      "yam": {
+        "last_at": "2026-10-18T14:55:27.989197+00:00",
+        "last_ms": 347.7,
+        "ok": true,
+        "fails": 0,
+        "ok_count": 87,
+        "items": 0,
+        "last_error": ""
+      },
+      "egybest": {
+        "last_at": "2026-10-18T14:55:28.757677+00:00",
+        "last_ms": 768.0,
+        "ok": true,
+        "fails": 0,
+        "ok_count": 87,
+        "items": 0,
+        "last_error": ""
+      }
+    },
+    "disabled": [],
+    "threshold": 3,
+    "cooldown_min": 180.0,
+    "updated_at": "2026-10-18T14:55:28.757689+00:00"
+  },
+  "updated_at": "2026-10-18T14:55:28.759580+00:00"
+}

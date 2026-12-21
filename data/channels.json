@@ -1,0 +1,44 @@
+{
+ "channels": [
+  {
+   "id": -5285565461,
+   "title": "Pro",
+   "username": null,
+   "type": "chattype.group",
+   "msgs_hint": 0,
+   "messages": 15
+  },
+  {
+   "id": -1001531492509,
+   "title": "TrueCallerBot",
+   "username": "TrucallerBot",
+   "type": "chattype.channel",
+   "msgs_hint": 0,
+   "messages": 109
+  },
+  {
+   "id": -1003538733863,
+   "title": "ShoofCima",
+   "username": "shoofcima",
+   "type": "chattype.channel",
+   "msgs_hint": 0,
+   "messages": 1762
+  },
+  {
+   "id": -1004406791101,
+   "title": "soo_storage",
+   "username": null,
+   "type": "chattype.channel",
+   "msgs_hint": 0,
+   "messages": 1
+  },
+  {
+   "id": -1002135176428,
+   "title": "ShoofFilm",
+   "username": "shoofFilm",
+   "type": "chattype.channel",
+   "msgs_hint": 0,
+   "messages": 995
+  }
+ ]
+}

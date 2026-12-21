@@ -1,0 +1,5 @@
+{
+  "limit": 300,
+  "allow_delete": false,
+  "_note": "تصحيح حيّ لتعليقات القناة + حذف الحلقات المدرجة في data/blocklist.json"
+}

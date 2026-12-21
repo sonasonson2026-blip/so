@@ -1,0 +1,22 @@
+{
+  "dropped": [
+    {
+      "name": "احتمال حب",
+      "num": 116,
+      "url": "https://laroza-tv.xyz/video.php?vid=5b94f6914",
+      "urls": [
+        "https://laroza-tv.xyz/video.php?vid=5b94f6914"
+      ],
+      "poster": "https://laroza-tv.xyz/uploads/thumbs/6c0f1dca3-1.jpg?thumbv=6a36f25d-d2f5",
+      "category": "مسلسلات تركية مدبلجة",
+      "source": "larooza",
+      "status": "failed",
+      "added_at": "2026-11-30T11:01:20.810349+00:00",
+      "num_verified": true,
+      "error": "download_failed",
+      "last_try": "2026-11-30T17:31:42.699384+00:00"
+    }
+  ],
+  "reason": "source DNS laroza-tv.xyz persistent; work moved to skipped",
+  "at": "2026-11-30T18:33:04.400720+00:00"
+}

@@ -1,0 +1,797 @@
+{
+ "reason": "Verified with Telegram MTProto: no message in either channel carries the catalog file_id media_id; source URL unreachable. Removed from catalog only, no Telegram message deleted.",
+ "removed": [
+  {
+   "series": "حياتي الرائعة",
+   "episode": 84,
+   "mid": 1314,
+   "ch": "shoofcima",
+   "size": 40682263,
+   "file_id": "BAACAgQAAyEGAATS7MsnAAIFJGrRNM5g_FWumkfj-LaIUsbKTSW9AALEHwAD-llR-a00UM5vgKEeBA"
+  },
+  {
+   "series": "حياتي الرائعة",
+   "episode": 85,
+   "mid": 1315,
+   "ch": "shoofcima",
+   "size": 35158508,
+   "file_id": "BAACAgQAAyEGAATS7MsnAAIFJWrRNM4aAAFZDtDt6WOQiKj8Cg0-FQACzR8AA_pZUVvq4zV8HTs-HgQ"
+  },
+  {
+   "series": "حياتي الرائعة",
+   "episode": 92,
+   "mid": 1322,
+   "ch": "shoofcima",
+   "size": 41956962,
+   "file_id": "BAACAgQAAyEGAATS7MsnAAIFLGrRNM5U-2n8rFa72L182FCt0ljFAAKFIAAD-mFRZqCFU8KlBfIeBA"
+  },
+  {
+   "series": "صحاب الارض",
+   "episode": 7,
+   "mid": 964,
+   "ch": "shoofcima",
+   "size": 52356108,
+   "file_id": "BAACAgQAAyEGAATS7MsnAAIDymrRNM_MjF6c9SXswasQaIJ1are0AAL7GwACQDKwUWYgBG9ZfVlLHgQ"
+  },
+  {
+   "series": "صحاب الارض",
+   "episode": 8,
+   "mid": 965,
+   "ch": "shoofcima",
+   "size": 42758602,
+   "file_id": "BAACAgQAAyEGAATS7MsnAAIDzGrRNM-0E9OErECUUM_zmCBEV18dAAL-GwACQDKwUbzy_4J1aKJgHgQ"
+  },
+  {
+   "series": "احتمال حب",
+   "episode": 26,
+   "mid": 1178,
+   "ch": "shoofcima",
+   "size": 28449880,
+   "file_id": "BAACAgQAAyEGAATS7MsnAAIEmmrJuxKA6OhOnDsQN8TulQ8t8XS0AAJSHgACW-4gUZ1aStRc2hBdHgQ"
+  },
+  {
+   "series": "احتمال حب",
+   "episode": 27,
+   "mid": 1180,
+   "ch": "shoofcima",
+   "size": 28639527,
+   "file_id": "BAACAgQAAyEGAATS7MsnAAIEnGrJuxIHmR5VH2K5vrMk9heD5fQqAAJ1HgACW-4gURwRH9CwmLB7HgQ"
+  },
+  {
+   "series": "احتمال حب",
+   "episode": 28,
+   "mid": 1181,
+   "ch": "shoofcima",
+   "size": 27735778,
+   "file_id": "BAACAgQAAyEGAATS7MsnAAIEnWrJuxJdk7EnaqmZZcQjOX8Sc-zBAAJ3HgACW-4gUXxLqXzHRy9_HgQ"
+  },
+  {
+   "series": "احتمال حب",
+   "episode": 29,
+   "mid": 1182,
+   "ch": "shoofcima",
+   "size": 28164638,
+   "file_id": "BAACAgQAAyEGAATS7MsnAAIEnmrJuxJfN6x8mBaEGhsNIyhozAdTAAJ4HgACW-4gUZeTsIQM4-miHgQ"
+  },
+  {
+   "series": "احتمال حب",
+   "episode": 30,
+   "mid": 1183,
+   "ch": "shoofcima",
+   "size": 28217890,
+   "file_id": "BAACAgQAAyEGAATS7MsnAAIEn2rJuxKZqUx_O3X6iTu6oH2dZ4joAAJ9HgACW-4gUdtAdvf_XlB5HgQ"
+  },
+  {
+   "series": "احتمال حب",
+   "episode": 31,
+   "mid": 1192,
+   "ch": "shoofcima",
+   "size": 30283750,
+   "file_id": "BAACAgQAAyEGAATS7MsnAAIEqGrJuxJsixOdwEII-_vAhv3vCMt6AAJfIAACO8o4UTX_3FVrePi3HgQ"
+  },
+  {
+   "series": "ما زلت في 17",
+   "episode": 1,
+   "mid": 1456,
+   "ch": "shoofcima",
+   "size": 36073172,
+   "file_id": "BAACAgQAAyEGAATS7MsnAAIFsGrOzU9iZROKeTpRwL3DeMfEDEd_AAIUHgAC1XkRUlIDjo2JDEfhHgQ"
+  },
+  {
+   "series": "ما زلت في 17",
+   "episode": 2,
+   "mid": 1457,
+   "ch": "shoofcima",
+   "size": 32399208,
+   "file_id": "BAACAgQAAyEGAATS7MsnAAIFsWrOzU-Cf3QlpHZxO49vWMvBgn3UAAIXHgAC1XkRUuYAAbUN6iXvah4E"
+  },
+  {
+   "series": "ما زلت في 17",
+   "episode": 3,
+   "mid": 1458,
+   "ch": "shoofcima",
+   "size": 37205203,
+   "file_id": "BAACAgQAAyEGAATS7MsnAAIFsmrOzU88BvPzU8Uh1_BfEUzfT1UtAAIZHgAC1XkRUpBMVTFi0gM2HgQ"
+  },
+  {
+   "series": "ما زلت في 17",
+   "episode": 4,
+   "mid": 1459,
+   "ch": "shoofcima",
+   "size": 34426197,
+   "file_id": "BAACAgQAAyEGAATS7MsnAAIFs2rOzU9ULclwIKO7D1tv13zQFITxAAIaHgAC1XkRUmU_JwkyjCx0HgQ"
+  },
+  {
+   "series": "ما زلت في 17",
+   "episode": 5,
+   "mid": 1460,
+   "ch": "shoofcima",
+   "size": 33620856,
+   "file_id": "BAACAgQAAyEGAATS7MsnAAIFtGrOzU8J-7bYQ2bQICVr-I1lHIM2AAIcHgAC1XkRUtmbR2HNOTX2HgQ"
+  },
+  {
+   "series": "ما زلت في 17",
+   "episode": 6,
+   "mid": 1461,
+   "ch": "shoofcima",
+   "size": 30880371,
+   "file_id": "BAACAgQAAyEGAATS7MsnAAIFtWrOzU_5gJoGNNULQA8M4aYma8HhAAIdHgAC1XkRUvnq7lXjFep1HgQ"
+  },
+  {
+   "series": "ما زلت في 17",
+   "episode": 7,
+   "mid": 1462,
+   "ch": "shoofcima",
+   "size": 28538648,
+   "file_id": "BAACAgQAAyEGAATS7MsnAAIFtmrOzU8UU9be16xBfm8Kw0x9bYV8AAIhHgAC1XkRUqFbo32iwZhcHgQ"
+  },
+  {
+   "series": "ما زلت في 17",
+   "episode": 8,
+   "mid": 1463,
+   "ch": "shoofcima",
+   "size": 37504108,
+   "file_id": "BAACAgQAAyEGAATS7MsnAAIFt2rOzU-5mFlzKTMuyeJfWN69-dFqAAIiHgAC1XkRUnuYsTcc0G2QHgQ"
+  },
+  {
+   "series": "ما زلت في 17",
+   "episode": 9,
+   "mid": 1464,
+   "ch": "shoofcima",
+   "size": 27643557,
+   "file_id": "BAACAgQAAyEGAATS7MsnAAIFuGrOzU849i1JeDDdA4GDO4_3NgMPAAIjHgAC1XkRUlbuSUAAAdwK8B4E"
+  },
+  {
+   "series": "ما زلت في 17",
+   "episode": 10,
+   "mid": 1465,
+   "ch": "shoofcima",
+   "size": 32956003,
+   "file_id": "BAACAgQAAyEGAATS7MsnAAIFuWrOzU8Zoc0w116Ea3Fxy-UYSAtwAAIkHgAC1XkRUi7ZNb-cKEeBHgQ"
+  },
+  {
+   "series": "ما زلت في 17",
+   "episode": 11,
+   "mid": 1466,
+   "ch": "shoofcima",
+   "size": 33791948,
+   "file_id": "BAACAgQAAyEGAATS7MsnAAIFumrOzU-cw7ZaSPcjX_BtKtm73Oa_AAImHgAC1XkRUoTbvx-ro2u6HgQ"
+  },
+  {
+   "series": "ما زلت في 17",
+   "episode": 12,
+   "mid": 1467,
+   "ch": "shoofcima",
+   "size": 31714767,
+   "file_id": "BAACAgQAAyEGAATS7MsnAAIFu2rOzU9Lq3394Yd86FZJRfp1wdqhAAInHgAC1XkRUl6S-vM0vTkeHgQ"
+  },
+  {
+   "series": "ما زلت في 17",
+   "episode": 13,
+   "mid": 1468,
+   "ch": "shoofcima",
+   "size": 35227472,
+   "file_id": "BAACAgQAAyEGAATS7MsnAAIFvGrOzU9LysVDRc5zNz0qZ4zXcL0OAAIoHgAC1XkRUi5tzVekd0VRHgQ"
+  },
+  {
+   "series": "ما زلت في 17",
+   "episode": 14,
+   "mid": 1469,
+   "ch": "shoofcima",
+   "size": 40969547,
+   "file_id": "BAACAgQAAyEGAATS7MsnAAIFvWrOzU_VFdC8NEb1d9_Ux-PFPofnAAJUHwACfV8YUq0TopimnJg-HgQ"
+  },
+  {
+   "series": "ما زلت في 17",
+   "episode": 15,
+   "mid": 1470,
+   "ch": "shoofcima",
+   "size": 33218303,
+   "file_id": "BAACAgQAAyEGAATS7MsnAAIFvmrOzU-oEa3y0sZ0vfmgHxhJe-9uAAJXHwACfV8YUq6G8bU1AAE5uh4E"
+  },
+  {
+   "series": "ما زلت في 17",
+   "episode": 16,
+   "mid": 1471,
+   "ch": "shoofcima",
+   "size": 33437205,
+   "file_id": "BAACAgQAAyEGAATS7MsnAAIFv2rOzU9HnB6FtfQvmch8PT2nrgThAAJaHwACfV8YUsXllK7XbiuDHgQ"
+  },
+  {
+   "series": "ما زلت في 17",
+   "episode": 17,
+   "mid": 1472,
+   "ch": "shoofcima",
+   "size": 34716129,
+   "file_id": "BAACAgQAAyEGAATS7MsnAAIFwGrOzU8iX1P1y5i3yAtJ61xT3CXfAAJcHwACfV8YUi-HZoMPdrJSHgQ"
+  },
+  {
+   "series": "ما زلت في 17",
+   "episode": 18,
+   "mid": 1473,
+   "ch": "shoofcima",
+   "size": 40077012,
+   "file_id": "BAACAgQAAyEGAATS7MsnAAIFwWrOzU-72Q7T-lvl-wABs889MD1mVAACXR8AAn1fGFI2dQrmkRiPCB4E"
+  },
+  {
+   "series": "ما زلت في 17",
+   "episode": 19,
+   "mid": 1474,
+   "ch": "shoofcima",
+   "size": 33755545,
+   "file_id": "BAACAgQAAyEGAATS7MsnAAIFwmrOzU95k0yysnX7Mx6i4diUgZj6AAJeHwACfV8YUnsz25E5r_wAAR4E"
+  },
+  {
+   "series": "ما زلت في 17",
+   "episode": 20,
+   "mid": 1475,
+   "ch": "shoofcima",
+   "size": 33228725,
+   "file_id": "BAACAgQAAyEGAATS7MsnAAIFw2rOzU96OJbITZ0WBI_S6HCzmqNxAAJfHwACfV8YUsRgB3VuE9jIHgQ"
+  },
+  {
+   "series": "ما زلت في 17",
+   "episode": 21,
+   "mid": 1476,
+   "ch": "shoofcima",
+   "size": 33680758,
+   "file_id": "BAACAgQAAyEGAATS7MsnAAIFxGrOzU8ZLFvVDtZgsdjayhSNwVchAAJgHwACfV8YUtGUBEiNej7QHgQ"
+  },
+  {
+   "series": "ما زلت في 17",
+   "episode": 22,
+   "mid": 1477,
+   "ch": "shoofcima",
+   "size": 32429196,
+   "file_id": "BAACAgQAAyEGAATS7MsnAAIFxWrOzU-G5SMShygWTZutk6XdmkJ6AAJhHwACfV8YUgJSZc8No5dtHgQ"
+  },
+  {
+   "series": "ما زلت في 17",
+   "episode": 23,
+   "mid": 1478,
+   "ch": "shoofcima",
+   "size": 32294578,
+   "file_id": "BAACAgQAAyEGAATS7MsnAAIFxmrOzU9Zgs5a39WYAV712Sdr-gABPwACYh8AAn1fGFL-hLOqUPNNwh4E"
+  },
+  {
+   "series": "ما زلت في 17",
+   "episode": 24,
+   "mid": 1479,
+   "ch": "shoofcima",
+   "size": 35353213,
+   "file_id": "BAACAgQAAyEGAATS7MsnAAIFx2rOzU-q9q6ZHypOh-i5BX-00D0xAAJjHwACfV8YUg9Z8bD6bfoHHgQ"
+  },
+  {
+   "series": "ما زلت في 17",
+   "episode": 25,
+   "mid": 1480,
+   "ch": "shoofcima",
+   "size": 28506224,
+   "file_id": "BAACAgQAAyEGAATS7MsnAAIFyGrOzU9Db2qifwTx044H3Lg0zH-gAAJkHwACfV8YUoCf2Kb1RYbzHgQ"
+  },
+  {
+   "series": "ما زلت في 17",
+   "episode": 26,
+   "mid": 1481,
+   "ch": "shoofcima",
+   "size": 31870990,
+   "file_id": "BAACAgQAAyEGAATS7MsnAAIFyWrOzU_4X4jq7X6WhyA5-TM6vgnnAAJlHwACfV8YUn_96AHLZ4znHgQ"
+  },
+  {
+   "series": "ما زلت في 17",
+   "episode": 27,
+   "mid": 1482,
+   "ch": "shoofcima",
+   "size": 33877854,
+   "file_id": "BAACAgQAAyEGAATS7MsnAAIFymrOzU_cyjZKmUauujf6voJH9076AAJmHwACfV8YUiThzkXXfiP2HgQ"
+  },
+  {
+   "series": "ما زلت في 17",
+   "episode": 28,
+   "mid": 1483,
+   "ch": "shoofcima",
+   "size": 32912415,
+   "file_id": "BAACAgQAAyEGAATS7MsnAAIFy2rOzU-7qIgL-F1n4SEhoAvrAfgpAAJnHwACfV8YUshII_68aUvBHgQ"
+  },
+  {
+   "series": "ما زلت في 17",
+   "episode": 29,
+   "mid": 1484,
+   "ch": "shoofcima",
+   "size": 30401350,
+   "file_id": "BAACAgQAAyEGAATS7MsnAAIFzGrOzU_49ZgcA7RZVP2zs_zS2O85AAJoHwACfV8YUnbDiMByfsvHHgQ"
+  },
+  {
+   "series": "ما زلت في 17",
+   "episode": 30,
+   "mid": 1485,
+   "ch": "shoofcima",
+   "size": 37412587,
+   "file_id": "BAACAgQAAyEGAATS7MsnAAIFzWrOzU_Op2X0nSGd8xs4ecxe1laVAAJpHwACfV8YUnEZ5eHpdlQyHgQ"
+  },
+  {
+   "series": "ما زلت في 17",
+   "episode": 31,
+   "mid": 1486,
+   "ch": "shoofcima",
+   "size": 44275893,
+   "file_id": "BAACAgQAAyEGAATS7MsnAAIFzmrOzU_2lYkzlsZA6V5yVgHQ6kZjAAJqHwACfV8YUj6NuTYhDjYfHgQ"
+  },
+  {
+   "series": "ما زلت في 17",
+   "episode": 32,
+   "mid": 1487,
+   "ch": "shoofcima",
+   "size": 28531631,
+   "file_id": "BAACAgQAAyEGAATS7MsnAAIFz2rOzU-F66SR6DUUDjaq-IeHEyH7AAJrHwACfV8YUtZm46lUVuSdHgQ"
+  },
+  {
+   "series": "ما زلت في 17",
+   "episode": 33,
+   "mid": 1488,
+   "ch": "shoofcima",
+   "size": 40713720,
+   "file_id": "BAACAgQAAyEGAATS7MsnAAIF0GrOzU78EeEzdYHrOzXfY96tEcTjAAJsHwACfV8YUpkplwABaXlmDx4E"
+  },
+  {
+   "series": "ما زلت في 17",
+   "episode": 34,
+   "mid": 1489,
+   "ch": "shoofcima",
+   "size": 36612420,
+   "file_id": "BAACAgQAAyEGAATS7MsnAAIF0WrOzU63cgLtOe7RB-18oxNuOwQmAAJtHwACfV8YUgIWCY-Qke24HgQ"
+  },
+  {
+   "series": "ما زلت في 17",
+   "episode": 35,
+   "mid": 1490,
+   "ch": "shoofcima",
+   "size": 35135225,
+   "file_id": "BAACAgQAAyEGAATS7MsnAAIF0mrOzU7zaMXqVHiq7Xufnj8uT4NjAAJuHwACfV8YUtfGQjVOhym-HgQ"
+  },
+  {
+   "series": "ما زلت في 17",
+   "episode": 36,
+   "mid": 1491,
+   "ch": "shoofcima",
+   "size": 27018753,
+   "file_id": "BAACAgQAAyEGAATS7MsnAAIF02rOzU5uXQ_3A4bV25OGZbEPVqy3AAJvHwACfV8YUg_E3YyPpSiqHgQ"
+  },
+  {
+   "series": "ما زلت في 17",
+   "episode": 37,
+   "mid": 1492,
+   "ch": "shoofcima",
+   "size": 33115158,
+   "file_id": "BAACAgQAAyEGAATS7MsnAAIF1GrOzU7Iv9iLBPg5BzOipN9tgGqOAAJwHwACfV8YUlvIt1v5oGNAHgQ"
+  },
+  {
+   "series": "ما زلت في 17",
+   "episode": 38,
+   "mid": 1493,
+   "ch": "shoofcima",
+   "size": 31154579,
+   "file_id": "BAACAgQAAyEGAATS7MsnAAIF1WrOzU7nM1H9_-g4G4OQ0viKXJXoAAJxHwACfV8YUhv9L5aQ0AGDHgQ"
+  },
+  {
+   "series": "ما زلت في 17",
+   "episode": 39,
+   "mid": 1494,
+   "ch": "shoofcima",
+   "size": 28459971,
+   "file_id": "BAACAgQAAyEGAATS7MsnAAIF1mrOzU5DoIo1JlHK9t_Sh-02O_62AAJzHwACfV8YUs3uw-TiVjdMHgQ"
+  },
+  {
+   "series": "ما زلت في 17",
+   "episode": 40,
+   "mid": 1495,
+   "ch": "shoofcima",
+   "size": 29942137,
+   "file_id": "BAACAgQAAyEGAATS7MsnAAIF12rOzU6ri6Az8d38S7Sl-kOfYvxbAAJ0HwACfV8YUm3eJmpDsZ2JHgQ"
+  },
+  {
+   "series": "ما زلت في 17",
+   "episode": 41,
+   "mid": 1496,
+   "ch": "shoofcima",
+   "size": 34044154,
+   "file_id": "BAACAgQAAyEGAATS7MsnAAIF2GrOzU6ABUFawrmCD2vC4WJRoGZUAAJ1HwACfV8YUpmMBYZ9yXmSHgQ"
+  },
+  {
+   "series": "ما زلت في 17",
+   "episode": 42,
+   "mid": 1497,
+   "ch": "shoofcima",
+   "size": 35701022,
+   "file_id": "BAACAgQAAyEGAATS7MsnAAIF2WrOzU6OUzklgMDTb9d7oQaArbWlAAJ2HwACfV8YUlaFMbjOE6Z7HgQ"
+  },
+  {
+   "series": "ما زلت في 17",
+   "episode": 43,
+   "mid": 1498,
+   "ch": "shoofcima",
+   "size": 26893788,
+   "file_id": "BAACAgQAAyEGAATS7MsnAAIF2mrOzU4LknzGr_WRTQhdXmGUD-5kAAJ3HwACfV8YUk7QuyUv553hHgQ"
+  },
+  {
+   "series": "ما زلت في 17",
+   "episode": 44,
+   "mid": 1499,
+   "ch": "shoofcima",
+   "size": 33329613,
+   "file_id": "BAACAgQAAyEGAATS7MsnAAIF22rOzU4mz9RFENQWe5slP_M7AmvNAAJ4HwACfV8YUv-BeMzub4sYHgQ"
+  },
+  {
+   "series": "ما زلت في 17",
+   "episode": 45,
+   "mid": 1500,
+   "ch": "shoofcima",
+   "size": 29526469,
+   "file_id": "BAACAgQAAyEGAATS7MsnAAIF3GrOzU7E9DinGh3CGoeXosnhfh4tAAJ5HwACfV8YUqgkygABOm4lzB4E"
+  },
+  {
+   "series": "ما زلت في 17",
+   "episode": 46,
+   "mid": 1501,
+   "ch": "shoofcima",
+   "size": 35181158,
+   "file_id": "BAACAgQAAyEGAATS7MsnAAIF3WrOzU6FNoYk_zsrRVKEmXXF7-z2AAJ6HwACfV8YUhu7BCcegygPHgQ"
+  },
+  {
+   "series": "ما زلت في 17",
+   "episode": 47,
+   "mid": 1502,
+   "ch": "shoofcima",
+   "size": 29961946,
+   "file_id": "BAACAgQAAyEGAATS7MsnAAIF3mrOzU5YTRrtAfJXwNhbKjRnb_vvAAJ7HwACfV8YUo8_TpCDauDRHgQ"
+  },
+  {
+   "series": "ما زلت في 17",
+   "episode": 48,
+   "mid": 1503,
+   "ch": "shoofcima",
+   "size": 35481303,
+   "file_id": "BAACAgQAAyEGAATS7MsnAAIF32rOzU5dU1EeDVHsrfTfNuFEDX-rAAJ8HwACfV8YUhJPWi7gVMJxHgQ"
+  },
+  {
+   "series": "ما زلت في 17",
+   "episode": 49,
+   "mid": 1504,
+   "ch": "shoofcima",
+   "size": 34071839,
+   "file_id": "BAACAgQAAyEGAATS7MsnAAIF4GrOzU7mWs8JE5JJn8i5XayQ9xB4AAJ9HwACfV8YUpXf9y_xicE3HgQ"
+  },
+  {
+   "series": "ما زلت في 17",
+   "episode": 50,
+   "mid": 1505,
+   "ch": "shoofcima",
+   "size": 35060869,
+   "file_id": "BAACAgQAAyEGAATS7MsnAAIF4WrOzU5q0DfS6RjqT24uN8wOeDiRAAJ-HwACfV8YUikKgV-T5Or0HgQ"
+  },
+  {
+   "series": "ما زلت في 17",
+   "episode": 51,
+   "mid": 1506,
+   "ch": "shoofcima",
+   "size": 30029144,
+   "file_id": "BAACAgQAAyEGAATS7MsnAAIF4mrOzU41WHm4d4QHKyfKbiVRJY_iAAJ_HwACfV8YUqkIYwZwdWhrHgQ"
+  },
+  {
+   "series": "ما زلت في 17",
+   "episode": 52,
+   "mid": 1507,
+   "ch": "shoofcima",
+   "size": 30582169,
+   "file_id": "BAACAgQAAyEGAATS7MsnAAIF42rOzU6UuedIFvqG_n-ezXNwGBp_AAKDHwACfV8YUnKfCEk2EkBVHgQ"
+  },
+  {
+   "series": "ما زلت في 17",
+   "episode": 53,
+   "mid": 1508,
+   "ch": "shoofcima",
+   "size": 29927810,
+   "file_id": "BAACAgQAAyEGAATS7MsnAAIF5GrOzU6enhFK9W7WUZmJueqX51ahAAKFHwACfV8YUhISJyylZyUbHgQ"
+  },
+  {
+   "series": "ما زلت في 17",
+   "episode": 54,
+   "mid": 1509,
+   "ch": "shoofcima",
+   "size": 34573653,
+   "file_id": "BAACAgQAAyEGAATS7MsnAAIF5WrOzU62enCc6hNRLDs9vn5rSZQCAAKHHwACfV8YUsaynd_yzbCeHgQ"
+  },
+  {
+   "series": "ما زلت في 17",
+   "episode": 55,
+   "mid": 1510,
+   "ch": "shoofcima",
+   "size": 28916926,
+   "file_id": "BAACAgQAAyEGAATS7MsnAAIF5mrOzU5iwwVywYYhFC4vAqpf2GsCAAKIHwACfV8YUseu3j7CCbwzHgQ"
+  },
+  {
+   "series": "ما زلت في 17",
+   "episode": 56,
+   "mid": 1511,
+   "ch": "shoofcima",
+   "size": 26174163,
+   "file_id": "BAACAgQAAyEGAATS7MsnAAIF52rOzU5VcxSZo_B04Bm-3oPy4wkOAAKJHwACfV8YUs5p99FgmQ4YHgQ"
+  },
+  {
+   "series": "ما زلت في 17",
+   "episode": 57,
+   "mid": 1512,
+   "ch": "shoofcima",
+   "size": 33949009,
+   "file_id": "BAACAgQAAyEGAATS7MsnAAIF6GrOzU5663t64Y9BdYGHAQzl6XBuAAKKHwACfV8YUg-EKJwcuyGMHgQ"
+  },
+  {
+   "series": "ما زلت في 17",
+   "episode": 58,
+   "mid": 1513,
+   "ch": "shoofcima",
+   "size": 30154209,
+   "file_id": "BAACAgQAAyEGAATS7MsnAAIF6WrOzU4ppBoAAXVRKPDYH1Sq0JYnXgACjR8AAn1fGFI_oLo5VhoYiB4E"
+  },
+  {
+   "series": "ما زلت في 17",
+   "episode": 59,
+   "mid": 1514,
+   "ch": "shoofcima",
+   "size": 24072091,
+   "file_id": "BAACAgQAAyEGAATS7MsnAAIF6mrOzU7fzHLF3puIV0aL1hj2xWhWAAKQHwACfV8YUkkJc0xJue9LHgQ"
+  },
+  {
+   "series": "ما زلت في 17",
+   "episode": 60,
+   "mid": 1515,
+   "ch": "shoofcima",
+   "size": 30534288,
+   "file_id": "BAACAgQAAyEGAATS7MsnAAIF62rOzU4Db7Ivhs3ktmqRBZeKQx5iAAKRHwACfV8YUuMk2IS57AFGHgQ"
+  },
+  {
+   "series": "ورود وذنوب",
+   "episode": 27,
+   "mid": 1075,
+   "ch": "shoofcima",
+   "size": 53359091,
+   "file_id": "BAACAgQAAyEGAATS7MsnAAIEM2rQCMhWXl2rye8fBYZm2CzbiTuoAAJpHgACAo4JUkoeq-BbON79HgQ"
+  },
+  {
+   "series": "ورود وذنوب",
+   "episode": 28,
+   "mid": 1076,
+   "ch": "shoofcima",
+   "size": 58300461,
+   "file_id": "BAACAgQAAyEGAATS7MsnAAIENGrQCMh5FYeVar9ZtUi5III55SxGAAJqHgACAo4JUpsCmG8tUDcRHgQ"
+  },
+  {
+   "series": "ورود وذنوب",
+   "episode": 31,
+   "mid": 1077,
+   "ch": "shoofcima",
+   "size": 53018257,
+   "file_id": "BAACAgQAAyEGAATS7MsnAAIENWrQCMjgLUJhL0rQ_YQVv-LrbIR1AAJrHgACAo4JUttvV-dPSQMgHgQ"
+  },
+  {
+   "series": "ورود وذنوب",
+   "episode": 32,
+   "mid": 1078,
+   "ch": "shoofcima",
+   "size": 51586930,
+   "file_id": "BAACAgQAAyEGAATS7MsnAAIENmrQCMjcIcHSdQF2ezOTlhQU1v4pAAJtHgACAo4JUj8n8UKePZ7tHgQ"
+  },
+  {
+   "series": "ورود وذنوب",
+   "episode": 33,
+   "mid": 1079,
+   "ch": "shoofcima",
+   "size": 52794230,
+   "file_id": "BAACAgQAAyEGAATS7MsnAAIEN2rQCMjYo6NOCK1skBuJ3jSvzQtxAAJuHgACAo4JUpe_hRjU6LflHgQ"
+  },
+  {
+   "series": "ورود وذنوب",
+   "episode": 34,
+   "mid": 1080,
+   "ch": "shoofcima",
+   "size": 54722362,
+   "file_id": "BAACAgQAAyEGAATS7MsnAAIEOGrQCMhaVR8TJKUXBT3-LAplL-X6AAJwHgACAo4JUoaCNtUXq3BhHgQ"
+  },
+  {
+   "series": "ورود وذنوب",
+   "episode": 35,
+   "mid": 1081,
+   "ch": "shoofcima",
+   "size": 54213326,
+   "file_id": "BAACAgQAAyEGAATS7MsnAAIEOWrQCMiPFqMLgBuySqo1wSVQ3BcJAAJ4HgACAo4JUvVyUkR6cFLNHgQ"
+  },
+  {
+   "series": "ورود وذنوب",
+   "episode": 36,
+   "mid": 1082,
+   "ch": "shoofcima",
+   "size": 58432883,
+   "file_id": "BAACAgQAAyEGAATS7MsnAAIEOmrQCMiPdOCuYAqQES9EfmhwQe4qAAJ7HgACAo4JUqB4xXyyofZCHgQ"
+  },
+  {
+   "series": "ورود وذنوب",
+   "episode": 37,
+   "mid": 1083,
+   "ch": "shoofcima",
+   "size": 59879784,
+   "file_id": "BAACAgQAAyEGAATS7MsnAAIEO2rQCMixj0xhlv370_OfFUcwFHb1AAJ-HgACAo4JUoMlifQVawAB1R4E"
+  },
+  {
+   "series": "ورود وذنوب",
+   "episode": 45,
+   "mid": 1090,
+   "ch": "shoofcima",
+   "size": 54618855,
+   "file_id": "BAACAgQAAyEGAATS7MsnAAIEQmrQCMhXdwNHTwRpv9nuStShOl_VAAKoHgACAo4JUqAumDisbGliHgQ"
+  },
+  {
+   "series": "ورود وذنوب",
+   "episode": 46,
+   "mid": 1091,
+   "ch": "shoofcima",
+   "size": 54478206,
+   "file_id": "BAACAgQAAyEGAATS7MsnAAIEQ2rQCMhC2A7m9GIkATGhFmHIPBSeAAKqHgACAo4JUtn58GYT0_EqHgQ"
+  },
+  {
+   "series": "ورود وذنوب",
+   "episode": 47,
+   "mid": 1092,
+   "ch": "shoofcima",
+   "size": 51169271,
+   "file_id": "BAACAgQAAyEGAATS7MsnAAIERGrQCMh5AoZI7Pxt2D8CAAEi6VM1MgACrB4AAgKOCVJY_WhdqnukBB4E"
+  },
+  {
+   "series": "ورود وذنوب",
+   "episode": 48,
+   "mid": 1093,
+   "ch": "shoofcima",
+   "size": 51051221,
+   "file_id": "BAACAgQAAyEGAATS7MsnAAIERWrQCMgn0pStMXQ-oPU-y-NiElx3AAKuHgACAo4JUpYn_hndi5tnHgQ"
+  },
+  {
+   "series": "ورود وذنوب",
+   "episode": 49,
+   "mid": 1094,
+   "ch": "shoofcima",
+   "size": 51498477,
+   "file_id": "BAACAgQAAyEGAATS7MsnAAIERmrQCMjdMQhddLqv5B5OfvJXRi7CAAKvHgACAo4JUoL2u4BjQCdKHgQ"
+  },
+  {
+   "series": "ورود وذنوب",
+   "episode": 50,
+   "mid": 1095,
+   "ch": "shoofcima",
+   "size": 52514869,
+   "file_id": "BAACAgQAAyEGAATS7MsnAAIER2rQCMgBvx5tvpOHVTvBMak93hppAAKyHgACAo4JUvdMqNEXYV38HgQ"
+  },
+  {
+   "series": "ورود وذنوب",
+   "episode": 51,
+   "mid": 1096,
+   "ch": "shoofcima",
+   "size": 56443676,
+   "file_id": "BAACAgQAAyEGAATS7MsnAAIESGrQCMgDrwsxp3kRaa_gCINrmj8iAAKzHgACAo4JUg2ZZZqTtIMUHgQ"
+  },
+  {
+   "series": "ورود وذنوب",
+   "episode": 52,
+   "mid": 1097,
+   "ch": "shoofcima",
+   "size": 54157364,
+   "file_id": "BAACAgQAAyEGAATS7MsnAAIESWrQCMg4H_JNKJE_wpSTTczg26Q7AAK0HgACAo4JUuOlZW-eBUR6HgQ"
+  },
+  {
+   "series": "ورود وذنوب",
+   "episode": 53,
+   "mid": 1098,
+   "ch": "shoofcima",
+   "size": 53451005,
+   "file_id": "BAACAgQAAyEGAATS7MsnAAIESmrQCMjy4XDjQn5zU-U9cn6t55rYAAK1HgACAo4JUuzejmg5N_ESHgQ"
+  },
+  {
+   "series": "ورود وذنوب",
+   "episode": 54,
+   "mid": 1099,
+   "ch": "shoofcima",
+   "size": 47990338,
+   "file_id": "BAACAgQAAyEGAATS7MsnAAIES2rQCMjJEAlLWzAzVAuIHB2-_LY0AAK2HgACAo4JUkxOKpVLhPHeHgQ"
+  },
+  {
+   "series": "ورود وذنوب",
+   "episode": 55,
+   "mid": 1100,
+   "ch": "shoofcima",
+   "size": 53887743,
+   "file_id": "BAACAgQAAyEGAATS7MsnAAIETGrQCMg5dvEP7M7MvPiv-JY7NL-mAAK3HgACAo4JUq27jEvLrn33HgQ"
+  },
+  {
+   "series": "ورود وذنوب",
+   "episode": 56,
+   "mid": 1101,
+   "ch": "shoofcima",
+   "size": 52199644,
+   "file_id": "BAACAgQAAyEGAATS7MsnAAIETWrQCMhvNjHs5Pi9P5oW_6bRXbcvAAK4HgACAo4JUrp6Xi05avR9HgQ"
+  },
+  {
+   "series": "ورود وذنوب",
+   "episode": 57,
+   "mid": 1102,
+   "ch": "shoofcima",
+   "size": 52199644,
+   "file_id": "BAACAgQAAyEGAATS7MsnAAIETmrQCMg4oOJRmFWcuDZbal_dOliyAAK6HgACAo4JUp5Sba9nLX3mHgQ"
+  },
+  {
+   "series": "ورود وذنوب",
+   "episode": 38,
+   "mid": 1084,
+   "ch": "shoofcima",
+   "size": 56774680,
+   "file_id": "BAACAgQAAyEGAATS7MsnAAIEPGrRNM_yc0su9euDqIEhxzK_q3PAAAKCHgACAo4JUnnDtGLh6wKJHgQ"
+  },
+  {
+   "series": "ورود وذنوب",
+   "episode": 39,
+   "mid": 1085,
+   "ch": "shoofcima",
+   "size": 55354977,
+   "file_id": "BAACAgQAAyEGAATS7MsnAAIEPWrRNM_Ls55E4XN-LG-d1bXGmkpKAAKGHgACAo4JUj8YzGoLqR95HgQ"
+  },
+  {
+   "series": "ورود وذنوب",
+   "episode": 41,
+   "mid": 1086,
+   "ch": "shoofcima",
+   "size": 54829516,
+   "file_id": "BAACAgQAAyEGAATS7MsnAAIEPmrRNM-OBMrLhalEuasEdPr5QIQHAAKPHgACAo4JUt5llSAkjtYFHgQ"
+  },
+  {
+   "series": "ورود وذنوب",
+   "episode": 42,
+   "mid": 1087,
+   "ch": "shoofcima",
+   "size": 56141746,
+   "file_id": "BAACAgQAAyEGAATS7MsnAAIEP2rRNM-RdPOM57ur6g5jWAABuWKTlAACox4AAgKOCVK82oHHgbj9ZR4E"
+  },
+  {
+   "series": "ورود وذنوب",
+   "episode": 43,
+   "mid": 1088,
+   "ch": "shoofcima",
+   "size": 54175909,
+   "file_id": "BAACAgQAAyEGAATS7MsnAAIEQGrRNM-wjs84n8j6Q5qNMkn9-XpaAAKkHgACAo4JUj2NmjSuGTRVHgQ"
+  },
+  {
+   "series": "ورود وذنوب",
+   "episode": 44,
+   "mid": 1089,
+   "ch": "shoofcima",
+   "size": 57381424,
+   "file_id": "BAACAgQAAyEGAATS7MsnAAIEQWrRNM-Oqsss8k9i6guUSA9Bsgs9AAKnHgACAo4JUnqSuUIWfH7_HgQ"
+  }
+ ]
+}

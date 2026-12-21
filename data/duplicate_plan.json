@@ -1,0 +1,8352 @@
+{
+ "generated_at": "2026-11-16T04:18:38+00:00",
+ "source": "data/library.db + data/uploaded.json",
+ "policy": "لا حذف بلا بصمة فيديو (sha256/ffprobe) تطابق الملفين؛ delete فارغة الآن",
+ "summary": {
+  "duplicate_groups": 191,
+  "extra_rows": 221,
+  "same_source_url": 107,
+  "same_size": 0,
+  "same_channel": 17,
+  "cross_channel": 204,
+  "love_s2_rows": 121
+ },
+ "delete": [],
+ "review": [
+  {
+   "identity": {
+    "base": "المشردون",
+    "season": 2,
+    "ep": 5
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 1724,
+    "size": 51560618,
+    "caption": "المشردون 2 الموسم الثاني الحلقة 5",
+    "urls": [
+     "https://egybesstt.lol/watch.php?vid=7ff69363d",
+     "https://u.3seq.com/video/modablaj-sahipsizler-episode-05-1248/",
+     "https://u.3seq.com/video/modablaj-sahipsizler-episode-s02e05-1sjd/",
+     "https://yam.ahwaktv.net/watch.php?vid=ff22cdf10"
+    ]
+   },
+   "extra": {
+    "ch": "shoofcima",
+    "mid": 1732,
+    "size": 47738669,
+    "caption": "المشردون 2 الموسم الثاني (مدبلج) الموسم 2 — الحلقة 5",
+    "urls": []
+   },
+   "evidence": {
+    "same_source_url": [],
+    "same_size": false,
+    "same_channel": true
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "المشردون",
+    "season": 2,
+    "ep": 4
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 1723,
+    "size": 88400309,
+    "caption": "المشردون 2 الموسم الثاني الحلقة 4",
+    "urls": [
+     "https://egybesstt.lol/watch.php?vid=fc2b85dcb",
+     "https://u.3seq.com/video/modablaj-sahipsizler-episode-s02e04-38f8/",
+     "https://u.3seq.com/video/sahipsizler-episode-04-lm09/",
+     "https://yam.ahwaktv.net/watch.php?vid=de27e26dc"
+    ]
+   },
+   "extra": {
+    "ch": "shoofcima",
+    "mid": 1731,
+    "size": 39998733,
+    "caption": "المشردون 2 الموسم الثاني (مدبلج) الموسم 2 — الحلقة 4",
+    "urls": []
+   },
+   "evidence": {
+    "same_source_url": [],
+    "same_size": false,
+    "same_channel": true
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "فيلينتا",
+    "season": 1,
+    "ep": 103
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 1515,
+    "size": 30534288,
+    "caption": "فيلينتا (مدبلج) الموسم 1 — الحلقة 103",
+    "urls": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-60/"
+    ]
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 1515,
+    "size": 62817905,
+    "caption": "فيلينتا مدبلج الموسم 1 الحلقة 103",
+    "urls": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-60/"
+    ]
+   },
+   "evidence": {
+    "same_source_url": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-60/"
+    ],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "فيلينتا",
+    "season": 1,
+    "ep": 102
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 1514,
+    "size": 24072091,
+    "caption": "فيلينتا (مدبلج) الموسم 1 — الحلقة 102",
+    "urls": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-59/"
+    ]
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 1514,
+    "size": 51441009,
+    "caption": "فيلينتا مدبلج الموسم 1 الحلقة 102",
+    "urls": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-59/"
+    ]
+   },
+   "evidence": {
+    "same_source_url": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-59/"
+    ],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "فيلينتا",
+    "season": 1,
+    "ep": 101
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 1513,
+    "size": 30154209,
+    "caption": "فيلينتا (مدبلج) الموسم 1 — الحلقة 101",
+    "urls": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-58/"
+    ]
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 1513,
+    "size": 51899518,
+    "caption": "فيلينتا مدبلج الموسم 1 الحلقة 101",
+    "urls": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-58/"
+    ]
+   },
+   "evidence": {
+    "same_source_url": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-58/"
+    ],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "فيلينتا",
+    "season": 1,
+    "ep": 100
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 1512,
+    "size": 33949009,
+    "caption": "فيلينتا (مدبلج) الموسم 1 — الحلقة 100",
+    "urls": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-57/"
+    ]
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 1512,
+    "size": 46010555,
+    "caption": "فيلينتا مدبلج الموسم 1 الحلقة 100",
+    "urls": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-57/"
+    ]
+   },
+   "evidence": {
+    "same_source_url": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-57/"
+    ],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "فيلينتا",
+    "season": 1,
+    "ep": 99
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 1511,
+    "size": 26174163,
+    "caption": "فيلينتا (مدبلج) الموسم 1 — الحلقة 99",
+    "urls": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-56/"
+    ]
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 1511,
+    "size": 55488233,
+    "caption": "فيلينتا مدبلج الموسم 1 الحلقة 99",
+    "urls": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-56/"
+    ]
+   },
+   "evidence": {
+    "same_source_url": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-56/"
+    ],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "فيلينتا",
+    "season": 1,
+    "ep": 98
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 1510,
+    "size": 28916926,
+    "caption": "فيلينتا (مدبلج) الموسم 1 — الحلقة 98",
+    "urls": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-55/"
+    ]
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 1510,
+    "size": 51331901,
+    "caption": "فيلينتا مدبلج الموسم 1 الحلقة 98",
+    "urls": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-55/"
+    ]
+   },
+   "evidence": {
+    "same_source_url": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-55/"
+    ],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "فيلينتا",
+    "season": 1,
+    "ep": 97
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 1509,
+    "size": 34573653,
+    "caption": "فيلينتا (مدبلج) الموسم 1 — الحلقة 97",
+    "urls": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-54/"
+    ]
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 1509,
+    "size": 70080658,
+    "caption": "فيلينتا مدبلج الموسم 1 الحلقة 97",
+    "urls": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-54/"
+    ]
+   },
+   "evidence": {
+    "same_source_url": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-54/"
+    ],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "فيلينتا",
+    "season": 1,
+    "ep": 96
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 1508,
+    "size": 29927810,
+    "caption": "فيلينتا (مدبلج) الموسم 1 — الحلقة 96",
+    "urls": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-53/"
+    ]
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 1508,
+    "size": 58995504,
+    "caption": "فيلينتا مدبلج الموسم 1 الحلقة 96",
+    "urls": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-53/"
+    ]
+   },
+   "evidence": {
+    "same_source_url": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-53/"
+    ],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "فيلينتا",
+    "season": 1,
+    "ep": 95
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 1507,
+    "size": 30582169,
+    "caption": "فيلينتا (مدبلج) الموسم 1 — الحلقة 95",
+    "urls": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-52/"
+    ]
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 1507,
+    "size": 48871848,
+    "caption": "فيلينتا مدبلج الموسم 1 الحلقة 95",
+    "urls": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-52/"
+    ]
+   },
+   "evidence": {
+    "same_source_url": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-52/"
+    ],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "فيلينتا",
+    "season": 1,
+    "ep": 94
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 1506,
+    "size": 30029144,
+    "caption": "فيلينتا (مدبلج) الموسم 1 — الحلقة 94",
+    "urls": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-51/"
+    ]
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 1506,
+    "size": 51915846,
+    "caption": "فيلينتا مدبلج الموسم 1 الحلقة 94",
+    "urls": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-51/"
+    ]
+   },
+   "evidence": {
+    "same_source_url": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-51/"
+    ],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "فيلينتا",
+    "season": 1,
+    "ep": 93
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 1505,
+    "size": 35060869,
+    "caption": "فيلينتا (مدبلج) الموسم 1 — الحلقة 93",
+    "urls": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-50/"
+    ]
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 1505,
+    "size": 52021021,
+    "caption": "فيلينتا مدبلج الموسم 1 الحلقة 93",
+    "urls": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-50/"
+    ]
+   },
+   "evidence": {
+    "same_source_url": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-50/"
+    ],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "فيلينتا",
+    "season": 1,
+    "ep": 92
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 1504,
+    "size": 34071839,
+    "caption": "فيلينتا (مدبلج) الموسم 1 — الحلقة 92",
+    "urls": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-49/"
+    ]
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 1504,
+    "size": 54435962,
+    "caption": "فيلينتا مدبلج الموسم 1 الحلقة 92",
+    "urls": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-49/"
+    ]
+   },
+   "evidence": {
+    "same_source_url": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-49/"
+    ],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "فيلينتا",
+    "season": 1,
+    "ep": 91
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 1503,
+    "size": 35481303,
+    "caption": "فيلينتا (مدبلج) الموسم 1 — الحلقة 91",
+    "urls": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-48/"
+    ]
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 1503,
+    "size": 49351894,
+    "caption": "فيلينتا مدبلج الموسم 1 الحلقة 91",
+    "urls": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-48/"
+    ]
+   },
+   "evidence": {
+    "same_source_url": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-48/"
+    ],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "فيلينتا",
+    "season": 1,
+    "ep": 90
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 1502,
+    "size": 29961946,
+    "caption": "فيلينتا (مدبلج) الموسم 1 — الحلقة 90",
+    "urls": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-47/"
+    ]
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 1502,
+    "size": 49149110,
+    "caption": "فيلينتا مدبلج الموسم 1 الحلقة 90",
+    "urls": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-47/"
+    ]
+   },
+   "evidence": {
+    "same_source_url": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-47/"
+    ],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "فيلينتا",
+    "season": 1,
+    "ep": 89
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 1501,
+    "size": 35181158,
+    "caption": "فيلينتا (مدبلج) الموسم 1 — الحلقة 89",
+    "urls": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-46/"
+    ]
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 1501,
+    "size": 54686743,
+    "caption": "فيلينتا مدبلج الموسم 1 الحلقة 89",
+    "urls": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-46/"
+    ]
+   },
+   "evidence": {
+    "same_source_url": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-46/"
+    ],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "فيلينتا",
+    "season": 1,
+    "ep": 88
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 1500,
+    "size": 29526469,
+    "caption": "فيلينتا (مدبلج) الموسم 1 — الحلقة 88",
+    "urls": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-45/"
+    ]
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 1500,
+    "size": 54657179,
+    "caption": "فيلينتا مدبلج الموسم 1 الحلقة 88",
+    "urls": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-45/"
+    ]
+   },
+   "evidence": {
+    "same_source_url": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-45/"
+    ],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "فيلينتا",
+    "season": 1,
+    "ep": 87
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 1499,
+    "size": 33329613,
+    "caption": "فيلينتا (مدبلج) الموسم 1 — الحلقة 87",
+    "urls": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-44/"
+    ]
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 1499,
+    "size": 61564659,
+    "caption": "فيلينتا مدبلج الموسم 1 الحلقة 87",
+    "urls": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-44/"
+    ]
+   },
+   "evidence": {
+    "same_source_url": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-44/"
+    ],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "فيلينتا",
+    "season": 1,
+    "ep": 86
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 1498,
+    "size": 26893788,
+    "caption": "فيلينتا (مدبلج) الموسم 1 — الحلقة 86",
+    "urls": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-43/"
+    ]
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 1498,
+    "size": 57853650,
+    "caption": "فيلينتا مدبلج الموسم 1 الحلقة 86",
+    "urls": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-43/"
+    ]
+   },
+   "evidence": {
+    "same_source_url": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-43/"
+    ],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "فيلينتا",
+    "season": 1,
+    "ep": 85
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 1497,
+    "size": 35701022,
+    "caption": "فيلينتا (مدبلج) الموسم 1 — الحلقة 85",
+    "urls": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-42/"
+    ]
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 1497,
+    "size": 68505235,
+    "caption": "فيلينتا مدبلج الموسم 1 الحلقة 85",
+    "urls": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-42/"
+    ]
+   },
+   "evidence": {
+    "same_source_url": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-42/"
+    ],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "فيلينتا",
+    "season": 1,
+    "ep": 84
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 1496,
+    "size": 34044154,
+    "caption": "فيلينتا (مدبلج) الموسم 1 — الحلقة 84",
+    "urls": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-41/"
+    ]
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 1496,
+    "size": 56421109,
+    "caption": "فيلينتا مدبلج الموسم 1 الحلقة 84",
+    "urls": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-41/"
+    ]
+   },
+   "evidence": {
+    "same_source_url": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-41/"
+    ],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "فيلينتا",
+    "season": 1,
+    "ep": 83
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 1495,
+    "size": 29942137,
+    "caption": "فيلينتا (مدبلج) الموسم 1 — الحلقة 83",
+    "urls": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-40/"
+    ]
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 1495,
+    "size": 53042058,
+    "caption": "فيلينتا مدبلج الموسم 1 الحلقة 83",
+    "urls": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-40/"
+    ]
+   },
+   "evidence": {
+    "same_source_url": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-40/"
+    ],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "فيلينتا",
+    "season": 1,
+    "ep": 82
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 1494,
+    "size": 28459971,
+    "caption": "فيلينتا (مدبلج) الموسم 1 — الحلقة 82",
+    "urls": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-39/"
+    ]
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 1494,
+    "size": 58698078,
+    "caption": "فيلينتا مدبلج الموسم 1 الحلقة 82",
+    "urls": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-39/"
+    ]
+   },
+   "evidence": {
+    "same_source_url": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-39/"
+    ],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "فيلينتا",
+    "season": 1,
+    "ep": 81
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 1493,
+    "size": 31154579,
+    "caption": "فيلينتا (مدبلج) الموسم 1 — الحلقة 81",
+    "urls": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-38/"
+    ]
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 1493,
+    "size": 54901203,
+    "caption": "فيلينتا مدبلج الموسم 1 الحلقة 81",
+    "urls": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-38/"
+    ]
+   },
+   "evidence": {
+    "same_source_url": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-38/"
+    ],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "فيلينتا",
+    "season": 1,
+    "ep": 80
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 1492,
+    "size": 33115158,
+    "caption": "فيلينتا (مدبلج) الموسم 1 — الحلقة 80",
+    "urls": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-37/"
+    ]
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 1492,
+    "size": 51338399,
+    "caption": "فيلينتا مدبلج الموسم 1 الحلقة 80",
+    "urls": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-37/"
+    ]
+   },
+   "evidence": {
+    "same_source_url": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-37/"
+    ],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "فيلينتا",
+    "season": 1,
+    "ep": 79
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 1491,
+    "size": 27018753,
+    "caption": "فيلينتا (مدبلج) الموسم 1 — الحلقة 79",
+    "urls": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-36/"
+    ]
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 1491,
+    "size": 50882954,
+    "caption": "فيلينتا مدبلج الموسم 1 الحلقة 79",
+    "urls": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-36/"
+    ]
+   },
+   "evidence": {
+    "same_source_url": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-36/"
+    ],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "فيلينتا",
+    "season": 1,
+    "ep": 78
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 1490,
+    "size": 35135225,
+    "caption": "فيلينتا (مدبلج) الموسم 1 — الحلقة 78",
+    "urls": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-35/"
+    ]
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 1490,
+    "size": 53151287,
+    "caption": "فيلينتا مدبلج الموسم 1 الحلقة 78",
+    "urls": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-35/"
+    ]
+   },
+   "evidence": {
+    "same_source_url": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-35/"
+    ],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "فيلينتا",
+    "season": 1,
+    "ep": 77
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 1489,
+    "size": 36612420,
+    "caption": "فيلينتا (مدبلج) الموسم 1 — الحلقة 77",
+    "urls": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-34/"
+    ]
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 1489,
+    "size": 52516228,
+    "caption": "فيلينتا مدبلج الموسم 1 الحلقة 77",
+    "urls": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-34/"
+    ]
+   },
+   "evidence": {
+    "same_source_url": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-34/"
+    ],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "فيلينتا",
+    "season": 1,
+    "ep": 76
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 1488,
+    "size": 40713720,
+    "caption": "فيلينتا (مدبلج) الموسم 1 — الحلقة 76",
+    "urls": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-33/"
+    ]
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 1488,
+    "size": 54434115,
+    "caption": "فيلينتا مدبلج الموسم 1 الحلقة 76",
+    "urls": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-33/"
+    ]
+   },
+   "evidence": {
+    "same_source_url": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-33/"
+    ],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "فيلينتا",
+    "season": 1,
+    "ep": 75
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 1487,
+    "size": 28531631,
+    "caption": "فيلينتا (مدبلج) الموسم 1 — الحلقة 75",
+    "urls": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-32/"
+    ]
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 1487,
+    "size": 52785473,
+    "caption": "فيلينتا مدبلج الموسم 1 الحلقة 75",
+    "urls": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-32/"
+    ]
+   },
+   "evidence": {
+    "same_source_url": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-32/"
+    ],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "فيلينتا",
+    "season": 1,
+    "ep": 74
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 1486,
+    "size": 44275893,
+    "caption": "فيلينتا (مدبلج) الموسم 1 — الحلقة 74",
+    "urls": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-31/"
+    ]
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 1486,
+    "size": 59044616,
+    "caption": "فيلينتا مدبلج الموسم 1 الحلقة 74",
+    "urls": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-31/"
+    ]
+   },
+   "evidence": {
+    "same_source_url": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-31/"
+    ],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "فيلينتا",
+    "season": 1,
+    "ep": 73
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 1485,
+    "size": 37412587,
+    "caption": "فيلينتا (مدبلج) الموسم 1 — الحلقة 73",
+    "urls": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-30/"
+    ]
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 1485,
+    "size": 59434192,
+    "caption": "فيلينتا مدبلج الموسم 1 الحلقة 73",
+    "urls": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-30/"
+    ]
+   },
+   "evidence": {
+    "same_source_url": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-30/"
+    ],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "فيلينتا",
+    "season": 1,
+    "ep": 72
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 1484,
+    "size": 30401350,
+    "caption": "فيلينتا (مدبلج) الموسم 1 — الحلقة 72",
+    "urls": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-29/"
+    ]
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 1484,
+    "size": 63506340,
+    "caption": "فيلينتا مدبلج الموسم 1 الحلقة 72",
+    "urls": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-29/"
+    ]
+   },
+   "evidence": {
+    "same_source_url": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-29/"
+    ],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "فيلينتا",
+    "season": 1,
+    "ep": 71
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 1483,
+    "size": 32912415,
+    "caption": "فيلينتا (مدبلج) الموسم 1 — الحلقة 71",
+    "urls": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-28/"
+    ]
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 1483,
+    "size": 55110300,
+    "caption": "فيلينتا مدبلج الموسم 1 الحلقة 71",
+    "urls": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-28/"
+    ]
+   },
+   "evidence": {
+    "same_source_url": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-28/"
+    ],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "فيلينتا",
+    "season": 1,
+    "ep": 70
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 1482,
+    "size": 33877854,
+    "caption": "فيلينتا (مدبلج) الموسم 1 — الحلقة 70",
+    "urls": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-27/"
+    ]
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 1482,
+    "size": 49825189,
+    "caption": "فيلينتا مدبلج الموسم 1 الحلقة 70",
+    "urls": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-27/"
+    ]
+   },
+   "evidence": {
+    "same_source_url": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-27/"
+    ],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "فيلينتا",
+    "season": 1,
+    "ep": 69
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 1481,
+    "size": 31870990,
+    "caption": "فيلينتا (مدبلج) الموسم 1 — الحلقة 69",
+    "urls": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-26/"
+    ]
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 1481,
+    "size": 53775909,
+    "caption": "فيلينتا مدبلج الموسم 1 الحلقة 69",
+    "urls": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-26/"
+    ]
+   },
+   "evidence": {
+    "same_source_url": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-26/"
+    ],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "فيلينتا",
+    "season": 1,
+    "ep": 68
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 1480,
+    "size": 28506224,
+    "caption": "فيلينتا (مدبلج) الموسم 1 — الحلقة 68",
+    "urls": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-25/"
+    ]
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 1480,
+    "size": 69173764,
+    "caption": "فيلينتا مدبلج الموسم 1 الحلقة 68",
+    "urls": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-25/"
+    ]
+   },
+   "evidence": {
+    "same_source_url": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-25/"
+    ],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "فيلينتا",
+    "season": 1,
+    "ep": 67
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 1479,
+    "size": 35353213,
+    "caption": "فيلينتا (مدبلج) الموسم 1 — الحلقة 67",
+    "urls": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-24/"
+    ]
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 1479,
+    "size": 58075076,
+    "caption": "فيلينتا مدبلج الموسم 1 الحلقة 67",
+    "urls": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-24/"
+    ]
+   },
+   "evidence": {
+    "same_source_url": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-24/"
+    ],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "فيلينتا",
+    "season": 1,
+    "ep": 66
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 1478,
+    "size": 32294578,
+    "caption": "فيلينتا (مدبلج) الموسم 1 — الحلقة 66",
+    "urls": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-23/"
+    ]
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 1478,
+    "size": 53714696,
+    "caption": "فيلينتا مدبلج الموسم 1 الحلقة 66",
+    "urls": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-23/"
+    ]
+   },
+   "evidence": {
+    "same_source_url": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-23/"
+    ],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "فيلينتا",
+    "season": 1,
+    "ep": 65
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 1477,
+    "size": 32429196,
+    "caption": "فيلينتا (مدبلج) الموسم 1 — الحلقة 65",
+    "urls": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-22/"
+    ]
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 1477,
+    "size": 54444322,
+    "caption": "فيلينتا مدبلج الموسم 1 الحلقة 65",
+    "urls": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-22/"
+    ]
+   },
+   "evidence": {
+    "same_source_url": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-22/"
+    ],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "فيلينتا",
+    "season": 1,
+    "ep": 64
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 1476,
+    "size": 33680758,
+    "caption": "فيلينتا (مدبلج) الموسم 1 — الحلقة 64",
+    "urls": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-21/"
+    ]
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 1476,
+    "size": 51912621,
+    "caption": "فيلينتا مدبلج الموسم 1 الحلقة 64",
+    "urls": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-21/"
+    ]
+   },
+   "evidence": {
+    "same_source_url": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-21/"
+    ],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "فيلينتا",
+    "season": 1,
+    "ep": 63
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 1475,
+    "size": 33228725,
+    "caption": "فيلينتا (مدبلج) الموسم 1 — الحلقة 63",
+    "urls": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-20/"
+    ]
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 1475,
+    "size": 55969289,
+    "caption": "فيلينتا مدبلج الموسم 1 الحلقة 63",
+    "urls": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-20/"
+    ]
+   },
+   "evidence": {
+    "same_source_url": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-20/"
+    ],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "فيلينتا",
+    "season": 1,
+    "ep": 62
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 1474,
+    "size": 33755545,
+    "caption": "فيلينتا (مدبلج) الموسم 1 — الحلقة 62",
+    "urls": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-19/"
+    ]
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 1474,
+    "size": 49812842,
+    "caption": "فيلينتا مدبلج الموسم 1 الحلقة 62",
+    "urls": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-19/"
+    ]
+   },
+   "evidence": {
+    "same_source_url": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-19/"
+    ],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "فيلينتا",
+    "season": 1,
+    "ep": 61
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 1473,
+    "size": 40077012,
+    "caption": "فيلينتا (مدبلج) الموسم 1 — الحلقة 61",
+    "urls": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-18/"
+    ]
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 1473,
+    "size": 55822679,
+    "caption": "فيلينتا مدبلج الموسم 1 الحلقة 61",
+    "urls": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-18/"
+    ]
+   },
+   "evidence": {
+    "same_source_url": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-18/"
+    ],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "فيلينتا",
+    "season": 1,
+    "ep": 60
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 1472,
+    "size": 34716129,
+    "caption": "فيلينتا (مدبلج) الموسم 1 — الحلقة 60",
+    "urls": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-17/"
+    ]
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 1472,
+    "size": 47962020,
+    "caption": "فيلينتا مدبلج الموسم 1 الحلقة 60",
+    "urls": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-17/"
+    ]
+   },
+   "evidence": {
+    "same_source_url": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-17/"
+    ],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "فيلينتا",
+    "season": 1,
+    "ep": 59
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 1471,
+    "size": 33437205,
+    "caption": "فيلينتا (مدبلج) الموسم 1 — الحلقة 59",
+    "urls": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-16/"
+    ]
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 1471,
+    "size": 50478535,
+    "caption": "فيلينتا مدبلج الموسم 1 الحلقة 59",
+    "urls": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-16/"
+    ]
+   },
+   "evidence": {
+    "same_source_url": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-16/"
+    ],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "فيلينتا",
+    "season": 1,
+    "ep": 58
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 1470,
+    "size": 33218303,
+    "caption": "فيلينتا (مدبلج) الموسم 1 — الحلقة 58",
+    "urls": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-15/"
+    ]
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 1470,
+    "size": 60532861,
+    "caption": "فيلينتا مدبلج الموسم 1 الحلقة 58",
+    "urls": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-15/"
+    ]
+   },
+   "evidence": {
+    "same_source_url": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-15/"
+    ],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "فيلينتا",
+    "season": 1,
+    "ep": 57
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 1469,
+    "size": 40969547,
+    "caption": "فيلينتا (مدبلج) الموسم 1 — الحلقة 57",
+    "urls": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-14/"
+    ]
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 1469,
+    "size": 54433817,
+    "caption": "فيلينتا مدبلج الموسم 1 الحلقة 57",
+    "urls": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-14/"
+    ]
+   },
+   "evidence": {
+    "same_source_url": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-14/"
+    ],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "فيلينتا",
+    "season": 1,
+    "ep": 56
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 1468,
+    "size": 35227472,
+    "caption": "فيلينتا (مدبلج) الموسم 1 — الحلقة 56",
+    "urls": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-13/"
+    ]
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 1468,
+    "size": 53973575,
+    "caption": "فيلينتا مدبلج الموسم 1 الحلقة 56",
+    "urls": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-13/"
+    ]
+   },
+   "evidence": {
+    "same_source_url": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-13/"
+    ],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "فيلينتا",
+    "season": 1,
+    "ep": 55
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 1467,
+    "size": 31714767,
+    "caption": "فيلينتا (مدبلج) الموسم 1 — الحلقة 55",
+    "urls": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-12/"
+    ]
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 1467,
+    "size": 54458491,
+    "caption": "فيلينتا مدبلج الموسم 1 الحلقة 55",
+    "urls": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-12/"
+    ]
+   },
+   "evidence": {
+    "same_source_url": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-12/"
+    ],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "فيلينتا",
+    "season": 1,
+    "ep": 54
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 1466,
+    "size": 33791948,
+    "caption": "فيلينتا (مدبلج) الموسم 1 — الحلقة 54",
+    "urls": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-11/"
+    ]
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 1466,
+    "size": 52327538,
+    "caption": "فيلينتا مدبلج الموسم 1 الحلقة 54",
+    "urls": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-11/"
+    ]
+   },
+   "evidence": {
+    "same_source_url": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-11/"
+    ],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "فيلينتا",
+    "season": 1,
+    "ep": 53
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 1465,
+    "size": 32956003,
+    "caption": "فيلينتا (مدبلج) الموسم 1 — الحلقة 53",
+    "urls": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-10/"
+    ]
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 1465,
+    "size": 52236594,
+    "caption": "فيلينتا مدبلج الموسم 1 الحلقة 53",
+    "urls": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-10/"
+    ]
+   },
+   "evidence": {
+    "same_source_url": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-10/"
+    ],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "فيلينتا",
+    "season": 1,
+    "ep": 52
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 1464,
+    "size": 27643557,
+    "caption": "فيلينتا (مدبلج) الموسم 1 — الحلقة 52",
+    "urls": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-09/"
+    ]
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 1464,
+    "size": 51436376,
+    "caption": "فيلينتا مدبلج الموسم 1 الحلقة 52",
+    "urls": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-09/"
+    ]
+   },
+   "evidence": {
+    "same_source_url": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-09/"
+    ],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "فيلينتا",
+    "season": 1,
+    "ep": 51
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 1463,
+    "size": 37504108,
+    "caption": "فيلينتا (مدبلج) الموسم 1 — الحلقة 51",
+    "urls": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-08/"
+    ]
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 1463,
+    "size": 56229530,
+    "caption": "فيلينتا مدبلج الموسم 1 الحلقة 51",
+    "urls": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-08/"
+    ]
+   },
+   "evidence": {
+    "same_source_url": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-08/"
+    ],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "فيلينتا",
+    "season": 1,
+    "ep": 50
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 1462,
+    "size": 28538648,
+    "caption": "فيلينتا (مدبلج) الموسم 1 — الحلقة 50",
+    "urls": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-07/"
+    ]
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 1462,
+    "size": 55808708,
+    "caption": "فيلينتا مدبلج الموسم 1 الحلقة 50",
+    "urls": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-07/"
+    ]
+   },
+   "evidence": {
+    "same_source_url": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-07/"
+    ],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "فيلينتا",
+    "season": 1,
+    "ep": 49
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 1461,
+    "size": 30880371,
+    "caption": "فيلينتا (مدبلج) الموسم 1 — الحلقة 49",
+    "urls": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-06/"
+    ]
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 1461,
+    "size": 49078503,
+    "caption": "فيلينتا مدبلج الموسم 1 الحلقة 49",
+    "urls": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-06/"
+    ]
+   },
+   "evidence": {
+    "same_source_url": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-06/"
+    ],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "فيلينتا",
+    "season": 1,
+    "ep": 48
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 1460,
+    "size": 33620856,
+    "caption": "فيلينتا (مدبلج) الموسم 1 — الحلقة 48",
+    "urls": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-05/"
+    ]
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 1460,
+    "size": 53419474,
+    "caption": "فيلينتا مدبلج الموسم 1 الحلقة 48",
+    "urls": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-05/"
+    ]
+   },
+   "evidence": {
+    "same_source_url": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-05/"
+    ],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "فيلينتا",
+    "season": 1,
+    "ep": 47
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 1459,
+    "size": 34426197,
+    "caption": "فيلينتا (مدبلج) الموسم 1 — الحلقة 47",
+    "urls": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-04/"
+    ]
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 1459,
+    "size": 53105031,
+    "caption": "فيلينتا مدبلج الموسم 1 الحلقة 47",
+    "urls": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-04/"
+    ]
+   },
+   "evidence": {
+    "same_source_url": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-04/"
+    ],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "فيلينتا",
+    "season": 1,
+    "ep": 46
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 1458,
+    "size": 37205203,
+    "caption": "فيلينتا (مدبلج) الموسم 1 — الحلقة 46",
+    "urls": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-03/"
+    ]
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 1458,
+    "size": 54155526,
+    "caption": "فيلينتا مدبلج الموسم 1 الحلقة 46",
+    "urls": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-03/"
+    ]
+   },
+   "evidence": {
+    "same_source_url": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-03/"
+    ],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "فيلينتا",
+    "season": 1,
+    "ep": 45
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 1457,
+    "size": 32399208,
+    "caption": "فيلينتا (مدبلج) الموسم 1 — الحلقة 45",
+    "urls": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-02/"
+    ]
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 1457,
+    "size": 60249571,
+    "caption": "فيلينتا مدبلج الموسم 1 الحلقة 45",
+    "urls": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-02/"
+    ]
+   },
+   "evidence": {
+    "same_source_url": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-02/"
+    ],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "فيلينتا",
+    "season": 1,
+    "ep": 44
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 1456,
+    "size": 36073172,
+    "caption": "فيلينتا (مدبلج) الموسم 1 — الحلقة 44",
+    "urls": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-01/"
+    ]
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 1456,
+    "size": 55649985,
+    "caption": "فيلينتا مدبلج الموسم 1 الحلقة 44",
+    "urls": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-01/"
+    ]
+   },
+   "evidence": {
+    "same_source_url": [
+     "https://u.3seq.com/video/modablaj-daha-on-yedi-episode-01/"
+    ],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "اسودباهت",
+    "season": 0,
+    "ep": 15
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 1192,
+    "size": 30283750,
+    "caption": "اسود باهت — — الحلقة 15",
+    "urls": [
+     "https://larooza.study/video.php?vid=451d435b1",
+     "https://u.3seq.com/video/modablaj-muhtemel-ask-episode-31/"
+    ]
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 1192,
+    "size": 64663694,
+    "caption": "اسود باهت الحلقة 15",
+    "urls": [
+     "https://larooza.study/video.php?vid=451d435b1",
+     "https://u.3seq.com/video/modablaj-muhtemel-ask-episode-31/"
+    ]
+   },
+   "evidence": {
+    "same_source_url": [
+     "https://larooza.study/video.php?vid=451d435b1",
+     "https://u.3seq.com/video/modablaj-muhtemel-ask-episode-31/"
+    ],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "اسودباهت",
+    "season": 0,
+    "ep": 6
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 1183,
+    "size": 28217890,
+    "caption": "اسود باهت — — الحلقة 6",
+    "urls": [
+     "https://u.3seq.com/video/modablaj-muhtemel-ask-episode-30/"
+    ]
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 1183,
+    "size": 61127707,
+    "caption": "اسود باهت الحلقة 6",
+    "urls": [
+     "https://u.3seq.com/video/modablaj-muhtemel-ask-episode-30/"
+    ]
+   },
+   "evidence": {
+    "same_source_url": [
+     "https://u.3seq.com/video/modablaj-muhtemel-ask-episode-30/"
+    ],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "اسودباهت",
+    "season": 0,
+    "ep": 5
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 1182,
+    "size": 28164638,
+    "caption": "اسود باهت — — الحلقة 5",
+    "urls": [
+     "https://u.3seq.com/video/modablaj-muhtemel-ask-episode-29/"
+    ]
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 1182,
+    "size": 64847655,
+    "caption": "اسود باهت الحلقة 5",
+    "urls": [
+     "https://u.3seq.com/video/modablaj-muhtemel-ask-episode-29/"
+    ]
+   },
+   "evidence": {
+    "same_source_url": [
+     "https://u.3seq.com/video/modablaj-muhtemel-ask-episode-29/"
+    ],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "اسودباهت",
+    "season": 0,
+    "ep": 4
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 1181,
+    "size": 27735778,
+    "caption": "اسود باهت — — الحلقة 4",
+    "urls": [
+     "https://u.3seq.com/video/modablaj-muhtemel-ask-episode-28/"
+    ]
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 1181,
+    "size": 35074485,
+    "caption": "اسود باهت الحلقة 4",
+    "urls": [
+     "https://u.3seq.com/video/modablaj-muhtemel-ask-episode-28/"
+    ]
+   },
+   "evidence": {
+    "same_source_url": [
+     "https://u.3seq.com/video/modablaj-muhtemel-ask-episode-28/"
+    ],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "اسودباهت",
+    "season": 0,
+    "ep": 3
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 1180,
+    "size": 28639527,
+    "caption": "اسود باهت — — الحلقة 3",
+    "urls": [
+     "https://u.3seq.com/video/modablaj-muhtemel-ask-episode-27/"
+    ]
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 1180,
+    "size": 54441086,
+    "caption": "اسود باهت الحلقة 3",
+    "urls": [
+     "https://u.3seq.com/video/modablaj-muhtemel-ask-episode-27/"
+    ]
+   },
+   "evidence": {
+    "same_source_url": [
+     "https://u.3seq.com/video/modablaj-muhtemel-ask-episode-27/"
+    ],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "اسودباهت",
+    "season": 0,
+    "ep": 1
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 1178,
+    "size": 28449880,
+    "caption": "اسود باهت — — الحلقة 1",
+    "urls": [
+     "https://u.3seq.com/video/modablaj-muhtemel-ask-episode-26/"
+    ]
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 1178,
+    "size": 55294892,
+    "caption": "اسود باهت الحلقة 1",
+    "urls": [
+     "https://u.3seq.com/video/modablaj-muhtemel-ask-episode-26/"
+    ]
+   },
+   "evidence": {
+    "same_source_url": [
+     "https://u.3seq.com/video/modablaj-muhtemel-ask-episode-26/"
+    ],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "ب100وش",
+    "season": 0,
+    "ep": 30
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 1101,
+    "size": 52199644,
+    "caption": "بـ 100 وش — الحلقة 30",
+    "urls": [
+     "https://u.3seq.com/video/modablaj-guller-ve-gunahlar-episode-56-6b4x/"
+    ]
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 1101,
+    "size": 77488337,
+    "caption": "بـ 100 وش الحلقة 30",
+    "urls": [
+     "https://u.3seq.com/video/modablaj-guller-ve-gunahlar-episode-56-6b4x/"
+    ]
+   },
+   "evidence": {
+    "same_source_url": [
+     "https://u.3seq.com/video/modablaj-guller-ve-gunahlar-episode-56-6b4x/"
+    ],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "ب100وش",
+    "season": 0,
+    "ep": 29
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 1100,
+    "size": 53887743,
+    "caption": "بـ 100 وش — الحلقة 29",
+    "urls": [
+     "https://u.3seq.com/video/modablaj-guller-ve-gunahlar-episode-55-eo5l/"
+    ]
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 1100,
+    "size": 55196254,
+    "caption": "بـ 100 وش الحلقة 29",
+    "urls": [
+     "https://u.3seq.com/video/modablaj-guller-ve-gunahlar-episode-55-eo5l/"
+    ]
+   },
+   "evidence": {
+    "same_source_url": [
+     "https://u.3seq.com/video/modablaj-guller-ve-gunahlar-episode-55-eo5l/"
+    ],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "ب100وش",
+    "season": 0,
+    "ep": 28
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 1099,
+    "size": 47990338,
+    "caption": "بـ 100 وش — الحلقة 28",
+    "urls": [
+     "https://u.3seq.com/video/modablaj-guller-ve-gunahlar-episode-54-481y/"
+    ]
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 1099,
+    "size": 52499400,
+    "caption": "بـ 100 وش الحلقة 28",
+    "urls": [
+     "https://u.3seq.com/video/modablaj-guller-ve-gunahlar-episode-54-481y/"
+    ]
+   },
+   "evidence": {
+    "same_source_url": [
+     "https://u.3seq.com/video/modablaj-guller-ve-gunahlar-episode-54-481y/"
+    ],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "ب100وش",
+    "season": 0,
+    "ep": 27
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 1098,
+    "size": 53451005,
+    "caption": "بـ 100 وش — الحلقة 27",
+    "urls": [
+     "https://u.3seq.com/video/modablaj-guller-ve-gunahlar-episode-53-iz9v/"
+    ]
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 1098,
+    "size": 43484153,
+    "caption": "بـ 100 وش الحلقة 27",
+    "urls": [
+     "https://u.3seq.com/video/modablaj-guller-ve-gunahlar-episode-53-iz9v/"
+    ]
+   },
+   "evidence": {
+    "same_source_url": [
+     "https://u.3seq.com/video/modablaj-guller-ve-gunahlar-episode-53-iz9v/"
+    ],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "ب100وش",
+    "season": 0,
+    "ep": 26
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 1097,
+    "size": 54157364,
+    "caption": "بـ 100 وش — الحلقة 26",
+    "urls": [
+     "https://u.3seq.com/video/modablaj-guller-ve-gunahlar-episode-52-myo9/"
+    ]
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 1097,
+    "size": 44781366,
+    "caption": "بـ 100 وش الحلقة 26",
+    "urls": [
+     "https://u.3seq.com/video/modablaj-guller-ve-gunahlar-episode-52-myo9/"
+    ]
+   },
+   "evidence": {
+    "same_source_url": [
+     "https://u.3seq.com/video/modablaj-guller-ve-gunahlar-episode-52-myo9/"
+    ],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "ب100وش",
+    "season": 0,
+    "ep": 25
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 1096,
+    "size": 56443676,
+    "caption": "بـ 100 وش — الحلقة 25",
+    "urls": [
+     "https://u.3seq.com/video/modablaj-guller-ve-gunahlar-episode-51-5ma5/"
+    ]
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 1096,
+    "size": 45334224,
+    "caption": "بـ 100 وش الحلقة 25",
+    "urls": [
+     "https://u.3seq.com/video/modablaj-guller-ve-gunahlar-episode-51-5ma5/"
+    ]
+   },
+   "evidence": {
+    "same_source_url": [
+     "https://u.3seq.com/video/modablaj-guller-ve-gunahlar-episode-51-5ma5/"
+    ],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "ب100وش",
+    "season": 0,
+    "ep": 24
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 1095,
+    "size": 52514869,
+    "caption": "بـ 100 وش — الحلقة 24",
+    "urls": [
+     "https://u.3seq.com/video/modablaj-guller-ve-gunahlar-episode-50-d8vp/"
+    ]
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 1095,
+    "size": 40103820,
+    "caption": "بـ 100 وش الحلقة 24",
+    "urls": [
+     "https://u.3seq.com/video/modablaj-guller-ve-gunahlar-episode-50-d8vp/"
+    ]
+   },
+   "evidence": {
+    "same_source_url": [
+     "https://u.3seq.com/video/modablaj-guller-ve-gunahlar-episode-50-d8vp/"
+    ],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "ب100وش",
+    "season": 0,
+    "ep": 23
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 1094,
+    "size": 51498477,
+    "caption": "بـ 100 وش — الحلقة 23",
+    "urls": [
+     "https://u.3seq.com/video/modablaj-guller-ve-gunahlar-episode-49-h3hs/"
+    ]
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 1094,
+    "size": 48043504,
+    "caption": "بـ 100 وش الحلقة 23",
+    "urls": [
+     "https://u.3seq.com/video/modablaj-guller-ve-gunahlar-episode-49-h3hs/"
+    ]
+   },
+   "evidence": {
+    "same_source_url": [
+     "https://u.3seq.com/video/modablaj-guller-ve-gunahlar-episode-49-h3hs/"
+    ],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "ب100وش",
+    "season": 0,
+    "ep": 22
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 1093,
+    "size": 51051221,
+    "caption": "بـ 100 وش — الحلقة 22",
+    "urls": [
+     "https://u.3seq.com/video/modablaj-guller-ve-gunahlar-episode-48-84am/"
+    ]
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 1093,
+    "size": 53753694,
+    "caption": "بـ 100 وش الحلقة 22",
+    "urls": [
+     "https://u.3seq.com/video/modablaj-guller-ve-gunahlar-episode-48-84am/"
+    ]
+   },
+   "evidence": {
+    "same_source_url": [
+     "https://u.3seq.com/video/modablaj-guller-ve-gunahlar-episode-48-84am/"
+    ],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "ب100وش",
+    "season": 0,
+    "ep": 21
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 1092,
+    "size": 51169271,
+    "caption": "بـ 100 وش — الحلقة 21",
+    "urls": [
+     "https://u.3seq.com/video/modablaj-guller-ve-gunahlar-episode-47-jz75/"
+    ]
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 1092,
+    "size": 50342533,
+    "caption": "بـ 100 وش الحلقة 21",
+    "urls": [
+     "https://u.3seq.com/video/modablaj-guller-ve-gunahlar-episode-47-jz75/"
+    ]
+   },
+   "evidence": {
+    "same_source_url": [
+     "https://u.3seq.com/video/modablaj-guller-ve-gunahlar-episode-47-jz75/"
+    ],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "ب100وش",
+    "season": 0,
+    "ep": 20
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 1091,
+    "size": 54478206,
+    "caption": "بـ 100 وش — الحلقة 20",
+    "urls": [
+     "https://u.3seq.com/video/modablaj-guller-ve-gunahlar-episode-46-ence/"
+    ]
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 1091,
+    "size": 59859884,
+    "caption": "بـ 100 وش الحلقة 20",
+    "urls": [
+     "https://u.3seq.com/video/modablaj-guller-ve-gunahlar-episode-46-ence/"
+    ]
+   },
+   "evidence": {
+    "same_source_url": [
+     "https://u.3seq.com/video/modablaj-guller-ve-gunahlar-episode-46-ence/"
+    ],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "ب100وش",
+    "season": 0,
+    "ep": 19
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 1090,
+    "size": 54618855,
+    "caption": "بـ 100 وش — الحلقة 19",
+    "urls": [
+     "https://u.3seq.com/video/modablaj-guller-ve-gunahlar-episode-45-jmot/"
+    ]
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 1090,
+    "size": 57850187,
+    "caption": "بـ 100 وش الحلقة 19",
+    "urls": [
+     "https://u.3seq.com/video/modablaj-guller-ve-gunahlar-episode-45-jmot/"
+    ]
+   },
+   "evidence": {
+    "same_source_url": [
+     "https://u.3seq.com/video/modablaj-guller-ve-gunahlar-episode-45-jmot/"
+    ],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "ب100وش",
+    "season": 0,
+    "ep": 18
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 1089,
+    "size": 57381424,
+    "caption": "بـ 100 وش — الحلقة 18",
+    "urls": [
+     "https://u.3seq.com/video/modablaj-guller-ve-gunahlar-episode-44-3gcy/"
+    ]
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 1089,
+    "size": 56985538,
+    "caption": "بـ 100 وش الحلقة 18",
+    "urls": [
+     "https://u.3seq.com/video/modablaj-guller-ve-gunahlar-episode-44-3gcy/"
+    ]
+   },
+   "evidence": {
+    "same_source_url": [
+     "https://u.3seq.com/video/modablaj-guller-ve-gunahlar-episode-44-3gcy/"
+    ],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "ب100وش",
+    "season": 0,
+    "ep": 17
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 1088,
+    "size": 54175909,
+    "caption": "بـ 100 وش — الحلقة 17",
+    "urls": [
+     "https://u.3seq.com/video/modablaj-guller-ve-gunahlar-episode-43-jc1q/"
+    ]
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 1088,
+    "size": 58975389,
+    "caption": "بـ 100 وش الحلقة 17",
+    "urls": [
+     "https://u.3seq.com/video/modablaj-guller-ve-gunahlar-episode-43-jc1q/"
+    ]
+   },
+   "evidence": {
+    "same_source_url": [
+     "https://u.3seq.com/video/modablaj-guller-ve-gunahlar-episode-43-jc1q/"
+    ],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "ب100وش",
+    "season": 0,
+    "ep": 16
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 1087,
+    "size": 56141746,
+    "caption": "بـ 100 وش — الحلقة 16",
+    "urls": [
+     "https://u.3seq.com/video/modablaj-guller-ve-gunahlar-episode-42-745k/"
+    ]
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 1087,
+    "size": 57895463,
+    "caption": "بـ 100 وش الحلقة 16",
+    "urls": [
+     "https://u.3seq.com/video/modablaj-guller-ve-gunahlar-episode-42-745k/"
+    ]
+   },
+   "evidence": {
+    "same_source_url": [
+     "https://u.3seq.com/video/modablaj-guller-ve-gunahlar-episode-42-745k/"
+    ],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "ب100وش",
+    "season": 0,
+    "ep": 15
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 1086,
+    "size": 54829516,
+    "caption": "بـ 100 وش — الحلقة 15",
+    "urls": [
+     "https://u.3seq.com/video/modablaj-guller-ve-gunahlar-episode-41-tx08/"
+    ]
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 1086,
+    "size": 59173109,
+    "caption": "بـ 100 وش الحلقة 15",
+    "urls": [
+     "https://u.3seq.com/video/modablaj-guller-ve-gunahlar-episode-41-tx08/"
+    ]
+   },
+   "evidence": {
+    "same_source_url": [
+     "https://u.3seq.com/video/modablaj-guller-ve-gunahlar-episode-41-tx08/"
+    ],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "ب100وش",
+    "season": 0,
+    "ep": 14
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 1085,
+    "size": 55354977,
+    "caption": "بـ 100 وش — الحلقة 14",
+    "urls": [
+     "https://u.3seq.com/video/modablaj-guller-ve-gunahlar-episode-39-afpv/"
+    ]
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 1085,
+    "size": 50703027,
+    "caption": "بـ 100 وش الحلقة 14",
+    "urls": [
+     "https://u.3seq.com/video/modablaj-guller-ve-gunahlar-episode-39-afpv/"
+    ]
+   },
+   "evidence": {
+    "same_source_url": [
+     "https://u.3seq.com/video/modablaj-guller-ve-gunahlar-episode-39-afpv/"
+    ],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "ب100وش",
+    "season": 0,
+    "ep": 13
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 1084,
+    "size": 56774680,
+    "caption": "بـ 100 وش — الحلقة 13",
+    "urls": [
+     "https://u.3seq.com/video/modablaj-guller-ve-gunahlar-episode-38-11g3/"
+    ]
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 1084,
+    "size": 59375365,
+    "caption": "بـ 100 وش الحلقة 13",
+    "urls": [
+     "https://u.3seq.com/video/modablaj-guller-ve-gunahlar-episode-38-11g3/"
+    ]
+   },
+   "evidence": {
+    "same_source_url": [
+     "https://u.3seq.com/video/modablaj-guller-ve-gunahlar-episode-38-11g3/"
+    ],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "ب100وش",
+    "season": 0,
+    "ep": 12
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 1083,
+    "size": 59879784,
+    "caption": "بـ 100 وش — الحلقة 12",
+    "urls": [
+     "https://u.3seq.com/video/guller-ve-gunahlar-episode-37/"
+    ]
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 1083,
+    "size": 60638646,
+    "caption": "بـ 100 وش الحلقة 12",
+    "urls": [
+     "https://u.3seq.com/video/guller-ve-gunahlar-episode-37/"
+    ]
+   },
+   "evidence": {
+    "same_source_url": [
+     "https://u.3seq.com/video/guller-ve-gunahlar-episode-37/"
+    ],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "ب100وش",
+    "season": 0,
+    "ep": 11
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 1082,
+    "size": 58432883,
+    "caption": "بـ 100 وش — الحلقة 11",
+    "urls": [
+     "https://u.3seq.com/video/guller-ve-gunahlar-episode-36/"
+    ]
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 1082,
+    "size": 54509669,
+    "caption": "بـ 100 وش الحلقة 11",
+    "urls": [
+     "https://u.3seq.com/video/guller-ve-gunahlar-episode-36/"
+    ]
+   },
+   "evidence": {
+    "same_source_url": [
+     "https://u.3seq.com/video/guller-ve-gunahlar-episode-36/"
+    ],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "ب100وش",
+    "season": 0,
+    "ep": 10
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 1081,
+    "size": 54213326,
+    "caption": "بـ 100 وش — الحلقة 10",
+    "urls": [
+     "https://u.3seq.com/video/guller-ve-gunahlar-episode-35-11tj/"
+    ]
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 1081,
+    "size": 46483568,
+    "caption": "بـ 100 وش الحلقة 10",
+    "urls": [
+     "https://u.3seq.com/video/guller-ve-gunahlar-episode-35-11tj/"
+    ]
+   },
+   "evidence": {
+    "same_source_url": [
+     "https://u.3seq.com/video/guller-ve-gunahlar-episode-35-11tj/"
+    ],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "ب100وش",
+    "season": 0,
+    "ep": 9
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 1080,
+    "size": 54722362,
+    "caption": "بـ 100 وش — الحلقة 9",
+    "urls": [
+     "https://u.3seq.com/video/guller-ve-gunahlar-episode-34-t89q/"
+    ]
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 1080,
+    "size": 56869199,
+    "caption": "بـ 100 وش الحلقة 9",
+    "urls": [
+     "https://u.3seq.com/video/guller-ve-gunahlar-episode-34-t89q/"
+    ]
+   },
+   "evidence": {
+    "same_source_url": [
+     "https://u.3seq.com/video/guller-ve-gunahlar-episode-34-t89q/"
+    ],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "ب100وش",
+    "season": 0,
+    "ep": 8
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 1079,
+    "size": 52794230,
+    "caption": "بـ 100 وش — الحلقة 8",
+    "urls": [
+     "https://u.3seq.com/video/guller-ve-gunahlar-episode-33-qstg/"
+    ]
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 1079,
+    "size": 57245382,
+    "caption": "بـ 100 وش الحلقة 8",
+    "urls": [
+     "https://u.3seq.com/video/guller-ve-gunahlar-episode-33-qstg/"
+    ]
+   },
+   "evidence": {
+    "same_source_url": [
+     "https://u.3seq.com/video/guller-ve-gunahlar-episode-33-qstg/"
+    ],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "ب100وش",
+    "season": 0,
+    "ep": 7
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 1078,
+    "size": 51586930,
+    "caption": "بـ 100 وش — الحلقة 7",
+    "urls": [
+     "https://u.3seq.com/video/guller-ve-gunahlar-episode-32-fpgr/"
+    ]
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 1078,
+    "size": 49527543,
+    "caption": "بـ 100 وش الحلقة 7",
+    "urls": [
+     "https://u.3seq.com/video/guller-ve-gunahlar-episode-32-fpgr/"
+    ]
+   },
+   "evidence": {
+    "same_source_url": [
+     "https://u.3seq.com/video/guller-ve-gunahlar-episode-32-fpgr/"
+    ],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "ب100وش",
+    "season": 0,
+    "ep": 6
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 1077,
+    "size": 53018257,
+    "caption": "بـ 100 وش — الحلقة 6",
+    "urls": [
+     "https://u.3seq.com/video/guller-ve-gunahlar-episode-31/"
+    ]
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 1077,
+    "size": 53734656,
+    "caption": "بـ 100 وش الحلقة 6",
+    "urls": [
+     "https://u.3seq.com/video/guller-ve-gunahlar-episode-31/"
+    ]
+   },
+   "evidence": {
+    "same_source_url": [
+     "https://u.3seq.com/video/guller-ve-gunahlar-episode-31/"
+    ],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "ب100وش",
+    "season": 0,
+    "ep": 5
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 1076,
+    "size": 58300461,
+    "caption": "بـ 100 وش — الحلقة 5",
+    "urls": [
+     "https://u.3seq.com/video/guller-ve-gunahlar-episode-28-2fra/"
+    ]
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 1076,
+    "size": 51531861,
+    "caption": "بـ 100 وش الحلقة 5",
+    "urls": [
+     "https://u.3seq.com/video/guller-ve-gunahlar-episode-28-2fra/"
+    ]
+   },
+   "evidence": {
+    "same_source_url": [
+     "https://u.3seq.com/video/guller-ve-gunahlar-episode-28-2fra/"
+    ],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "ب100وش",
+    "season": 0,
+    "ep": 4
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 1075,
+    "size": 53359091,
+    "caption": "بـ 100 وش — الحلقة 4",
+    "urls": [
+     "https://u.3seq.com/video/guller-ve-gunahlar-episode-27-fdsm/"
+    ]
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 1075,
+    "size": 53343225,
+    "caption": "بـ 100 وش الحلقة 4",
+    "urls": [
+     "https://u.3seq.com/video/guller-ve-gunahlar-episode-27-fdsm/"
+    ]
+   },
+   "evidence": {
+    "same_source_url": [
+     "https://u.3seq.com/video/guller-ve-gunahlar-episode-27-fdsm/"
+    ],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "ب100وش",
+    "season": 0,
+    "ep": 2
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 1073,
+    "size": 55129655,
+    "caption": "بـ 100 وش — الحلقة 2",
+    "urls": []
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 1073,
+    "size": 58379390,
+    "caption": "بـ 100 وش الحلقة 2",
+    "urls": []
+   },
+   "evidence": {
+    "same_source_url": [],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "ب100وش",
+    "season": 0,
+    "ep": 1
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 1072,
+    "size": 53751366,
+    "caption": "بـ 100 وش — الحلقة 1",
+    "urls": []
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 1072,
+    "size": 49384177,
+    "caption": "بـ 100 وش الحلقة 1",
+    "urls": []
+   },
+   "evidence": {
+    "same_source_url": [],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "فيكلاسبوعيومجمعه",
+    "season": 0,
+    "ep": 10
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 1071,
+    "size": 53946811,
+    "caption": "فى كل اسبوع يوم جمعة — الحلقة 10",
+    "urls": []
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 1071,
+    "size": 65254250,
+    "caption": "فى كل اسبوع يوم جمعة الحلقة 10",
+    "urls": []
+   },
+   "evidence": {
+    "same_source_url": [],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "فيكلاسبوعيومجمعه",
+    "season": 0,
+    "ep": 9
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 1070,
+    "size": 60887036,
+    "caption": "فى كل اسبوع يوم جمعة — الحلقة 9",
+    "urls": []
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 1070,
+    "size": 47154741,
+    "caption": "فى كل اسبوع يوم جمعة الحلقة 9",
+    "urls": []
+   },
+   "evidence": {
+    "same_source_url": [],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "فيكلاسبوعيومجمعه",
+    "season": 0,
+    "ep": 8
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 1069,
+    "size": 52030332,
+    "caption": "فى كل اسبوع يوم جمعة — الحلقة 8",
+    "urls": []
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 1069,
+    "size": 43826267,
+    "caption": "فى كل اسبوع يوم جمعة الحلقة 8",
+    "urls": []
+   },
+   "evidence": {
+    "same_source_url": [],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "فيكلاسبوعيومجمعه",
+    "season": 0,
+    "ep": 7
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 1068,
+    "size": 58543119,
+    "caption": "فى كل اسبوع يوم جمعة — الحلقة 7",
+    "urls": []
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 1068,
+    "size": 48688939,
+    "caption": "فى كل اسبوع يوم جمعة الحلقة 7",
+    "urls": []
+   },
+   "evidence": {
+    "same_source_url": [],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "فيكلاسبوعيومجمعه",
+    "season": 0,
+    "ep": 6
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 1067,
+    "size": 52686422,
+    "caption": "فى كل اسبوع يوم جمعة — الحلقة 6",
+    "urls": []
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 1067,
+    "size": 61391398,
+    "caption": "فى كل اسبوع يوم جمعة الحلقة 6",
+    "urls": []
+   },
+   "evidence": {
+    "same_source_url": [],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "فيكلاسبوعيومجمعه",
+    "season": 0,
+    "ep": 5
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 1066,
+    "size": 56109054,
+    "caption": "فى كل اسبوع يوم جمعة — الحلقة 5",
+    "urls": []
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 1066,
+    "size": 45214115,
+    "caption": "فى كل اسبوع يوم جمعة الحلقة 5",
+    "urls": []
+   },
+   "evidence": {
+    "same_source_url": [],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "فيكلاسبوعيومجمعه",
+    "season": 0,
+    "ep": 4
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 1065,
+    "size": 51217754,
+    "caption": "فى كل اسبوع يوم جمعة — الحلقة 4",
+    "urls": []
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 1065,
+    "size": 48494384,
+    "caption": "فى كل اسبوع يوم جمعة الحلقة 4",
+    "urls": []
+   },
+   "evidence": {
+    "same_source_url": [],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "فيكلاسبوعيومجمعه",
+    "season": 0,
+    "ep": 3
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 1064,
+    "size": 56056179,
+    "caption": "فى كل اسبوع يوم جمعة — الحلقة 3",
+    "urls": []
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 1064,
+    "size": 63640703,
+    "caption": "فى كل اسبوع يوم جمعة الحلقة 3",
+    "urls": []
+   },
+   "evidence": {
+    "same_source_url": [],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "فيكلاسبوعيومجمعه",
+    "season": 0,
+    "ep": 2
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 1063,
+    "size": 53451676,
+    "caption": "فى كل اسبوع يوم جمعة — الحلقة 2",
+    "urls": []
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 1063,
+    "size": 52141689,
+    "caption": "فى كل اسبوع يوم جمعة الحلقة 2",
+    "urls": []
+   },
+   "evidence": {
+    "same_source_url": [],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "فيكلاسبوعيومجمعه",
+    "season": 0,
+    "ep": 1
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 1062,
+    "size": 56210525,
+    "caption": "فى كل اسبوع يوم جمعة — الحلقة 1",
+    "urls": []
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 1062,
+    "size": 53685291,
+    "caption": "فى كل اسبوع يوم جمعة الحلقة 1",
+    "urls": []
+   },
+   "evidence": {
+    "same_source_url": [],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "ضربهمعلم",
+    "season": 0,
+    "ep": 38
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 1007,
+    "size": 59559958,
+    "caption": "ضربة معلم — الحلقة 38",
+    "urls": []
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 1007,
+    "size": 118208962,
+    "caption": "ضربة معلم الحلقة 38",
+    "urls": []
+   },
+   "evidence": {
+    "same_source_url": [],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "ضربهمعلم",
+    "season": 0,
+    "ep": 3
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 972,
+    "size": 36404689,
+    "caption": "ضربة معلم — الحلقة 3",
+    "urls": [
+     "https://yam.ahwaktv.net/watch.php?vid=Bf911f143"
+    ]
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 972,
+    "size": 148322622,
+    "caption": "ضربة معلم الحلقة 3",
+    "urls": [
+     "https://yam.ahwaktv.net/watch.php?vid=Bf911f143"
+    ]
+   },
+   "evidence": {
+    "same_source_url": [
+     "https://yam.ahwaktv.net/watch.php?vid=Bf911f143"
+    ],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "ضربهمعلم",
+    "season": 0,
+    "ep": 2
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 971,
+    "size": 48104207,
+    "caption": "ضربة معلم — الحلقة 2",
+    "urls": []
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 971,
+    "size": 137248850,
+    "caption": "ضربة معلم الحلقة 2",
+    "urls": []
+   },
+   "evidence": {
+    "same_source_url": [],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "ضربهمعلم",
+    "season": 0,
+    "ep": 1
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 970,
+    "size": 45632179,
+    "caption": "ضربة معلم — الحلقة 1",
+    "urls": [
+     "https://yam.ahwaktv.net/watch.php?vid=Ff9318b4c"
+    ]
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 970,
+    "size": 152689729,
+    "caption": "ضربة معلم الحلقة 1",
+    "urls": [
+     "https://yam.ahwaktv.net/watch.php?vid=Ff9318b4c"
+    ]
+   },
+   "evidence": {
+    "same_source_url": [
+     "https://yam.ahwaktv.net/watch.php?vid=Ff9318b4c"
+    ],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "المداح",
+    "season": 0,
+    "ep": 26
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 942,
+    "size": 37590995,
+    "caption": "المداح — الحلقة 26",
+    "urls": [
+     "https://yam.ahwaktv.net/watch.php?vid=6533Ed9f2"
+    ]
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 636,
+    "size": 193066655,
+    "caption": "",
+    "urls": []
+   },
+   "evidence": {
+    "same_source_url": [],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "المداح",
+    "season": 0,
+    "ep": 24
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 865,
+    "size": 29600810,
+    "caption": "المداح — الحلقة 24",
+    "urls": [
+     "https://yam.ahwaktv.net/watch.php?vid=4Ae52cf44"
+    ]
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 634,
+    "size": 190664872,
+    "caption": "",
+    "urls": []
+   },
+   "evidence": {
+    "same_source_url": [],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "المداح",
+    "season": 0,
+    "ep": 22
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 863,
+    "size": 28232136,
+    "caption": "المداح — الحلقة 22",
+    "urls": [
+     "https://yam.ahwaktv.net/watch.php?vid=0B6221794"
+    ]
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 632,
+    "size": 201062556,
+    "caption": "",
+    "urls": []
+   },
+   "evidence": {
+    "same_source_url": [],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "المداح",
+    "season": 0,
+    "ep": 20
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 861,
+    "size": 27092437,
+    "caption": "المداح — الحلقة 20",
+    "urls": [
+     "https://yam.ahwaktv.net/watch.php?vid=A5540e60f"
+    ]
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 630,
+    "size": 193508502,
+    "caption": "",
+    "urls": []
+   },
+   "evidence": {
+    "same_source_url": [],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "المداح",
+    "season": 0,
+    "ep": 18
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 859,
+    "size": 27089911,
+    "caption": "المداح — الحلقة 18",
+    "urls": [
+     "https://yam.ahwaktv.net/watch.php?vid=6E9d88bee"
+    ]
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 628,
+    "size": 205201333,
+    "caption": "",
+    "urls": []
+   },
+   "evidence": {
+    "same_source_url": [],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "المداح",
+    "season": 0,
+    "ep": 16
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 857,
+    "size": 36094329,
+    "caption": "المداح — الحلقة 16",
+    "urls": [
+     "https://yam.ahwaktv.net/watch.php?vid=Bb39eac32"
+    ]
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 626,
+    "size": 196614419,
+    "caption": "",
+    "urls": []
+   },
+   "evidence": {
+    "same_source_url": [],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "المداح",
+    "season": 0,
+    "ep": 14
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 855,
+    "size": 28105209,
+    "caption": "المداح — الحلقة 14",
+    "urls": []
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 624,
+    "size": 184012964,
+    "caption": "",
+    "urls": []
+   },
+   "evidence": {
+    "same_source_url": [],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "المداح",
+    "season": 0,
+    "ep": 12
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 853,
+    "size": 37083194,
+    "caption": "المداح — الحلقة 12",
+    "urls": []
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 622,
+    "size": 181060612,
+    "caption": "",
+    "urls": []
+   },
+   "evidence": {
+    "same_source_url": [],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "المداح",
+    "season": 0,
+    "ep": 10
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 851,
+    "size": 38888055,
+    "caption": "المداح — الحلقة 10",
+    "urls": []
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 620,
+    "size": 208248724,
+    "caption": "",
+    "urls": []
+   },
+   "evidence": {
+    "same_source_url": [],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "المداح",
+    "season": 0,
+    "ep": 8
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 849,
+    "size": 38528556,
+    "caption": "المداح — الحلقة 8",
+    "urls": []
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 618,
+    "size": 191106710,
+    "caption": "",
+    "urls": []
+   },
+   "evidence": {
+    "same_source_url": [],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "المداح",
+    "season": 0,
+    "ep": 6
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 847,
+    "size": 39072921,
+    "caption": "المداح — الحلقة 6",
+    "urls": []
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 616,
+    "size": 205942396,
+    "caption": "",
+    "urls": []
+   },
+   "evidence": {
+    "same_source_url": [],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "المداح",
+    "season": 0,
+    "ep": 4
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 845,
+    "size": 31284389,
+    "caption": "المداح — الحلقة 4",
+    "urls": []
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 614,
+    "size": 219895176,
+    "caption": "",
+    "urls": []
+   },
+   "evidence": {
+    "same_source_url": [],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "المداح",
+    "season": 0,
+    "ep": 2
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 843,
+    "size": 40635902,
+    "caption": "المداح — الحلقة 2",
+    "urls": []
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 612,
+    "size": 228764131,
+    "caption": "",
+    "urls": []
+   },
+   "evidence": {
+    "same_source_url": [],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "المداح",
+    "season": 0,
+    "ep": 1
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 842,
+    "size": 56343303,
+    "caption": "المداح — الحلقة 1",
+    "urls": []
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 611,
+    "size": 226509695,
+    "caption": "",
+    "urls": []
+   },
+   "evidence": {
+    "same_source_url": [],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "منتهيالصلاحيه",
+    "season": 0,
+    "ep": 1
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 840,
+    "size": 73899388,
+    "caption": "منتهي الصلاحيه — الحلقة 1",
+    "urls": []
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 834,
+    "size": 132071873,
+    "caption": "",
+    "urls": []
+   },
+   "evidence": {
+    "same_source_url": [],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "لامشمسيه",
+    "season": 0,
+    "ep": 1
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 824,
+    "size": 51079941,
+    "caption": "لام شمسيه — الحلقة 1",
+    "urls": []
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 824,
+    "size": 175555417,
+    "caption": "مسلسل لام شمسيه",
+    "urls": []
+   },
+   "evidence": {
+    "same_source_url": [],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "الحلانجي",
+    "season": 0,
+    "ep": 1
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 793,
+    "size": 51701085,
+    "caption": "الحلانجي — الحلقة 1",
+    "urls": [
+     "https://larooza.study/video.php?vid=2859e5735"
+    ]
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 793,
+    "size": 124929842,
+    "caption": "مسلسل الحلانجي",
+    "urls": [
+     "https://larooza.study/video.php?vid=2859e5735"
+    ]
+   },
+   "evidence": {
+    "same_source_url": [
+     "https://larooza.study/video.php?vid=2859e5735"
+    ],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "سيدالناس",
+    "season": 0,
+    "ep": 1
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 760,
+    "size": 64281096,
+    "caption": "سيد الناس — الحلقة 1",
+    "urls": []
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 760,
+    "size": 150766417,
+    "caption": "مسلسل سيد الناس",
+    "urls": []
+   },
+   "evidence": {
+    "same_source_url": [],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "الفليلهوليله",
+    "season": 0,
+    "ep": 13
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 609,
+    "size": 58102464,
+    "caption": "الف ليلة وليلة: جودر — الحلقة 13",
+    "urls": []
+   },
+   "extra": {
+    "ch": "shoofcima",
+    "mid": 577,
+    "size": 57201123,
+    "caption": "الف ليله وليله — الحلقة 13",
+    "urls": []
+   },
+   "evidence": {
+    "same_source_url": [],
+    "same_size": false,
+    "same_channel": true
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "الفليلهوليله",
+    "season": 0,
+    "ep": 13
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 609,
+    "size": 58102464,
+    "caption": "الف ليلة وليلة: جودر — الحلقة 13",
+    "urls": []
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 577,
+    "size": 115968039,
+    "caption": "الف ليله وليله حلقة 13",
+    "urls": []
+   },
+   "evidence": {
+    "same_source_url": [],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "الفليلهوليله",
+    "season": 0,
+    "ep": 13
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 609,
+    "size": 58102464,
+    "caption": "الف ليلة وليلة: جودر — الحلقة 13",
+    "urls": []
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 609,
+    "size": 84701499,
+    "caption": "الف ليلة وليلة: جودر الحلقة 13",
+    "urls": []
+   },
+   "evidence": {
+    "same_source_url": [],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "الفليلهوليله",
+    "season": 0,
+    "ep": 10
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 574,
+    "size": 58903586,
+    "caption": "الف ليله وليله — الحلقة 10",
+    "urls": []
+   },
+   "extra": {
+    "ch": "shoofcima",
+    "mid": 608,
+    "size": 52515641,
+    "caption": "الف ليلة وليلة: جودر — الحلقة 10",
+    "urls": []
+   },
+   "evidence": {
+    "same_source_url": [],
+    "same_size": false,
+    "same_channel": true
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "الفليلهوليله",
+    "season": 0,
+    "ep": 10
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 574,
+    "size": 58903586,
+    "caption": "الف ليله وليله — الحلقة 10",
+    "urls": []
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 574,
+    "size": 214395746,
+    "caption": "الف ليله وليله حلقة 10",
+    "urls": []
+   },
+   "evidence": {
+    "same_source_url": [],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "الفليلهوليله",
+    "season": 0,
+    "ep": 10
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 574,
+    "size": 58903586,
+    "caption": "الف ليله وليله — الحلقة 10",
+    "urls": []
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 608,
+    "size": 73991930,
+    "caption": "الف ليلة وليلة: جودر الحلقة 10",
+    "urls": []
+   },
+   "evidence": {
+    "same_source_url": [],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "الفليلهوليله",
+    "season": 0,
+    "ep": 11
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 575,
+    "size": 56786540,
+    "caption": "الف ليله وليله — الحلقة 11",
+    "urls": []
+   },
+   "extra": {
+    "ch": "shoofcima",
+    "mid": 607,
+    "size": 55312525,
+    "caption": "الف ليلة وليلة: جودر — الحلقة 11",
+    "urls": []
+   },
+   "evidence": {
+    "same_source_url": [],
+    "same_size": false,
+    "same_channel": true
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "الفليلهوليله",
+    "season": 0,
+    "ep": 11
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 575,
+    "size": 56786540,
+    "caption": "الف ليله وليله — الحلقة 11",
+    "urls": []
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 575,
+    "size": 215577298,
+    "caption": "الف ليله وليله حلقة 11",
+    "urls": []
+   },
+   "evidence": {
+    "same_source_url": [],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "الفليلهوليله",
+    "season": 0,
+    "ep": 11
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 575,
+    "size": 56786540,
+    "caption": "الف ليله وليله — الحلقة 11",
+    "urls": []
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 607,
+    "size": 59582592,
+    "caption": "الف ليلة وليلة: جودر الحلقة 11",
+    "urls": []
+   },
+   "evidence": {
+    "same_source_url": [],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "الفليلهوليله",
+    "season": 0,
+    "ep": 14
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 578,
+    "size": 56131362,
+    "caption": "الف ليله وليله — الحلقة 14",
+    "urls": []
+   },
+   "extra": {
+    "ch": "shoofcima",
+    "mid": 606,
+    "size": 50363408,
+    "caption": "الف ليلة وليلة: جودر — الحلقة 14",
+    "urls": []
+   },
+   "evidence": {
+    "same_source_url": [],
+    "same_size": false,
+    "same_channel": true
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "الفليلهوليله",
+    "season": 0,
+    "ep": 14
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 578,
+    "size": 56131362,
+    "caption": "الف ليله وليله — الحلقة 14",
+    "urls": []
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 578,
+    "size": 206473781,
+    "caption": "الف ليله وليله حلقة 14",
+    "urls": []
+   },
+   "evidence": {
+    "same_source_url": [],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "الفليلهوليله",
+    "season": 0,
+    "ep": 14
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 578,
+    "size": 56131362,
+    "caption": "الف ليله وليله — الحلقة 14",
+    "urls": []
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 606,
+    "size": 47269843,
+    "caption": "الف ليلة وليلة: جودر الحلقة 14",
+    "urls": []
+   },
+   "evidence": {
+    "same_source_url": [],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "الفليلهوليله",
+    "season": 0,
+    "ep": 15
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 605,
+    "size": 60110976,
+    "caption": "الف ليلة وليلة: جودر — الحلقة 15",
+    "urls": []
+   },
+   "extra": {
+    "ch": "shoofcima",
+    "mid": 579,
+    "size": 58598391,
+    "caption": "الف ليله وليله — الحلقة 15",
+    "urls": []
+   },
+   "evidence": {
+    "same_source_url": [],
+    "same_size": false,
+    "same_channel": true
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "الفليلهوليله",
+    "season": 0,
+    "ep": 15
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 605,
+    "size": 60110976,
+    "caption": "الف ليلة وليلة: جودر — الحلقة 15",
+    "urls": []
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 579,
+    "size": 193501112,
+    "caption": "الف ليله وليله حلقة 15",
+    "urls": []
+   },
+   "evidence": {
+    "same_source_url": [],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "الفليلهوليله",
+    "season": 0,
+    "ep": 15
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 605,
+    "size": 60110976,
+    "caption": "الف ليلة وليلة: جودر — الحلقة 15",
+    "urls": []
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 605,
+    "size": 44334523,
+    "caption": "الف ليلة وليلة: جودر الحلقة 15",
+    "urls": []
+   },
+   "evidence": {
+    "same_source_url": [],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "الفليلهوليله",
+    "season": 0,
+    "ep": 12
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 576,
+    "size": 55985618,
+    "caption": "الف ليله وليله — الحلقة 12",
+    "urls": []
+   },
+   "extra": {
+    "ch": "shoofcima",
+    "mid": 604,
+    "size": 52458241,
+    "caption": "الف ليلة وليلة: جودر — الحلقة 12",
+    "urls": []
+   },
+   "evidence": {
+    "same_source_url": [],
+    "same_size": false,
+    "same_channel": true
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "الفليلهوليله",
+    "season": 0,
+    "ep": 12
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 576,
+    "size": 55985618,
+    "caption": "الف ليله وليله — الحلقة 12",
+    "urls": []
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 576,
+    "size": 203367414,
+    "caption": "الف ليله وليله حلقة 12",
+    "urls": []
+   },
+   "evidence": {
+    "same_source_url": [],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "الفليلهوليله",
+    "season": 0,
+    "ep": 12
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 576,
+    "size": 55985618,
+    "caption": "الف ليله وليله — الحلقة 12",
+    "urls": []
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 604,
+    "size": 48533243,
+    "caption": "الف ليلة وليلة: جودر الحلقة 12",
+    "urls": []
+   },
+   "evidence": {
+    "same_source_url": [],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "الفليلهوليله",
+    "season": 0,
+    "ep": 9
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 573,
+    "size": 59873847,
+    "caption": "الف ليله وليله — الحلقة 9",
+    "urls": []
+   },
+   "extra": {
+    "ch": "shoofcima",
+    "mid": 603,
+    "size": 54889854,
+    "caption": "الف ليلة وليلة: جودر — الحلقة 9",
+    "urls": []
+   },
+   "evidence": {
+    "same_source_url": [],
+    "same_size": false,
+    "same_channel": true
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "الفليلهوليله",
+    "season": 0,
+    "ep": 9
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 573,
+    "size": 59873847,
+    "caption": "الف ليله وليله — الحلقة 9",
+    "urls": []
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 573,
+    "size": 533942846,
+    "caption": "الف ليله وليله حلقة 9",
+    "urls": []
+   },
+   "evidence": {
+    "same_source_url": [],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "الفليلهوليله",
+    "season": 0,
+    "ep": 9
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 573,
+    "size": 59873847,
+    "caption": "الف ليله وليله — الحلقة 9",
+    "urls": []
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 603,
+    "size": 57501727,
+    "caption": "الف ليلة وليلة: جودر الحلقة 9",
+    "urls": []
+   },
+   "evidence": {
+    "same_source_url": [],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "الفليلهوليله",
+    "season": 0,
+    "ep": 8
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 572,
+    "size": 56959477,
+    "caption": "الف ليله وليله — الحلقة 8",
+    "urls": []
+   },
+   "extra": {
+    "ch": "shoofcima",
+    "mid": 602,
+    "size": 52637462,
+    "caption": "الف ليلة وليلة: جودر — الحلقة 8",
+    "urls": []
+   },
+   "evidence": {
+    "same_source_url": [],
+    "same_size": false,
+    "same_channel": true
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "الفليلهوليله",
+    "season": 0,
+    "ep": 8
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 572,
+    "size": 56959477,
+    "caption": "الف ليله وليله — الحلقة 8",
+    "urls": []
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 572,
+    "size": 200448516,
+    "caption": "الف ليله وليله حلقة 8",
+    "urls": []
+   },
+   "evidence": {
+    "same_source_url": [],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "الفليلهوليله",
+    "season": 0,
+    "ep": 8
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 572,
+    "size": 56959477,
+    "caption": "الف ليله وليله — الحلقة 8",
+    "urls": []
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 602,
+    "size": 61642873,
+    "caption": "الف ليلة وليلة: جودر الحلقة 8",
+    "urls": []
+   },
+   "evidence": {
+    "same_source_url": [],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "الفليلهوليله",
+    "season": 0,
+    "ep": 7
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 571,
+    "size": 59952687,
+    "caption": "الف ليله وليله — الحلقة 7",
+    "urls": []
+   },
+   "extra": {
+    "ch": "shoofcima",
+    "mid": 601,
+    "size": 54025148,
+    "caption": "الف ليلة وليلة: جودر — الحلقة 7",
+    "urls": []
+   },
+   "evidence": {
+    "same_source_url": [],
+    "same_size": false,
+    "same_channel": true
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "الفليلهوليله",
+    "season": 0,
+    "ep": 7
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 571,
+    "size": 59952687,
+    "caption": "الف ليله وليله — الحلقة 7",
+    "urls": []
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 571,
+    "size": 197510955,
+    "caption": "الف ليله وليله حلقة 7",
+    "urls": []
+   },
+   "evidence": {
+    "same_source_url": [],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "الفليلهوليله",
+    "season": 0,
+    "ep": 7
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 571,
+    "size": 59952687,
+    "caption": "الف ليله وليله — الحلقة 7",
+    "urls": []
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 601,
+    "size": 63049714,
+    "caption": "الف ليلة وليلة: جودر الحلقة 7",
+    "urls": []
+   },
+   "evidence": {
+    "same_source_url": [],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "الفليلهوليله",
+    "season": 0,
+    "ep": 5
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 569,
+    "size": 62207779,
+    "caption": "الف ليله وليله — الحلقة 5",
+    "urls": []
+   },
+   "extra": {
+    "ch": "shoofcima",
+    "mid": 600,
+    "size": 50927020,
+    "caption": "الف ليلة وليلة: جودر — الحلقة 5",
+    "urls": []
+   },
+   "evidence": {
+    "same_source_url": [],
+    "same_size": false,
+    "same_channel": true
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "الفليلهوليله",
+    "season": 0,
+    "ep": 5
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 569,
+    "size": 62207779,
+    "caption": "الف ليله وليله — الحلقة 5",
+    "urls": []
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 569,
+    "size": 559172143,
+    "caption": "الف ليله وليله حلقة 5",
+    "urls": []
+   },
+   "evidence": {
+    "same_source_url": [],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "الفليلهوليله",
+    "season": 0,
+    "ep": 5
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 569,
+    "size": 62207779,
+    "caption": "الف ليله وليله — الحلقة 5",
+    "urls": []
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 600,
+    "size": 92244260,
+    "caption": "الف ليلة وليلة: جودر الحلقة 5",
+    "urls": []
+   },
+   "evidence": {
+    "same_source_url": [],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "الفليلهوليله",
+    "season": 0,
+    "ep": 6
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 570,
+    "size": 60782829,
+    "caption": "الف ليله وليله — الحلقة 6",
+    "urls": []
+   },
+   "extra": {
+    "ch": "shoofcima",
+    "mid": 599,
+    "size": 53574290,
+    "caption": "الف ليلة وليلة: جودر — الحلقة 6",
+    "urls": []
+   },
+   "evidence": {
+    "same_source_url": [],
+    "same_size": false,
+    "same_channel": true
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "الفليلهوليله",
+    "season": 0,
+    "ep": 6
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 570,
+    "size": 60782829,
+    "caption": "الف ليله وليله — الحلقة 6",
+    "urls": []
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 570,
+    "size": 227022017,
+    "caption": "الف ليله وليله حلقة 6",
+    "urls": []
+   },
+   "evidence": {
+    "same_source_url": [],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "الفليلهوليله",
+    "season": 0,
+    "ep": 6
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 570,
+    "size": 60782829,
+    "caption": "الف ليله وليله — الحلقة 6",
+    "urls": []
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 599,
+    "size": 73523946,
+    "caption": "الف ليلة وليلة: جودر الحلقة 6",
+    "urls": []
+   },
+   "evidence": {
+    "same_source_url": [],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "الفليلهوليله",
+    "season": 0,
+    "ep": 4
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 568,
+    "size": 60408853,
+    "caption": "الف ليله وليله — الحلقة 4",
+    "urls": []
+   },
+   "extra": {
+    "ch": "shoofcima",
+    "mid": 598,
+    "size": 54117886,
+    "caption": "الف ليلة وليلة: جودر — الحلقة 4",
+    "urls": []
+   },
+   "evidence": {
+    "same_source_url": [],
+    "same_size": false,
+    "same_channel": true
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "الفليلهوليله",
+    "season": 0,
+    "ep": 4
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 568,
+    "size": 60408853,
+    "caption": "الف ليله وليله — الحلقة 4",
+    "urls": []
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 568,
+    "size": 212542561,
+    "caption": "الف ليله وليله حلقة 4",
+    "urls": []
+   },
+   "evidence": {
+    "same_source_url": [],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "الفليلهوليله",
+    "season": 0,
+    "ep": 4
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 568,
+    "size": 60408853,
+    "caption": "الف ليله وليله — الحلقة 4",
+    "urls": []
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 598,
+    "size": 89820538,
+    "caption": "الف ليلة وليلة: جودر الحلقة 4",
+    "urls": []
+   },
+   "evidence": {
+    "same_source_url": [],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "الفليلهوليله",
+    "season": 0,
+    "ep": 1
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 565,
+    "size": 55108811,
+    "caption": "الف ليله وليله — الحلقة 1",
+    "urls": []
+   },
+   "extra": {
+    "ch": "shoofcima",
+    "mid": 597,
+    "size": 55078025,
+    "caption": "الف ليلة وليلة: جودر — الحلقة 1",
+    "urls": []
+   },
+   "evidence": {
+    "same_source_url": [],
+    "same_size": false,
+    "same_channel": true
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "الفليلهوليله",
+    "season": 0,
+    "ep": 1
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 565,
+    "size": 55108811,
+    "caption": "الف ليله وليله — الحلقة 1",
+    "urls": []
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 565,
+    "size": 297555221,
+    "caption": "الف ليله وليله حلقة 1",
+    "urls": []
+   },
+   "evidence": {
+    "same_source_url": [],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "الفليلهوليله",
+    "season": 0,
+    "ep": 1
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 565,
+    "size": 55108811,
+    "caption": "الف ليله وليله — الحلقة 1",
+    "urls": []
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 597,
+    "size": 101809188,
+    "caption": "الف ليلة وليلة: جودر الحلقة1",
+    "urls": []
+   },
+   "evidence": {
+    "same_source_url": [],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "الفليلهوليله",
+    "season": 0,
+    "ep": 3
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 567,
+    "size": 65760559,
+    "caption": "الف ليله وليله — الحلقة 3",
+    "urls": []
+   },
+   "extra": {
+    "ch": "shoofcima",
+    "mid": 596,
+    "size": 55932085,
+    "caption": "الف ليلة وليلة: جودر — الحلقة 3",
+    "urls": []
+   },
+   "evidence": {
+    "same_source_url": [],
+    "same_size": false,
+    "same_channel": true
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "الفليلهوليله",
+    "season": 0,
+    "ep": 3
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 567,
+    "size": 65760559,
+    "caption": "الف ليله وليله — الحلقة 3",
+    "urls": []
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 567,
+    "size": 205082002,
+    "caption": "الف ليله وليله حلقة 3",
+    "urls": []
+   },
+   "evidence": {
+    "same_source_url": [],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "الفليلهوليله",
+    "season": 0,
+    "ep": 3
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 567,
+    "size": 65760559,
+    "caption": "الف ليله وليله — الحلقة 3",
+    "urls": []
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 596,
+    "size": 87130344,
+    "caption": "الف ليلة وليلة: جودر الحلقة 3",
+    "urls": []
+   },
+   "evidence": {
+    "same_source_url": [],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "الفليلهوليله",
+    "season": 0,
+    "ep": 2
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 566,
+    "size": 61971817,
+    "caption": "الف ليله وليله — الحلقة 2",
+    "urls": []
+   },
+   "extra": {
+    "ch": "shoofcima",
+    "mid": 595,
+    "size": 57387697,
+    "caption": "الف ليلة وليلة: جودر — الحلقة 2",
+    "urls": []
+   },
+   "evidence": {
+    "same_source_url": [],
+    "same_size": false,
+    "same_channel": true
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "الفليلهوليله",
+    "season": 0,
+    "ep": 2
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 566,
+    "size": 61971817,
+    "caption": "الف ليله وليله — الحلقة 2",
+    "urls": []
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 566,
+    "size": 229448649,
+    "caption": "الف ليله وليله حلقة 2",
+    "urls": []
+   },
+   "evidence": {
+    "same_source_url": [],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "الفليلهوليله",
+    "season": 0,
+    "ep": 2
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 566,
+    "size": 61971817,
+    "caption": "الف ليله وليله — الحلقة 2",
+    "urls": []
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 595,
+    "size": 86751101,
+    "caption": "الف ليلة وليلة: جودر الحلقة 2",
+    "urls": []
+   },
+   "evidence": {
+    "same_source_url": [],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "الفليلهوليله",
+    "season": 0,
+    "ep": 30
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 593,
+    "size": 52919664,
+    "caption": "الف ليله وليله — الحلقة 30",
+    "urls": []
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 593,
+    "size": 128451914,
+    "caption": "الف ليله وليله حلقة 30",
+    "urls": []
+   },
+   "evidence": {
+    "same_source_url": [],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "الفليلهوليله",
+    "season": 0,
+    "ep": 29
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 592,
+    "size": 56128996,
+    "caption": "الف ليله وليله — الحلقة 29",
+    "urls": []
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 592,
+    "size": 198339033,
+    "caption": "الف ليله وليله حلقة 29",
+    "urls": []
+   },
+   "evidence": {
+    "same_source_url": [],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "الفليلهوليله",
+    "season": 0,
+    "ep": 28
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 591,
+    "size": 55515359,
+    "caption": "الف ليله وليله — الحلقة 28",
+    "urls": []
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 591,
+    "size": 111167365,
+    "caption": "الف ليله وليله حلقة 28",
+    "urls": []
+   },
+   "evidence": {
+    "same_source_url": [],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "الفليلهوليله",
+    "season": 0,
+    "ep": 26
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 590,
+    "size": 55104386,
+    "caption": "الف ليله وليله — الحلقة 26",
+    "urls": []
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 590,
+    "size": 121573737,
+    "caption": "الف ليله وليله حلقة 26",
+    "urls": []
+   },
+   "evidence": {
+    "same_source_url": [],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "الفليلهوليله",
+    "season": 0,
+    "ep": 25
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 589,
+    "size": 52147075,
+    "caption": "الف ليله وليله — الحلقة 25",
+    "urls": []
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 589,
+    "size": 210416373,
+    "caption": "الف ليله وليله حلقة 25",
+    "urls": []
+   },
+   "evidence": {
+    "same_source_url": [],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "الفليلهوليله",
+    "season": 0,
+    "ep": 24
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 588,
+    "size": 53657289,
+    "caption": "الف ليله وليله — الحلقة 24",
+    "urls": []
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 588,
+    "size": 225531751,
+    "caption": "الف ليله وليله حلقة 24",
+    "urls": []
+   },
+   "evidence": {
+    "same_source_url": [],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "الفليلهوليله",
+    "season": 0,
+    "ep": 22
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 587,
+    "size": 54061026,
+    "caption": "الف ليله وليله — الحلقة 22",
+    "urls": []
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 587,
+    "size": 208788398,
+    "caption": "الف ليله وليله حلقة 22",
+    "urls": []
+   },
+   "evidence": {
+    "same_source_url": [],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "الفليلهوليله",
+    "season": 0,
+    "ep": 23
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 586,
+    "size": 54556165,
+    "caption": "الف ليله وليله — الحلقة 23",
+    "urls": []
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 586,
+    "size": 258661223,
+    "caption": "الف ليله وليله حلقة 23",
+    "urls": []
+   },
+   "evidence": {
+    "same_source_url": [],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "الفليلهوليله",
+    "season": 0,
+    "ep": 21
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 585,
+    "size": 55861470,
+    "caption": "الف ليله وليله — الحلقة 21",
+    "urls": []
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 585,
+    "size": 208012663,
+    "caption": "الف ليله وليله حلقة 21",
+    "urls": []
+   },
+   "evidence": {
+    "same_source_url": [],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "الفليلهوليله",
+    "season": 0,
+    "ep": 20
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 584,
+    "size": 57291386,
+    "caption": "الف ليله وليله — الحلقة 20",
+    "urls": []
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 584,
+    "size": 206035898,
+    "caption": "الف ليله وليله حلقة 20",
+    "urls": []
+   },
+   "evidence": {
+    "same_source_url": [],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "الفليلهوليله",
+    "season": 0,
+    "ep": 19
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 583,
+    "size": 56054698,
+    "caption": "الف ليله وليله — الحلقة 19",
+    "urls": []
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 583,
+    "size": 207424402,
+    "caption": "الف ليله وليله حلقة 19",
+    "urls": []
+   },
+   "evidence": {
+    "same_source_url": [],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "الفليلهوليله",
+    "season": 0,
+    "ep": 18
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 582,
+    "size": 54841465,
+    "caption": "الف ليله وليله — الحلقة 18",
+    "urls": []
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 582,
+    "size": 235260245,
+    "caption": "الف ليله وليله حلقة 18",
+    "urls": []
+   },
+   "evidence": {
+    "same_source_url": [],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "الفليلهوليله",
+    "season": 0,
+    "ep": 17
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 581,
+    "size": 55441466,
+    "caption": "الف ليله وليله — الحلقة 17",
+    "urls": []
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 581,
+    "size": 221860228,
+    "caption": "الف ليله وليله حلقة 17",
+    "urls": []
+   },
+   "evidence": {
+    "same_source_url": [],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "الفليلهوليله",
+    "season": 0,
+    "ep": 16
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 580,
+    "size": 52481182,
+    "caption": "الف ليله وليله — الحلقة 16",
+    "urls": []
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 580,
+    "size": 220222951,
+    "caption": "الف ليله وليله حلقة 16",
+    "urls": []
+   },
+   "evidence": {
+    "same_source_url": [],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "بدونسابقانذار",
+    "season": 0,
+    "ep": 15
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 564,
+    "size": 56833647,
+    "caption": "بدون سابق انذار — الحلقة 15",
+    "urls": [
+     "https://yam.ahwaktv.net/watch.php?vid=D97c14c5b"
+    ]
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 564,
+    "size": 50759470,
+    "caption": "بدون سابق انذار الحلقة 15",
+    "urls": [
+     "https://yam.ahwaktv.net/watch.php?vid=D97c14c5b"
+    ]
+   },
+   "evidence": {
+    "same_source_url": [
+     "https://yam.ahwaktv.net/watch.php?vid=D97c14c5b"
+    ],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "بدونسابقانذار",
+    "season": 0,
+    "ep": 14
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 563,
+    "size": 61873831,
+    "caption": "بدون سابق انذار — الحلقة 14",
+    "urls": [
+     "https://yam.ahwaktv.net/watch.php?vid=46496a11b"
+    ]
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 563,
+    "size": 53664663,
+    "caption": "بدون سابق انذار الحلقة 14",
+    "urls": [
+     "https://yam.ahwaktv.net/watch.php?vid=46496a11b"
+    ]
+   },
+   "evidence": {
+    "same_source_url": [
+     "https://yam.ahwaktv.net/watch.php?vid=46496a11b"
+    ],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "بدونسابقانذار",
+    "season": 0,
+    "ep": 13
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 562,
+    "size": 58182868,
+    "caption": "بدون سابق انذار — الحلقة 13",
+    "urls": [
+     "https://yam.ahwaktv.net/watch.php?vid=00De15762",
+     "https://yam.ahwaktv.net/watch.php?vid=0Ef5b82d4"
+    ]
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 562,
+    "size": 41010066,
+    "caption": "بدون سابق انذار الحلقة 13",
+    "urls": [
+     "https://yam.ahwaktv.net/watch.php?vid=00De15762",
+     "https://yam.ahwaktv.net/watch.php?vid=0Ef5b82d4"
+    ]
+   },
+   "evidence": {
+    "same_source_url": [
+     "https://yam.ahwaktv.net/watch.php?vid=00De15762",
+     "https://yam.ahwaktv.net/watch.php?vid=0Ef5b82d4"
+    ],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "بدونسابقانذار",
+    "season": 0,
+    "ep": 12
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 561,
+    "size": 52717602,
+    "caption": "بدون سابق انذار — الحلقة 12",
+    "urls": [
+     "https://yam.ahwaktv.net/watch.php?vid=65e67c0a5"
+    ]
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 561,
+    "size": 46285717,
+    "caption": "بدون سابق انذار الحلقة 12",
+    "urls": [
+     "https://yam.ahwaktv.net/watch.php?vid=65e67c0a5"
+    ]
+   },
+   "evidence": {
+    "same_source_url": [
+     "https://yam.ahwaktv.net/watch.php?vid=65e67c0a5"
+    ],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "بدونسابقانذار",
+    "season": 0,
+    "ep": 11
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 560,
+    "size": 55140788,
+    "caption": "بدون سابق انذار — الحلقة 11",
+    "urls": [
+     "https://yam.ahwaktv.net/watch.php?vid=13c848581",
+     "https://yam.ahwaktv.net/watch.php?vid=3310384Ad"
+    ]
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 560,
+    "size": 47111676,
+    "caption": "بدون سابق انذار الحلقة 11",
+    "urls": [
+     "https://yam.ahwaktv.net/watch.php?vid=13c848581",
+     "https://yam.ahwaktv.net/watch.php?vid=3310384Ad"
+    ]
+   },
+   "evidence": {
+    "same_source_url": [
+     "https://yam.ahwaktv.net/watch.php?vid=13c848581",
+     "https://yam.ahwaktv.net/watch.php?vid=3310384Ad"
+    ],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "بدونسابقانذار",
+    "season": 0,
+    "ep": 10
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 558,
+    "size": 54909361,
+    "caption": "بدون سابق انذار — الحلقة 10",
+    "urls": [
+     "https://yam.ahwaktv.net/watch.php?vid=296efb4f9"
+    ]
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 558,
+    "size": 54645717,
+    "caption": "بدون سابق انذار الحلقة 10",
+    "urls": [
+     "https://yam.ahwaktv.net/watch.php?vid=296efb4f9"
+    ]
+   },
+   "evidence": {
+    "same_source_url": [
+     "https://yam.ahwaktv.net/watch.php?vid=296efb4f9"
+    ],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "بدونسابقانذار",
+    "season": 0,
+    "ep": 9
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 557,
+    "size": 60711755,
+    "caption": "بدون سابق انذار — الحلقة 9",
+    "urls": [
+     "https://yam.ahwaktv.net/watch.php?vid=10884C518",
+     "https://yam.ahwaktv.net/watch.php?vid=3D8ead8fa"
+    ]
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 557,
+    "size": 48827463,
+    "caption": "بدون سابق انذار الحلقة 9",
+    "urls": [
+     "https://yam.ahwaktv.net/watch.php?vid=10884C518",
+     "https://yam.ahwaktv.net/watch.php?vid=3D8ead8fa"
+    ]
+   },
+   "evidence": {
+    "same_source_url": [
+     "https://yam.ahwaktv.net/watch.php?vid=10884C518",
+     "https://yam.ahwaktv.net/watch.php?vid=3D8ead8fa"
+    ],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "بدونسابقانذار",
+    "season": 0,
+    "ep": 8
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 556,
+    "size": 62612496,
+    "caption": "بدون سابق انذار — الحلقة 8",
+    "urls": []
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 556,
+    "size": 120189395,
+    "caption": "بدون سابق انذار الحلقة 8",
+    "urls": []
+   },
+   "evidence": {
+    "same_source_url": [],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "بدونسابقانذار",
+    "season": 0,
+    "ep": 7
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 555,
+    "size": 56757631,
+    "caption": "بدون سابق انذار — الحلقة 7",
+    "urls": [
+     "https://yam.ahwaktv.net/watch.php?vid=E8b071850"
+    ]
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 555,
+    "size": 56209868,
+    "caption": "بدون سابق انذار الحلقة 7",
+    "urls": [
+     "https://yam.ahwaktv.net/watch.php?vid=E8b071850"
+    ]
+   },
+   "evidence": {
+    "same_source_url": [
+     "https://yam.ahwaktv.net/watch.php?vid=E8b071850"
+    ],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "بدونسابقانذار",
+    "season": 0,
+    "ep": 6
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 554,
+    "size": 54392134,
+    "caption": "بدون سابق انذار — الحلقة 6",
+    "urls": []
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 554,
+    "size": 386208853,
+    "caption": "بدون سابق انذار الحلقة 6",
+    "urls": []
+   },
+   "evidence": {
+    "same_source_url": [],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "بدونسابقانذار",
+    "season": 0,
+    "ep": 5
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 553,
+    "size": 56141996,
+    "caption": "بدون سابق انذار — الحلقة 5",
+    "urls": [
+     "https://yam.ahwaktv.net/watch.php?vid=68596724A"
+    ]
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 553,
+    "size": 50588860,
+    "caption": "بدون سابق انذار الحلقة 5",
+    "urls": [
+     "https://yam.ahwaktv.net/watch.php?vid=68596724A"
+    ]
+   },
+   "evidence": {
+    "same_source_url": [
+     "https://yam.ahwaktv.net/watch.php?vid=68596724A"
+    ],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "بدونسابقانذار",
+    "season": 0,
+    "ep": 4
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 552,
+    "size": 58634943,
+    "caption": "بدون سابق انذار — الحلقة 4",
+    "urls": []
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 552,
+    "size": 50181029,
+    "caption": "بدون سابق انذار الحلقة 4",
+    "urls": []
+   },
+   "evidence": {
+    "same_source_url": [],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "بدونسابقانذار",
+    "season": 0,
+    "ep": 3
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 551,
+    "size": 58903139,
+    "caption": "بدون سابق انذار — الحلقة 3",
+    "urls": [
+     "https://yam.ahwaktv.net/watch.php?vid=4522879F9"
+    ]
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 551,
+    "size": 55791144,
+    "caption": "بدون سابق انذار الحلقة 3",
+    "urls": [
+     "https://yam.ahwaktv.net/watch.php?vid=4522879F9"
+    ]
+   },
+   "evidence": {
+    "same_source_url": [
+     "https://yam.ahwaktv.net/watch.php?vid=4522879F9"
+    ],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "بدونسابقانذار",
+    "season": 0,
+    "ep": 2
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 550,
+    "size": 62484643,
+    "caption": "بدون سابق انذار — الحلقة 2",
+    "urls": []
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 550,
+    "size": 59740221,
+    "caption": "بدون سابق انذار الحلقة 2",
+    "urls": []
+   },
+   "evidence": {
+    "same_source_url": [],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "بدونسابقانذار",
+    "season": 0,
+    "ep": 1
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 549,
+    "size": 13387944,
+    "caption": "بدون سابق انذار — الحلقة 1",
+    "urls": [
+     "https://yam.ahwaktv.net/watch.php?vid=1E211428f"
+    ]
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 549,
+    "size": 59363528,
+    "caption": "بدون سابق انذار الحلقة 1",
+    "urls": [
+     "https://yam.ahwaktv.net/watch.php?vid=1E211428f"
+    ]
+   },
+   "evidence": {
+    "same_source_url": [
+     "https://yam.ahwaktv.net/watch.php?vid=1E211428f"
+    ],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "انالحبيبي",
+    "season": 0,
+    "ep": 1
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 545,
+    "size": 52366298,
+    "caption": "انا لحبيبي — الحلقة 1",
+    "urls": []
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 545,
+    "size": 204728793,
+    "caption": "فيلم انا لحبيبي",
+    "urls": []
+   },
+   "evidence": {
+    "same_source_url": [],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "اخيفوقالشجره",
+    "season": 0,
+    "ep": 1
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 544,
+    "size": 52455941,
+    "caption": "اخي فوق الشجره — الحلقة 1",
+    "urls": []
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 544,
+    "size": 354830548,
+    "caption": "فيلم اخي فوق الشجره",
+    "urls": []
+   },
+   "evidence": {
+    "same_source_url": [],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "وشفيوش",
+    "season": 0,
+    "ep": 1
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 542,
+    "size": 53996223,
+    "caption": "وش في وش — الحلقة 1",
+    "urls": []
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 542,
+    "size": 361773349,
+    "caption": "فيلم وش في وش",
+    "urls": []
+   },
+   "evidence": {
+    "same_source_url": [],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "مقسوم",
+    "season": 0,
+    "ep": 1
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 540,
+    "size": 57549790,
+    "caption": "مقسوم — الحلقة 1",
+    "urls": []
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 540,
+    "size": 304903418,
+    "caption": "فيلم مقسوم",
+    "urls": []
+   },
+   "evidence": {
+    "same_source_url": [],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "ابونسب",
+    "season": 0,
+    "ep": 1
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 537,
+    "size": 56020730,
+    "caption": "ابو نسب — الحلقة 1",
+    "urls": []
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 537,
+    "size": 662636027,
+    "caption": "فيلم ابو نسب",
+    "urls": []
+   },
+   "evidence": {
+    "same_source_url": [],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "السرب",
+    "season": 0,
+    "ep": 1
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 536,
+    "size": 54121220,
+    "caption": "السرب — الحلقة 1",
+    "urls": []
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 536,
+    "size": 566729448,
+    "caption": "فيلم السرب",
+    "urls": []
+   },
+   "evidence": {
+    "same_source_url": [],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "عالماشي",
+    "season": 0,
+    "ep": 1
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 535,
+    "size": 54033697,
+    "caption": "عالماشي — الحلقة 1",
+    "urls": []
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 535,
+    "size": 904328055,
+    "caption": "فيلم عالماشي",
+    "urls": []
+   },
+   "evidence": {
+    "same_source_url": [],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "البيتبيتك2",
+    "season": 0,
+    "ep": 10
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 533,
+    "size": 53385039,
+    "caption": "البيت بيتك 2 — الحلقة 10",
+    "urls": []
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 533,
+    "size": 242484646,
+    "caption": "البيت بيتك 2 الحلقة 10",
+    "urls": []
+   },
+   "evidence": {
+    "same_source_url": [],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "البيتبيتك2",
+    "season": 0,
+    "ep": 9
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 532,
+    "size": 54460676,
+    "caption": "البيت بيتك 2 — الحلقة 9",
+    "urls": []
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 532,
+    "size": 217813652,
+    "caption": "البيت بيتك 2 الحلقة 9",
+    "urls": []
+   },
+   "evidence": {
+    "same_source_url": [],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "البيتبيتك2",
+    "season": 0,
+    "ep": 8
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 531,
+    "size": 52788800,
+    "caption": "البيت بيتك 2 — الحلقة 8",
+    "urls": []
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 531,
+    "size": 208844554,
+    "caption": "البيت بيتك 2 الحلقة 8",
+    "urls": []
+   },
+   "evidence": {
+    "same_source_url": [],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "البيتبيتك2",
+    "season": 0,
+    "ep": 7
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 530,
+    "size": 53328685,
+    "caption": "البيت بيتك 2 — الحلقة 7",
+    "urls": []
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 530,
+    "size": 208402268,
+    "caption": "البيت بيتك 2 الحلقة 7",
+    "urls": []
+   },
+   "evidence": {
+    "same_source_url": [],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "البيتبيتك2",
+    "season": 0,
+    "ep": 6
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 529,
+    "size": 55587407,
+    "caption": "البيت بيتك 2 — الحلقة 6",
+    "urls": []
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 529,
+    "size": 216138172,
+    "caption": "البيت بيتك 2 الحلقة 6",
+    "urls": []
+   },
+   "evidence": {
+    "same_source_url": [],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "البيتبيتك2",
+    "season": 0,
+    "ep": 5
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 528,
+    "size": 53691375,
+    "caption": "البيت بيتك 2 — الحلقة 5",
+    "urls": []
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 528,
+    "size": 215557209,
+    "caption": "البيت بيتك 2 الحلقة 5",
+    "urls": []
+   },
+   "evidence": {
+    "same_source_url": [],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "البيتبيتك2",
+    "season": 0,
+    "ep": 4
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 527,
+    "size": 54278365,
+    "caption": "البيت بيتك 2 — الحلقة 4",
+    "urls": []
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 527,
+    "size": 217794410,
+    "caption": "البيت بيتك 2 الحلقة 4",
+    "urls": []
+   },
+   "evidence": {
+    "same_source_url": [],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "البيتبيتك2",
+    "season": 0,
+    "ep": 3
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 526,
+    "size": 53839090,
+    "caption": "البيت بيتك 2 — الحلقة 3",
+    "urls": []
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 526,
+    "size": 176568329,
+    "caption": "البيت بيتك 2 الحلقة 3",
+    "urls": []
+   },
+   "evidence": {
+    "same_source_url": [],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "البيتبيتك2",
+    "season": 0,
+    "ep": 2
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 525,
+    "size": 55124554,
+    "caption": "البيت بيتك 2 — الحلقة 2",
+    "urls": []
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 525,
+    "size": 118762396,
+    "caption": "البيت بيتك 2 الحلقة 2",
+    "urls": []
+   },
+   "evidence": {
+    "same_source_url": [],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "البيتبيتك2",
+    "season": 0,
+    "ep": 1
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 524,
+    "size": 57255177,
+    "caption": "البيت بيتك 2 — الحلقة 1",
+    "urls": []
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 524,
+    "size": 131314961,
+    "caption": "البيت بيتك 2 الحلقة 1",
+    "urls": []
+   },
+   "evidence": {
+    "same_source_url": [],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  },
+  {
+   "identity": {
+    "base": "قويقويقوي",
+    "season": 0,
+    "ep": 1
+   },
+   "keep": {
+    "ch": "shoofcima",
+    "mid": 547,
+    "size": 54228989,
+    "caption": "قوي قوي قوي — الحلقة 1",
+    "urls": []
+   },
+   "extra": {
+    "ch": "shooffilm",
+    "mid": 547,
+    "size": 320681776,
+    "caption": "فيلم قوي قوي قوي",
+    "urls": []
+   },
+   "evidence": {
+    "same_source_url": [],
+    "same_size": false,
+    "same_channel": false
+   },
+   "verdict": "needs_fingerprint",
+   "reason": "نفس الهوية canonical؛ الحذف يتطلب sha256/بصمة فيديو"
+  }
+ ],
+ "love_s2_review": [
+  {
+   "ch": "shoofcima",
+   "mid": 247,
+   "ep": 122,
+   "size": 55090246,
+   "caption": "حب للايجار (مدبلج) الموسم 2 — الحلقة 122",
+   "urls": [
+    "https://yam.ahwaktv.net/watch.php?vid=ccc97e5b2"
+   ],
+   "verdict": "wrong_season_review",
+   "reason": "الكابشن يقول الموسم 2؛ عيّنات المصدر تشير للموسم 1 — لا حذف"
+  },
+  {
+   "ch": "shoofcima",
+   "mid": 246,
+   "ep": 121,
+   "size": 60924467,
+   "caption": "حب للايجار (مدبلج) الموسم 2 — الحلقة 121",
+   "urls": [
+    "https://yam.ahwaktv.net/watch.php?vid=412f8ed5f",
+    "https://yam.ahwaktv.net/watch.php?vid=c6acb57e0"
+   ],
+   "verdict": "wrong_season_review",
+   "reason": "الكابشن يقول الموسم 2؛ عيّنات المصدر تشير للموسم 1 — لا حذف"
+  },
+  {
+   "ch": "shoofcima",
+   "mid": 245,
+   "ep": 120,
+   "size": 57614848,
+   "caption": "حب للايجار (مدبلج) الموسم 2 — الحلقة 120",
+   "urls": [
+    "https://yam.ahwaktv.net/watch.php?vid=412f8ed5f"
+   ],
+   "verdict": "wrong_season_review",
+   "reason": "الكابشن يقول الموسم 2؛ عيّنات المصدر تشير للموسم 1 — لا حذف"
+  },
+  {
+   "ch": "shoofcima",
+   "mid": 244,
+   "ep": 119,
+   "size": 54823489,
+   "caption": "حب للايجار (مدبلج) الموسم 2 — الحلقة 119",
+   "urls": [
+    "https://yam.ahwaktv.net/watch.php?vid=2ef82851a",
+    "https://yam.ahwaktv.net/watch.php?vid=fdafc11d7"
+   ],
+   "verdict": "wrong_season_review",
+   "reason": "الكابشن يقول الموسم 2؛ عيّنات المصدر تشير للموسم 1 — لا حذف"
+  },
+  {
+   "ch": "shoofcima",
+   "mid": 243,
+   "ep": 118,
+   "size": 53436965,
+   "caption": "حب للايجار (مدبلج) الموسم 2 — الحلقة 118",
+   "urls": [
+    "https://yam.ahwaktv.net/watch.php?vid=2ef82851a"
+   ],
+   "verdict": "wrong_season_review",
+   "reason": "الكابشن يقول الموسم 2؛ عيّنات المصدر تشير للموسم 1 — لا حذف"
+  },
+  {
+   "ch": "shoofcima",
+   "mid": 242,
+   "ep": 117,
+   "size": 50963174,
+   "caption": "حب للايجار (مدبلج) الموسم 2 — الحلقة 117",
+   "urls": [
+    "https://yam.ahwaktv.net/watch.php?vid=42bd8626b",
+    "https://yam.ahwaktv.net/watch.php?vid=c82659d89"
+   ],
+   "verdict": "wrong_season_review",
+   "reason": "الكابشن يقول الموسم 2؛ عيّنات المصدر تشير للموسم 1 — لا حذف"
+  },
+  {
+   "ch": "shoofcima",
+   "mid": 241,
+   "ep": 116,
+   "size": 49681945,
+   "caption": "حب للايجار (مدبلج) الموسم 2 — الحلقة 116",
+   "urls": [
+    "https://yam.ahwaktv.net/watch.php?vid=c82659d89"
+   ],
+   "verdict": "wrong_season_review",
+   "reason": "الكابشن يقول الموسم 2؛ عيّنات المصدر تشير للموسم 1 — لا حذف"
+  },
+  {
+   "ch": "shoofcima",
+   "mid": 240,
+   "ep": 115,
+   "size": 47158958,
+   "caption": "حب للايجار (مدبلج) الموسم 2 — الحلقة 115",
+   "urls": [
+    "https://yam.ahwaktv.net/watch.php?vid=1c57b842c",
+    "https://yam.ahwaktv.net/watch.php?vid=a56580d80"
+   ],
+   "verdict": "wrong_season_review",
+   "reason": "الكابشن يقول الموسم 2؛ عيّنات المصدر تشير للموسم 1 — لا حذف"
+  },
+  {
+   "ch": "shoofcima",
+   "mid": 239,
+   "ep": 114,
+   "size": 48678674,
+   "caption": "حب للايجار (مدبلج) الموسم 2 — الحلقة 114",
+   "urls": [
+    "https://yam.ahwaktv.net/watch.php?vid=a56580d80"
+   ],
+   "verdict": "wrong_season_review",
+   "reason": "الكابشن يقول الموسم 2؛ عيّنات المصدر تشير للموسم 1 — لا حذف"
+  },
+  {
+   "ch": "shoofcima",
+   "mid": 238,
+   "ep": 113,
+   "size": 44384628,
+   "caption": "حب للايجار (مدبلج) الموسم 2 — الحلقة 113",
+   "urls": [
+    "https://yam.ahwaktv.net/watch.php?vid=89d3255ce",
+    "https://yam.ahwaktv.net/watch.php?vid=a15463a54",
+    "https://yam.ahwaktv.net/watch.php?vid=f59986829"
+   ],
+   "verdict": "wrong_season_review",
+   "reason": "الكابشن يقول الموسم 2؛ عيّنات المصدر تشير للموسم 1 — لا حذف"
+  },
+  {
+   "ch": "shoofcima",
+   "mid": 237,
+   "ep": 112,
+   "size": 50204182,
+   "caption": "حب للايجار (مدبلج) الموسم 2 — الحلقة 112",
+   "urls": [
+    "https://yam.ahwaktv.net/watch.php?vid=89d3255ce"
+   ],
+   "verdict": "wrong_season_review",
+   "reason": "الكابشن يقول الموسم 2؛ عيّنات المصدر تشير للموسم 1 — لا حذف"
+  },
+  {
+   "ch": "shoofcima",
+   "mid": 236,
+   "ep": 111,
+   "size": 50921687,
+   "caption": "حب للايجار (مدبلج) الموسم 2 — الحلقة 111",
+   "urls": [
+    "https://yam.ahwaktv.net/watch.php?vid=3f8504115",
+    "https://yam.ahwaktv.net/watch.php?vid=c2abd3eda"
+   ],
+   "verdict": "wrong_season_review",
+   "reason": "الكابشن يقول الموسم 2؛ عيّنات المصدر تشير للموسم 1 — لا حذف"
+  },
+  {
+   "ch": "shoofcima",
+   "mid": 235,
+   "ep": 110,
+   "size": 53583072,
+   "caption": "حب للايجار (مدبلج) الموسم 2 — الحلقة 110",
+   "urls": [
+    "https://yam.ahwaktv.net/watch.php?vid=3f8504115"
+   ],
+   "verdict": "wrong_season_review",
+   "reason": "الكابشن يقول الموسم 2؛ عيّنات المصدر تشير للموسم 1 — لا حذف"
+  },
+  {
+   "ch": "shoofcima",
+   "mid": 234,
+   "ep": 109,
+   "size": 49172371,
+   "caption": "حب للايجار (مدبلج) الموسم 2 — الحلقة 109",
+   "urls": [
+    "https://yam.ahwaktv.net/watch.php?vid=21503f2dc",
+    "https://yam.ahwaktv.net/watch.php?vid=9496bf468"
+   ],
+   "verdict": "wrong_season_review",
+   "reason": "الكابشن يقول الموسم 2؛ عيّنات المصدر تشير للموسم 1 — لا حذف"
+  },
+  {
+   "ch": "shoofcima",
+   "mid": 233,
+   "ep": 108,
+   "size": 54651951,
+   "caption": "حب للايجار (مدبلج) الموسم 2 — الحلقة 108",
+   "urls": [
+    "https://yam.ahwaktv.net/watch.php?vid=21503f2dc"
+   ],
+   "verdict": "wrong_season_review",
+   "reason": "الكابشن يقول الموسم 2؛ عيّنات المصدر تشير للموسم 1 — لا حذف"
+  },
+  {
+   "ch": "shoofcima",
+   "mid": 232,
+   "ep": 107,
+   "size": 41866573,
+   "caption": "حب للايجار (مدبلج) الموسم 2 — الحلقة 107",
+   "urls": [
+    "https://yam.ahwaktv.net/watch.php?vid=27a9f9ef5",
+    "https://yam.ahwaktv.net/watch.php?vid=f12724a32"
+   ],
+   "verdict": "wrong_season_review",
+   "reason": "الكابشن يقول الموسم 2؛ عيّنات المصدر تشير للموسم 1 — لا حذف"
+  },
+  {
+   "ch": "shoofcima",
+   "mid": 231,
+   "ep": 106,
+   "size": 46979213,
+   "caption": "حب للايجار (مدبلج) الموسم 2 — الحلقة 106",
+   "urls": [
+    "https://yam.ahwaktv.net/watch.php?vid=27a9f9ef5"
+   ],
+   "verdict": "wrong_season_review",
+   "reason": "الكابشن يقول الموسم 2؛ عيّنات المصدر تشير للموسم 1 — لا حذف"
+  },
+  {
+   "ch": "shoofcima",
+   "mid": 230,
+   "ep": 105,
+   "size": 54902370,
+   "caption": "حب للايجار (مدبلج) الموسم 2 — الحلقة 105",
+   "urls": [
+    "https://yam.ahwaktv.net/watch.php?vid=0a549b35f",
+    "https://yam.ahwaktv.net/watch.php?vid=ba36e1c5e"
+   ],
+   "verdict": "wrong_season_review",
+   "reason": "الكابشن يقول الموسم 2؛ عيّنات المصدر تشير للموسم 1 — لا حذف"
+  },
+  {
+   "ch": "shoofcima",
+   "mid": 229,
+   "ep": 104,
+   "size": 47985510,
+   "caption": "حب للايجار (مدبلج) الموسم 2 — الحلقة 104",
+   "urls": [
+    "https://yam.ahwaktv.net/watch.php?vid=0a549b35f"
+   ],
+   "verdict": "wrong_season_review",
+   "reason": "الكابشن يقول الموسم 2؛ عيّنات المصدر تشير للموسم 1 — لا حذف"
+  },
+  {
+   "ch": "shoofcima",
+   "mid": 228,
+   "ep": 103,
+   "size": 57547212,
+   "caption": "حب للايجار (مدبلج) الموسم 2 — الحلقة 103",
+   "urls": [
+    "https://yam.ahwaktv.net/watch.php?vid=d5c879231",
+    "https://yam.ahwaktv.net/watch.php?vid=f6d02e510"
+   ],
+   "verdict": "wrong_season_review",
+   "reason": "الكابشن يقول الموسم 2؛ عيّنات المصدر تشير للموسم 1 — لا حذف"
+  },
+  {
+   "ch": "shoofcima",
+   "mid": 227,
+   "ep": 102,
+   "size": 51296262,
+   "caption": "حب للايجار (مدبلج) الموسم 2 — الحلقة 102",
+   "urls": [
+    "https://yam.ahwaktv.net/watch.php?vid=d5c879231"
+   ],
+   "verdict": "wrong_season_review",
+   "reason": "الكابشن يقول الموسم 2؛ عيّنات المصدر تشير للموسم 1 — لا حذف"
+  },
+  {
+   "ch": "shoofcima",
+   "mid": 226,
+   "ep": 101,
+   "size": 54761280,
+   "caption": "حب للايجار (مدبلج) الموسم 2 — الحلقة 101",
+   "urls": [
+    "https://yam.ahwaktv.net/watch.php?vid=3c2811b59",
+    "https://yam.ahwaktv.net/watch.php?vid=7d8672c88"
+   ],
+   "verdict": "wrong_season_review",
+   "reason": "الكابشن يقول الموسم 2؛ عيّنات المصدر تشير للموسم 1 — لا حذف"
+  },
+  {
+   "ch": "shoofcima",
+   "mid": 225,
+   "ep": 100,
+   "size": 57301252,
+   "caption": "حب للايجار (مدبلج) الموسم 2 — الحلقة 100",
+   "urls": [
+    "https://yam.ahwaktv.net/watch.php?vid=7d8672c88"
+   ],
+   "verdict": "wrong_season_review",
+   "reason": "الكابشن يقول الموسم 2؛ عيّنات المصدر تشير للموسم 1 — لا حذف"
+  },
+  {
+   "ch": "shoofcima",
+   "mid": 224,
+   "ep": 99,
+   "size": 52482595,
+   "caption": "حب للايجار (مدبلج) الموسم 2 — الحلقة 99",
+   "urls": [
+    "https://yam.ahwaktv.net/watch.php?vid=7d2ca5346",
+    "https://yam.ahwaktv.net/watch.php?vid=84021d4c2",
+    "https://yam.ahwaktv.net/watch.php?vid=fc209e96d"
+   ],
+   "verdict": "wrong_season_review",
+   "reason": "الكابشن يقول الموسم 2؛ عيّنات المصدر تشير للموسم 1 — لا حذف"
+  },
+  {
+   "ch": "shoofcima",
+   "mid": 223,
+   "ep": 98,
+   "size": 51907896,
+   "caption": "حب للايجار (مدبلج) الموسم 2 — الحلقة 98",
+   "urls": [
+    "https://yam.ahwaktv.net/watch.php?vid=7d2ca5346"
+   ],
+   "verdict": "wrong_season_review",
+   "reason": "الكابشن يقول الموسم 2؛ عيّنات المصدر تشير للموسم 1 — لا حذف"
+  },
+  {
+   "ch": "shoofcima",
+   "mid": 222,
+   "ep": 97,
+   "size": 46849145,
+   "caption": "حب للايجار (مدبلج) الموسم 2 — الحلقة 97",
+   "urls": [
+    "https://yam.ahwaktv.net/watch.php?vid=8d998719f",
+    "https://yam.ahwaktv.net/watch.php?vid=c547aedd6"
+   ],
+   "verdict": "wrong_season_review",
+   "reason": "الكابشن يقول الموسم 2؛ عيّنات المصدر تشير للموسم 1 — لا حذف"
+  },
+  {
+   "ch": "shoofcima",
+   "mid": 221,
+   "ep": 96,
+   "size": 57684933,
+   "caption": "حب للايجار (مدبلج) الموسم 2 — الحلقة 96",
+   "urls": [
+    "https://yam.ahwaktv.net/watch.php?vid=c547aedd6"
+   ],
+   "verdict": "wrong_season_review",
+   "reason": "الكابشن يقول الموسم 2؛ عيّنات المصدر تشير للموسم 1 — لا حذف"
+  },
+  {
+   "ch": "shoofcima",
+   "mid": 220,
+   "ep": 95,
+   "size": 51527668,
+   "caption": "حب للايجار (مدبلج) الموسم 2 — الحلقة 95",
+   "urls": [
+    "https://yam.ahwaktv.net/watch.php?vid=a1a6e3f13",
+    "https://yam.ahwaktv.net/watch.php?vid=f4becec61"
+   ],
+   "verdict": "wrong_season_review",
+   "reason": "الكابشن يقول الموسم 2؛ عيّنات المصدر تشير للموسم 1 — لا حذف"
+  },
+  {
+   "ch": "shoofcima",
+   "mid": 219,
+   "ep": 94,
+   "size": 48221108,
+   "caption": "حب للايجار (مدبلج) الموسم 2 — الحلقة 94",
+   "urls": [
+    "https://yam.ahwaktv.net/watch.php?vid=f4becec61"
+   ],
+   "verdict": "wrong_season_review",
+   "reason": "الكابشن يقول الموسم 2؛ عيّنات المصدر تشير للموسم 1 — لا حذف"
+  },
+  {
+   "ch": "shoofcima",
+   "mid": 218,
+   "ep": 93,
+   "size": 53263418,
+   "caption": "حب للايجار (مدبلج) الموسم 2 — الحلقة 93",
+   "urls": [
+    "https://yam.ahwaktv.net/watch.php?vid=4448bc863",
+    "https://yam.ahwaktv.net/watch.php?vid=c1de3ae92"
+   ],
+   "verdict": "wrong_season_review",
+   "reason": "الكابشن يقول الموسم 2؛ عيّنات المصدر تشير للموسم 1 — لا حذف"
+  },
+  {
+   "ch": "shoofcima",
+   "mid": 217,
+   "ep": 92,
+   "size": 61423353,
+   "caption": "حب للايجار (مدبلج) الموسم 2 — الحلقة 92",
+   "urls": [
+    "https://yam.ahwaktv.net/watch.php?vid=4448bc863"
+   ],
+   "verdict": "wrong_season_review",
+   "reason": "الكابشن يقول الموسم 2؛ عيّنات المصدر تشير للموسم 1 — لا حذف"
+  },
+  {
+   "ch": "shoofcima",
+   "mid": 216,
+   "ep": 91,
+   "size": 60818491,
+   "caption": "حب للايجار (مدبلج) الموسم 2 — الحلقة 91",
+   "urls": [
+    "https://yam.ahwaktv.net/watch.php?vid=9e9f92203",
+    "https://yam.ahwaktv.net/watch.php?vid=f28ca09b8"
+   ],
+   "verdict": "wrong_season_review",
+   "reason": "الكابشن يقول الموسم 2؛ عيّنات المصدر تشير للموسم 1 — لا حذف"
+  },
+  {
+   "ch": "shoofcima",
+   "mid": 215,
+   "ep": 90,
+   "size": 52070406,
+   "caption": "حب للايجار (مدبلج) الموسم 2 — الحلقة 90",
+   "urls": [
+    "https://yam.ahwaktv.net/watch.php?vid=9e9f92203",
+    "https://yam.ahwaktv.net/watch.php?vid=f62db2001"
+   ],
+   "verdict": "wrong_season_review",
+   "reason": "الكابشن يقول الموسم 2؛ عيّنات المصدر تشير للموسم 1 — لا حذف"
+  },
+  {
+   "ch": "shoofcima",
+   "mid": 214,
+   "ep": 89,
+   "size": 48831702,
+   "caption": "حب للايجار (مدبلج) الموسم 2 — الحلقة 89",
+   "urls": [
+    "https://yam.ahwaktv.net/watch.php?vid=434020894"
+   ],
+   "verdict": "wrong_season_review",
+   "reason": "الكابشن يقول الموسم 2؛ عيّنات المصدر تشير للموسم 1 — لا حذف"
+  },
+  {
+   "ch": "shoofcima",
+   "mid": 213,
+   "ep": 88,
+   "size": 59150268,
+   "caption": "حب للايجار (مدبلج) الموسم 2 — الحلقة 88",
+   "urls": [
+    "https://yam.ahwaktv.net/watch.php?vid=434020894"
+   ],
+   "verdict": "wrong_season_review",
+   "reason": "الكابشن يقول الموسم 2؛ عيّنات المصدر تشير للموسم 1 — لا حذف"
+  },
+  {
+   "ch": "shoofcima",
+   "mid": 212,
+   "ep": 87,
+   "size": 51604066,
+   "caption": "حب للايجار (مدبلج) الموسم 2 — الحلقة 87",
+   "urls": [
+    "https://yam.ahwaktv.net/watch.php?vid=d2523d914"
+   ],
+   "verdict": "wrong_season_review",
+   "reason": "الكابشن يقول الموسم 2؛ عيّنات المصدر تشير للموسم 1 — لا حذف"
+  },
+  {
+   "ch": "shoofcima",
+   "mid": 211,
+   "ep": 86,
+   "size": 48775221,
+   "caption": "حب للايجار (مدبلج) الموسم 2 — الحلقة 86",
+   "urls": [
+    "https://yam.ahwaktv.net/watch.php?vid=d2523d914"
+   ],
+   "verdict": "wrong_season_review",
+   "reason": "الكابشن يقول الموسم 2؛ عيّنات المصدر تشير للموسم 1 — لا حذف"
+  },
+  {
+   "ch": "shoofcima",
+   "mid": 210,
+   "ep": 85,
+   "size": 58640103,
+   "caption": "حب للايجار (مدبلج) الموسم 2 — الحلقة 85",
+   "urls": [
+    "https://yam.ahwaktv.net/watch.php?vid=2874ed4d2"
+   ],
+   "verdict": "wrong_season_review",
+   "reason": "الكابشن يقول الموسم 2؛ عيّنات المصدر تشير للموسم 1 — لا حذف"
+  },
+  {
+   "ch": "shoofcima",
+   "mid": 209,
+   "ep": 84,
+   "size": 49908512,
+   "caption": "حب للايجار (مدبلج) الموسم 2 — الحلقة 84",
+   "urls": [
+    "https://yam.ahwaktv.net/watch.php?vid=2874ed4d2"
+   ],
+   "verdict": "wrong_season_review",
+   "reason": "الكابشن يقول الموسم 2؛ عيّنات المصدر تشير للموسم 1 — لا حذف"
+  },
+  {
+   "ch": "shoofcima",
+   "mid": 208,
+   "ep": 83,
+   "size": 51996716,
+   "caption": "حب للايجار (مدبلج) الموسم 2 — الحلقة 83",
+   "urls": [
+    "https://yam.ahwaktv.net/watch.php?vid=b026f83e7"
+   ],
+   "verdict": "wrong_season_review",
+   "reason": "الكابشن يقول الموسم 2؛ عيّنات المصدر تشير للموسم 1 — لا حذف"
+  },
+  {
+   "ch": "shoofcima",
+   "mid": 207,
+   "ep": 82,
+   "size": 60536568,
+   "caption": "حب للايجار (مدبلج) الموسم 2 — الحلقة 82",
+   "urls": [
+    "https://yam.ahwaktv.net/watch.php?vid=b026f83e7"
+   ],
+   "verdict": "wrong_season_review",
+   "reason": "الكابشن يقول الموسم 2؛ عيّنات المصدر تشير للموسم 1 — لا حذف"
+  },
+  {
+   "ch": "shoofcima",
+   "mid": 206,
+   "ep": 81,
+   "size": 52224446,
+   "caption": "حب للايجار (مدبلج) الموسم 2 — الحلقة 81",
+   "urls": [
+    "https://yam.ahwaktv.net/watch.php?vid=89377a13c"
+   ],
+   "verdict": "wrong_season_review",
+   "reason": "الكابشن يقول الموسم 2؛ عيّنات المصدر تشير للموسم 1 — لا حذف"
+  },
+  {
+   "ch": "shoofcima",
+   "mid": 205,
+   "ep": 80,
+   "size": 66525690,
+   "caption": "حب للايجار (مدبلج) الموسم 2 — الحلقة 80",
+   "urls": [
+    "https://yam.ahwaktv.net/watch.php?vid=89377a13c"
+   ],
+   "verdict": "wrong_season_review",
+   "reason": "الكابشن يقول الموسم 2؛ عيّنات المصدر تشير للموسم 1 — لا حذف"
+  },
+  {
+   "ch": "shoofcima",
+   "mid": 204,
+   "ep": 79,
+   "size": 59133728,
+   "caption": "حب للايجار (مدبلج) الموسم 2 — الحلقة 79",
+   "urls": [
+    "https://yam.ahwaktv.net/watch.php?vid=76068fdff"
+   ],
+   "verdict": "wrong_season_review",
+   "reason": "الكابشن يقول الموسم 2؛ عيّنات المصدر تشير للموسم 1 — لا حذف"
+  },
+  {
+   "ch": "shoofcima",
+   "mid": 203,
+   "ep": 78,
+   "size": 55061309,
+   "caption": "حب للايجار (مدبلج) الموسم 2 — الحلقة 78",
+   "urls": [
+    "https://yam.ahwaktv.net/watch.php?vid=76068fdff"
+   ],
+   "verdict": "wrong_season_review",
+   "reason": "الكابشن يقول الموسم 2؛ عيّنات المصدر تشير للموسم 1 — لا حذف"
+  },
+  {
+   "ch": "shoofcima",
+   "mid": 202,
+   "ep": 77,
+   "size": 52374506,
+   "caption": "حب للايجار (مدبلج) الموسم 2 — الحلقة 77",
+   "urls": [
+    "https://yam.ahwaktv.net/watch.php?vid=80dfd81ae"
+   ],
+   "verdict": "wrong_season_review",
+   "reason": "الكابشن يقول الموسم 2؛ عيّنات المصدر تشير للموسم 1 — لا حذف"
+  },
+  {
+   "ch": "shoofcima",
+   "mid": 201,
+   "ep": 75,
+   "size": 53384625,
+   "caption": "حب للايجار (مدبلج) الموسم 2 — الحلقة 75",
+   "urls": [
+    "https://yam.ahwaktv.net/watch.php?vid=c95a57b00"
+   ],
+   "verdict": "wrong_season_review",
+   "reason": "الكابشن يقول الموسم 2؛ عيّنات المصدر تشير للموسم 1 — لا حذف"
+  },
+  {
+   "ch": "shoofcima",
+   "mid": 200,
+   "ep": 74,
+   "size": 57555914,
+   "caption": "حب للايجار (مدبلج) الموسم 2 — الحلقة 74",
+   "urls": [
+    "https://yam.ahwaktv.net/watch.php?vid=c95a57b00"
+   ],
+   "verdict": "wrong_season_review",
+   "reason": "الكابشن يقول الموسم 2؛ عيّنات المصدر تشير للموسم 1 — لا حذف"
+  },
+  {
+   "ch": "shoofcima",
+   "mid": 199,
+   "ep": 73,
+   "size": 59716325,
+   "caption": "حب للايجار (مدبلج) الموسم 2 — الحلقة 73",
+   "urls": [
+    "https://yam.ahwaktv.net/watch.php?vid=7f60fad3b"
+   ],
+   "verdict": "wrong_season_review",
+   "reason": "الكابشن يقول الموسم 2؛ عيّنات المصدر تشير للموسم 1 — لا حذف"
+  },
+  {
+   "ch": "shoofcima",
+   "mid": 198,
+   "ep": 72,
+   "size": 58485886,
+   "caption": "حب للايجار (مدبلج) الموسم 2 — الحلقة 72",
+   "urls": [
+    "https://yam.ahwaktv.net/watch.php?vid=7f60fad3b"
+   ],
+   "verdict": "wrong_season_review",
+   "reason": "الكابشن يقول الموسم 2؛ عيّنات المصدر تشير للموسم 1 — لا حذف"
+  },
+  {
+   "ch": "shoofcima",
+   "mid": 197,
+   "ep": 71,
+   "size": 60258465,
+   "caption": "حب للايجار (مدبلج) الموسم 2 — الحلقة 71",
+   "urls": [
+    "https://yam.ahwaktv.net/watch.php?vid=7d4314d3f"
+   ],
+   "verdict": "wrong_season_review",
+   "reason": "الكابشن يقول الموسم 2؛ عيّنات المصدر تشير للموسم 1 — لا حذف"
+  },
+  {
+   "ch": "shoofcima",
+   "mid": 196,
+   "ep": 70,
+   "size": 51126730,
+   "caption": "حب للايجار (مدبلج) الموسم 2 — الحلقة 70",
+   "urls": [
+    "https://yam.ahwaktv.net/watch.php?vid=7d4314d3f"
+   ],
+   "verdict": "wrong_season_review",
+   "reason": "الكابشن يقول الموسم 2؛ عيّنات المصدر تشير للموسم 1 — لا حذف"
+  },
+  {
+   "ch": "shoofcima",
+   "mid": 195,
+   "ep": 69,
+   "size": 49486418,
+   "caption": "حب للايجار (مدبلج) الموسم 2 — الحلقة 69",
+   "urls": [
+    "https://yam.ahwaktv.net/watch.php?vid=6696826fe"
+   ],
+   "verdict": "wrong_season_review",
+   "reason": "الكابشن يقول الموسم 2؛ عيّنات المصدر تشير للموسم 1 — لا حذف"
+  },
+  {
+   "ch": "shoofcima",
+   "mid": 194,
+   "ep": 68,
+   "size": 66914259,
+   "caption": "حب للايجار (مدبلج) الموسم 2 — الحلقة 68",
+   "urls": [
+    "https://yam.ahwaktv.net/watch.php?vid=6696826fe"
+   ],
+   "verdict": "wrong_season_review",
+   "reason": "الكابشن يقول الموسم 2؛ عيّنات المصدر تشير للموسم 1 — لا حذف"
+  },
+  {
+   "ch": "shoofcima",
+   "mid": 193,
+   "ep": 67,
+   "size": 61248026,
+   "caption": "حب للايجار (مدبلج) الموسم 2 — الحلقة 67",
+   "urls": [
+    "https://yam.ahwaktv.net/watch.php?vid=7593577ed"
+   ],
+   "verdict": "wrong_season_review",
+   "reason": "الكابشن يقول الموسم 2؛ عيّنات المصدر تشير للموسم 1 — لا حذف"
+  },
+  {
+   "ch": "shoofcima",
+   "mid": 192,
+   "ep": 66,
+   "size": 64885047,
+   "caption": "حب للايجار (مدبلج) الموسم 2 — الحلقة 66",
+   "urls": [
+    "https://yam.ahwaktv.net/watch.php?vid=7593577ed"
+   ],
+   "verdict": "wrong_season_review",
+   "reason": "الكابشن يقول الموسم 2؛ عيّنات المصدر تشير للموسم 1 — لا حذف"
+  },
+  {
+   "ch": "shoofcima",
+   "mid": 191,
+   "ep": 65,
+   "size": 56974820,
+   "caption": "حب للايجار (مدبلج) الموسم 2 — الحلقة 65",
+   "urls": [
+    "https://yam.ahwaktv.net/watch.php?vid=20a8723e7"
+   ],
+   "verdict": "wrong_season_review",
+   "reason": "الكابشن يقول الموسم 2؛ عيّنات المصدر تشير للموسم 1 — لا حذف"
+  },
+  {
+   "ch": "shoofcima",
+   "mid": 190,
+   "ep": 64,
+   "size": 67154606,
+   "caption": "حب للايجار (مدبلج) الموسم 2 — الحلقة 64",
+   "urls": [
+    "https://yam.ahwaktv.net/watch.php?vid=20a8723e7"
+   ],
+   "verdict": "wrong_season_review",
+   "reason": "الكابشن يقول الموسم 2؛ عيّنات المصدر تشير للموسم 1 — لا حذف"
+  },
+  {
+   "ch": "shoofcima",
+   "mid": 189,
+   "ep": 63,
+   "size": 58974711,
+   "caption": "حب للايجار (مدبلج) الموسم 2 — الحلقة 63",
+   "urls": [
+    "https://yam.ahwaktv.net/watch.php?vid=c6acb57e0"
+   ],
+   "verdict": "wrong_season_review",
+   "reason": "الكابشن يقول الموسم 2؛ عيّنات المصدر تشير للموسم 1 — لا حذف"
+  },
+  {
+   "ch": "shoofcima",
+   "mid": 188,
+   "ep": 62,
+   "size": 54961283,
+   "caption": "حب للايجار (مدبلج) الموسم 2 — الحلقة 62",
+   "urls": [
+    "https://yam.ahwaktv.net/watch.php?vid=c6acb57e0"
+   ],
+   "verdict": "wrong_season_review",
+   "reason": "الكابشن يقول الموسم 2؛ عيّنات المصدر تشير للموسم 1 — لا حذف"
+  },
+  {
+   "ch": "shoofcima",
+   "mid": 187,
+   "ep": 61,
+   "size": 49660478,
+   "caption": "حب للايجار (مدبلج) الموسم 2 — الحلقة 61",
+   "urls": [
+    "https://yam.ahwaktv.net/watch.php?vid=fdafc11d7"
+   ],
+   "verdict": "wrong_season_review",
+   "reason": "الكابشن يقول الموسم 2؛ عيّنات المصدر تشير للموسم 1 — لا حذف"
+  },
+  {
+   "ch": "shoofcima",
+   "mid": 186,
+   "ep": 60,
+   "size": 54724283,
+   "caption": "حب للايجار (مدبلج) الموسم 2 — الحلقة 60",
+   "urls": [
+    "https://yam.ahwaktv.net/watch.php?vid=fdafc11d7"
+   ],
+   "verdict": "wrong_season_review",
+   "reason": "الكابشن يقول الموسم 2؛ عيّنات المصدر تشير للموسم 1 — لا حذف"
+  },
+  {
+   "ch": "shoofcima",
+   "mid": 185,
+   "ep": 59,
+   "size": 63391509,
+   "caption": "حب للايجار (مدبلج) الموسم 2 — الحلقة 59",
+   "urls": [
+    "https://yam.ahwaktv.net/watch.php?vid=42bd8626b"
+   ],
+   "verdict": "wrong_season_review",
+   "reason": "الكابشن يقول الموسم 2؛ عيّنات المصدر تشير للموسم 1 — لا حذف"
+  },
+  {
+   "ch": "shoofcima",
+   "mid": 184,
+   "ep": 58,
+   "size": 54056514,
+   "caption": "حب للايجار (مدبلج) الموسم 2 — الحلقة 58",
+   "urls": [
+    "https://yam.ahwaktv.net/watch.php?vid=1c57b842c"
+   ],
+   "verdict": "wrong_season_review",
+   "reason": "الكابشن يقول الموسم 2؛ عيّنات المصدر تشير للموسم 1 — لا حذف"
+  },
+  {
+   "ch": "shoofcima",
+   "mid": 183,
+   "ep": 57,
+   "size": 63054413,
+   "caption": "حب للايجار (مدبلج) الموسم 2 — الحلقة 57",
+   "urls": [
+    "https://yam.ahwaktv.net/watch.php?vid=a15463a54"
+   ],
+   "verdict": "wrong_season_review",
+   "reason": "الكابشن يقول الموسم 2؛ عيّنات المصدر تشير للموسم 1 — لا حذف"
+  },
+  {
+   "ch": "shoofcima",
+   "mid": 182,
+   "ep": 56,
+   "size": 58789750,
+   "caption": "حب للايجار (مدبلج) الموسم 2 — الحلقة 56",
+   "urls": [
+    "https://yam.ahwaktv.net/watch.php?vid=c2abd3eda"
+   ],
+   "verdict": "wrong_season_review",
+   "reason": "الكابشن يقول الموسم 2؛ عيّنات المصدر تشير للموسم 1 — لا حذف"
+  },
+  {
+   "ch": "shoofcima",
+   "mid": 181,
+   "ep": 55,
+   "size": 61660477,
+   "caption": "حب للايجار (مدبلج) الموسم 2 — الحلقة 55",
+   "urls": [
+    "https://yam.ahwaktv.net/watch.php?vid=9496bf468"
+   ],
+   "verdict": "wrong_season_review",
+   "reason": "الكابشن يقول الموسم 2؛ عيّنات المصدر تشير للموسم 1 — لا حذف"
+  },
+  {
+   "ch": "shoofcima",
+   "mid": 180,
+   "ep": 54,
+   "size": 62091029,
+   "caption": "حب للايجار (مدبلج) الموسم 2 — الحلقة 54",
+   "urls": [
+    "https://yam.ahwaktv.net/watch.php?vid=f12724a32"
+   ],
+   "verdict": "wrong_season_review",
+   "reason": "الكابشن يقول الموسم 2؛ عيّنات المصدر تشير للموسم 1 — لا حذف"
+  },
+  {
+   "ch": "shoofcima",
+   "mid": 179,
+   "ep": 53,
+   "size": 60980688,
+   "caption": "حب للايجار (مدبلج) الموسم 2 — الحلقة 53",
+   "urls": [
+    "https://yam.ahwaktv.net/watch.php?vid=ba36e1c5e"
+   ],
+   "verdict": "wrong_season_review",
+   "reason": "الكابشن يقول الموسم 2؛ عيّنات المصدر تشير للموسم 1 — لا حذف"
+  },
+  {
+   "ch": "shoofcima",
+   "mid": 178,
+   "ep": 52,
+   "size": 64597889,
+   "caption": "حب للايجار (مدبلج) الموسم 2 — الحلقة 52",
+   "urls": [
+    "https://yam.ahwaktv.net/watch.php?vid=f6d02e510"
+   ],
+   "verdict": "wrong_season_review",
+   "reason": "الكابشن يقول الموسم 2؛ عيّنات المصدر تشير للموسم 1 — لا حذف"
+  },
+  {
+   "ch": "shoofcima",
+   "mid": 177,
+   "ep": 51,
+   "size": 64917871,
+   "caption": "حب للايجار (مدبلج) الموسم 2 — الحلقة 51",
+   "urls": [
+    "https://yam.ahwaktv.net/watch.php?vid=3c2811b59"
+   ],
+   "verdict": "wrong_season_review",
+   "reason": "الكابشن يقول الموسم 2؛ عيّنات المصدر تشير للموسم 1 — لا حذف"
+  },
+  {
+   "ch": "shoofcima",
+   "mid": 176,
+   "ep": 50,
+   "size": 63672692,
+   "caption": "حب للايجار (مدبلج) الموسم 2 — الحلقة 50",
+   "urls": [
+    "https://yam.ahwaktv.net/watch.php?vid=84021d4c2"
+   ],
+   "verdict": "wrong_season_review",
+   "reason": "الكابشن يقول الموسم 2؛ عيّنات المصدر تشير للموسم 1 — لا حذف"
+  },
+  {
+   "ch": "shoofcima",
+   "mid": 175,
+   "ep": 49,
+   "size": 61846886,
+   "caption": "حب للايجار (مدبلج) الموسم 2 — الحلقة 49",
+   "urls": [
+    "https://yam.ahwaktv.net/watch.php?vid=8d998719f"
+   ],
+   "verdict": "wrong_season_review",
+   "reason": "الكابشن يقول الموسم 2؛ عيّنات المصدر تشير للموسم 1 — لا حذف"
+  },
+  {
+   "ch": "shoofcima",
+   "mid": 174,
+   "ep": 48,
+   "size": 56301303,
+   "caption": "حب للايجار (مدبلج) الموسم 2 — الحلقة 48",
+   "urls": [
+    "https://yam.ahwaktv.net/watch.php?vid=a1a6e3f13"
+   ],
+   "verdict": "wrong_season_review",
+   "reason": "الكابشن يقول الموسم 2؛ عيّنات المصدر تشير للموسم 1 — لا حذف"
+  },
+  {
+   "ch": "shoofcima",
+   "mid": 173,
+   "ep": 47,
+   "size": 59016778,
+   "caption": "حب للايجار (مدبلج) الموسم 2 — الحلقة 47",
+   "urls": [
+    "https://yam.ahwaktv.net/watch.php?vid=c1de3ae92"
+   ],
+   "verdict": "wrong_season_review",
+   "reason": "الكابشن يقول الموسم 2؛ عيّنات المصدر تشير للموسم 1 — لا حذف"
+  },
+  {
+   "ch": "shoofcima",
+   "mid": 172,
+   "ep": 46,
+   "size": 61483222,
+   "caption": "حب للايجار (مدبلج) الموسم 2 — الحلقة 46",
+   "urls": [
+    "https://yam.ahwaktv.net/watch.php?vid=f28ca09b8"
+   ],
+   "verdict": "wrong_season_review",
+   "reason": "الكابشن يقول الموسم 2؛ عيّنات المصدر تشير للموسم 1 — لا حذف"
+  },
+  {
+   "ch": "shoofcima",
+   "mid": 171,
+   "ep": 45,
+   "size": 63251353,
+   "caption": "حب للايجار (مدبلج) الموسم 2 — الحلقة 45",
+   "urls": [
+    "https://yam.ahwaktv.net/watch.php?vid=a8f0ba477"
+   ],
+   "verdict": "wrong_season_review",
+   "reason": "الكابشن يقول الموسم 2؛ عيّنات المصدر تشير للموسم 1 — لا حذف"
+  },
+  {
+   "ch": "shoofcima",
+   "mid": 170,
+   "ep": 44,
+   "size": 60689927,
+   "caption": "حب للايجار (مدبلج) الموسم 2 — الحلقة 44",
+   "urls": [
+    "https://yam.ahwaktv.net/watch.php?vid=8e3a77056"
+   ],
+   "verdict": "wrong_season_review",
+   "reason": "الكابشن يقول الموسم 2؛ عيّنات المصدر تشير للموسم 1 — لا حذف"
+  },
+  {
+   "ch": "shoofcima",
+   "mid": 169,
+   "ep": 43,
+   "size": 61282080,
+   "caption": "حب للايجار (مدبلج) الموسم 2 — الحلقة 43",
+   "urls": [],
+   "verdict": "wrong_season_review",
+   "reason": "الكابشن يقول الموسم 2؛ عيّنات المصدر تشير للموسم 1 — لا حذف"
+  },
+  {
+   "ch": "shoofcima",
+   "mid": 168,
+   "ep": 42,
+   "size": 54214368,
+   "caption": "حب للايجار (مدبلج) الموسم 2 — الحلقة 42",
+   "urls": [
+    "https://yam.ahwaktv.net/watch.php?vid=dd119196f"
+   ],
+   "verdict": "wrong_season_review",
+   "reason": "الكابشن يقول الموسم 2؛ عيّنات المصدر تشير للموسم 1 — لا حذف"
+  },
+  {
+   "ch": "shoofcima",
+   "mid": 167,
+   "ep": 41,
+   "size": 64583368,
+   "caption": "حب للايجار (مدبلج) الموسم 2 — الحلقة 41",
+   "urls": [
+    "https://yam.ahwaktv.net/watch.php?vid=760c3b711"
+   ],
+   "verdict": "wrong_season_review",
+   "reason": "الكابشن يقول الموسم 2؛ عيّنات المصدر تشير للموسم 1 — لا حذف"
+  },
+  {
+   "ch": "shoofcima",
+   "mid": 166,
+   "ep": 40,
+   "size": 60530793,
+   "caption": "حب للايجار (مدبلج) الموسم 2 — الحلقة 40",
+   "urls": [
+    "https://yam.ahwaktv.net/watch.php?vid=cca914a78"
+   ],
+   "verdict": "wrong_season_review",
+   "reason": "الكابشن يقول الموسم 2؛ عيّنات المصدر تشير للموسم 1 — لا حذف"
+  },
+  {
+   "ch": "shoofcima",
+   "mid": 165,
+   "ep": 39,
+   "size": 54309389,
+   "caption": "حب للايجار (مدبلج) الموسم 2 — الحلقة 39",
+   "urls": [
+    "https://yam.ahwaktv.net/watch.php?vid=1d708ad94"
+   ],
+   "verdict": "wrong_season_review",
+   "reason": "الكابشن يقول الموسم 2؛ عيّنات المصدر تشير للموسم 1 — لا حذف"
+  },
+  {
+   "ch": "shoofcima",
+   "mid": 164,
+   "ep": 38,
+   "size": 64040708,
+   "caption": "حب للايجار (مدبلج) الموسم 2 — الحلقة 38",
+   "urls": [
+    "https://yam.ahwaktv.net/watch.php?vid=df7791a66"
+   ],
+   "verdict": "wrong_season_review",
+   "reason": "الكابشن يقول الموسم 2؛ عيّنات المصدر تشير للموسم 1 — لا حذف"
+  },
+  {
+   "ch": "shoofcima",
+   "mid": 163,
+   "ep": 37,
+   "size": 68185507,
+   "caption": "حب للايجار (مدبلج) الموسم 2 — الحلقة 37",
+   "urls": [
+    "https://yam.ahwaktv.net/watch.php?vid=f57976a24"
+   ],
+   "verdict": "wrong_season_review",
+   "reason": "الكابشن يقول الموسم 2؛ عيّنات المصدر تشير للموسم 1 — لا حذف"
+  },
+  {
+   "ch": "shoofcima",
+   "mid": 162,
+   "ep": 36,
+   "size": 54490562,
+   "caption": "حب للايجار (مدبلج) الموسم 2 — الحلقة 36",
+   "urls": [
+    "https://yam.ahwaktv.net/watch.php?vid=3f1788c15"
+   ],
+   "verdict": "wrong_season_review",
+   "reason": "الكابشن يقول الموسم 2؛ عيّنات المصدر تشير للموسم 1 — لا حذف"
+  },
+  {
+   "ch": "shoofcima",
+   "mid": 161,
+   "ep": 35,
+   "size": 61677149,
+   "caption": "حب للايجار (مدبلج) الموسم 2 — الحلقة 35",
+   "urls": [
+    "https://yam.ahwaktv.net/watch.php?vid=7ff0de152"
+   ],
+   "verdict": "wrong_season_review",
+   "reason": "الكابشن يقول الموسم 2؛ عيّنات المصدر تشير للموسم 1 — لا حذف"
+  },
+  {
+   "ch": "shoofcima",
+   "mid": 160,
+   "ep": 34,
+   "size": 64217252,
+   "caption": "حب للايجار (مدبلج) الموسم 2 — الحلقة 34",
+   "urls": [
+    "https://yam.ahwaktv.net/watch.php?vid=56bec3c48"
+   ],
+   "verdict": "wrong_season_review",
+   "reason": "الكابشن يقول الموسم 2؛ عيّنات المصدر تشير للموسم 1 — لا حذف"
+  },
+  {
+   "ch": "shoofcima",
+   "mid": 159,
+   "ep": 33,
+   "size": 83383379,
+   "caption": "حب للايجار (مدبلج) الموسم 2 — الحلقة 33",
+   "urls": [
+    "https://yam.ahwaktv.net/watch.php?vid=93aba8415"
+   ],
+   "verdict": "wrong_season_review",
+   "reason": "الكابشن يقول الموسم 2؛ عيّنات المصدر تشير للموسم 1 — لا حذف"
+  },
+  {
+   "ch": "shoofcima",
+   "mid": 158,
+   "ep": 32,
+   "size": 60205716,
+   "caption": "حب للايجار (مدبلج) الموسم 2 — الحلقة 32",
+   "urls": [
+    "https://yam.ahwaktv.net/watch.php?vid=436875483"
+   ],
+   "verdict": "wrong_season_review",
+   "reason": "الكابشن يقول الموسم 2؛ عيّنات المصدر تشير للموسم 1 — لا حذف"
+  },
+  {
+   "ch": "shoofcima",
+   "mid": 157,
+   "ep": 31,
+   "size": 55261010,
+   "caption": "حب للايجار (مدبلج) الموسم 2 — الحلقة 31",
+   "urls": [
+    "https://yam.ahwaktv.net/watch.php?vid=48799ae2c"
+   ],
+   "verdict": "wrong_season_review",
+   "reason": "الكابشن يقول الموسم 2؛ عيّنات المصدر تشير للموسم 1 — لا حذف"
+  },
+  {
+   "ch": "shoofcima",
+   "mid": 156,
+   "ep": 30,
+   "size": 62984160,
+   "caption": "حب للايجار (مدبلج) الموسم 2 — الحلقة 30",
+   "urls": [
+    "https://yam.ahwaktv.net/watch.php?vid=8245e852d"
+   ],
+   "verdict": "wrong_season_review",
+   "reason": "الكابشن يقول الموسم 2؛ عيّنات المصدر تشير للموسم 1 — لا حذف"
+  },
+  {
+   "ch": "shoofcima",
+   "mid": 155,
+   "ep": 29,
+   "size": 57591028,
+   "caption": "حب للايجار (مدبلج) الموسم 2 — الحلقة 29",
+   "urls": [
+    "https://yam.ahwaktv.net/watch.php?vid=797c03e75"
+   ],
+   "verdict": "wrong_season_review",
+   "reason": "الكابشن يقول الموسم 2؛ عيّنات المصدر تشير للموسم 1 — لا حذف"
+  },
+  {
+   "ch": "shoofcima",
+   "mid": 154,
+   "ep": 28,
+   "size": 61921229,
+   "caption": "حب للايجار (مدبلج) الموسم 2 — الحلقة 28",
+   "urls": [
+    "https://yam.ahwaktv.net/watch.php?vid=473dd03f7"
+   ],
+   "verdict": "wrong_season_review",
+   "reason": "الكابشن يقول الموسم 2؛ عيّنات المصدر تشير للموسم 1 — لا حذف"
+  },
+  {
+   "ch": "shoofcima",
+   "mid": 153,
+   "ep": 27,
+   "size": 53697511,
+   "caption": "حب للايجار (مدبلج) الموسم 2 — الحلقة 27",
+   "urls": [
+    "https://yam.ahwaktv.net/watch.php?vid=f4dfa7dee"
+   ],
+   "verdict": "wrong_season_review",
+   "reason": "الكابشن يقول الموسم 2؛ عيّنات المصدر تشير للموسم 1 — لا حذف"
+  },
+  {
+   "ch": "shoofcima",
+   "mid": 152,
+   "ep": 26,
+   "size": 55544865,
+   "caption": "حب للايجار (مدبلج) الموسم 2 — الحلقة 26",
+   "urls": [
+    "https://yam.ahwaktv.net/watch.php?vid=571d37049"
+   ],
+   "verdict": "wrong_season_review",
+   "reason": "الكابشن يقول الموسم 2؛ عيّنات المصدر تشير للموسم 1 — لا حذف"
+  },
+  {
+   "ch": "shoofcima",
+   "mid": 151,
+   "ep": 25,
+   "size": 62976864,
+   "caption": "حب للايجار (مدبلج) الموسم 2 — الحلقة 25",
+   "urls": [
+    "https://yam.ahwaktv.net/watch.php?vid=f10dac67a"
+   ],
+   "verdict": "wrong_season_review",
+   "reason": "الكابشن يقول الموسم 2؛ عيّنات المصدر تشير للموسم 1 — لا حذف"
+  },
+  {
+   "ch": "shoofcima",
+   "mid": 150,
+   "ep": 24,
+   "size": 63286819,
+   "caption": "حب للايجار (مدبلج) الموسم 2 — الحلقة 24",
+   "urls": [
+    "https://yam.ahwaktv.net/watch.php?vid=4c1409425"
+   ],
+   "verdict": "wrong_season_review",
+   "reason": "الكابشن يقول الموسم 2؛ عيّنات المصدر تشير للموسم 1 — لا حذف"
+  },
+  {
+   "ch": "shoofcima",
+   "mid": 149,
+   "ep": 23,
+   "size": 62222428,
+   "caption": "حب للايجار (مدبلج) الموسم 2 — الحلقة 23",
+   "urls": [
+    "https://yam.ahwaktv.net/watch.php?vid=3b30bc65b"
+   ],
+   "verdict": "wrong_season_review",
+   "reason": "الكابشن يقول الموسم 2؛ عيّنات المصدر تشير للموسم 1 — لا حذف"
+  },
+  {
+   "ch": "shoofcima",
+   "mid": 148,
+   "ep": 22,
+   "size": 56261012,
+   "caption": "حب للايجار (مدبلج) الموسم 2 — الحلقة 22",
+   "urls": [
+    "https://yam.ahwaktv.net/watch.php?vid=ee2f1f849"
+   ],
+   "verdict": "wrong_season_review",
+   "reason": "الكابشن يقول الموسم 2؛ عيّنات المصدر تشير للموسم 1 — لا حذف"
+  },
+  {
+   "ch": "shoofcima",
+   "mid": 147,
+   "ep": 21,
+   "size": 56154151,
+   "caption": "حب للايجار (مدبلج) الموسم 2 — الحلقة 21",
+   "urls": [
+    "https://yam.ahwaktv.net/watch.php?vid=89dcf611b"
+   ],
+   "verdict": "wrong_season_review",
+   "reason": "الكابشن يقول الموسم 2؛ عيّنات المصدر تشير للموسم 1 — لا حذف"
+  },
+  {
+   "ch": "shoofcima",
+   "mid": 146,
+   "ep": 20,
+   "size": 57929016,
+   "caption": "حب للايجار (مدبلج) الموسم 2 — الحلقة 20",
+   "urls": [
+    "https://yam.ahwaktv.net/watch.php?vid=e17a10f48"
+   ],
+   "verdict": "wrong_season_review",
+   "reason": "الكابشن يقول الموسم 2؛ عيّنات المصدر تشير للموسم 1 — لا حذف"
+  },
+  {
+   "ch": "shoofcima",
+   "mid": 145,
+   "ep": 19,
+   "size": 58841536,
+   "caption": "حب للايجار (مدبلج) الموسم 2 — الحلقة 19",
+   "urls": [
+    "https://yam.ahwaktv.net/watch.php?vid=4e2c93ce9"
+   ],
+   "verdict": "wrong_season_review",
+   "reason": "الكابشن يقول الموسم 2؛ عيّنات المصدر تشير للموسم 1 — لا حذف"
+  },
+  {
+   "ch": "shoofcima",
+   "mid": 144,
+   "ep": 18,
+   "size": 63168017,
+   "caption": "حب للايجار (مدبلج) الموسم 2 — الحلقة 18",
+   "urls": [
+    "https://yam.ahwaktv.net/watch.php?vid=a4fec0bd0"
+   ],
+   "verdict": "wrong_season_review",
+   "reason": "الكابشن يقول الموسم 2؛ عيّنات المصدر تشير للموسم 1 — لا حذف"
+  },
+  {
+   "ch": "shoofcima",
+   "mid": 143,
+   "ep": 17,
+   "size": 66102906,
+   "caption": "حب للايجار (مدبلج) الموسم 2 — الحلقة 17",
+   "urls": [
+    "https://yam.ahwaktv.net/watch.php?vid=1cf7bd91e"
+   ],
+   "verdict": "wrong_season_review",
+   "reason": "الكابشن يقول الموسم 2؛ عيّنات المصدر تشير للموسم 1 — لا حذف"
+  },
+  {
+   "ch": "shoofcima",
+   "mid": 142,
+   "ep": 16,
+   "size": 62046181,
+   "caption": "حب للايجار (مدبلج) الموسم 2 — الحلقة 16",
+   "urls": [
+    "https://yam.ahwaktv.net/watch.php?vid=3e8fd36b0"
+   ],
+   "verdict": "wrong_season_review",
+   "reason": "الكابشن يقول الموسم 2؛ عيّنات المصدر تشير للموسم 1 — لا حذف"
+  },
+  {
+   "ch": "shoofcima",
+   "mid": 141,
+   "ep": 15,
+   "size": 53822503,
+   "caption": "حب للايجار (مدبلج) الموسم 2 — الحلقة 15",
+   "urls": [
+    "https://yam.ahwaktv.net/watch.php?vid=d66ebfb13"
+   ],
+   "verdict": "wrong_season_review",
+   "reason": "الكابشن يقول الموسم 2؛ عيّنات المصدر تشير للموسم 1 — لا حذف"
+  },
+  {
+   "ch": "shoofcima",
+   "mid": 140,
+   "ep": 14,
+   "size": 61087350,
+   "caption": "حب للايجار (مدبلج) الموسم 2 — الحلقة 14",
+   "urls": [
+    "https://yam.ahwaktv.net/watch.php?vid=4f47dc3f3"
+   ],
+   "verdict": "wrong_season_review",
+   "reason": "الكابشن يقول الموسم 2؛ عيّنات المصدر تشير للموسم 1 — لا حذف"
+  },
+  {
+   "ch": "shoofcima",
+   "mid": 139,
+   "ep": 13,
+   "size": 56092337,
+   "caption": "حب للايجار (مدبلج) الموسم 2 — الحلقة 13",
+   "urls": [
+    "https://yam.ahwaktv.net/watch.php?vid=80a367fb4"
+   ],
+   "verdict": "wrong_season_review",
+   "reason": "الكابشن يقول الموسم 2؛ عيّنات المصدر تشير للموسم 1 — لا حذف"
+  },
+  {
+   "ch": "shoofcima",
+   "mid": 138,
+   "ep": 12,
+   "size": 54090712,
+   "caption": "حب للايجار (مدبلج) الموسم 2 — الحلقة 12",
+   "urls": [
+    "https://yam.ahwaktv.net/watch.php?vid=d383b543b"
+   ],
+   "verdict": "wrong_season_review",
+   "reason": "الكابشن يقول الموسم 2؛ عيّنات المصدر تشير للموسم 1 — لا حذف"
+  },
+  {
+   "ch": "shoofcima",
+   "mid": 137,
+   "ep": 11,
+   "size": 59994493,
+   "caption": "حب للايجار (مدبلج) الموسم 2 — الحلقة 11",
+   "urls": [
+    "https://yam.ahwaktv.net/watch.php?vid=f8744fae5"
+   ],
+   "verdict": "wrong_season_review",
+   "reason": "الكابشن يقول الموسم 2؛ عيّنات المصدر تشير للموسم 1 — لا حذف"
+  },
+  {
+   "ch": "shoofcima",
+   "mid": 136,
+   "ep": 10,
+   "size": 59367384,
+   "caption": "حب للايجار (مدبلج) الموسم 2 — الحلقة 10",
+   "urls": [
+    "https://yam.ahwaktv.net/watch.php?vid=12acb51a7"
+   ],
+   "verdict": "wrong_season_review",
+   "reason": "الكابشن يقول الموسم 2؛ عيّنات المصدر تشير للموسم 1 — لا حذف"
+  },
+  {
+   "ch": "shoofcima",
+   "mid": 135,
+   "ep": 9,
+   "size": 59452295,
+   "caption": "حب للايجار (مدبلج) الموسم 2 — الحلقة 9",
+   "urls": [
+    "https://yam.ahwaktv.net/watch.php?vid=c161cf864"
+   ],
+   "verdict": "wrong_season_review",
+   "reason": "الكابشن يقول الموسم 2؛ عيّنات المصدر تشير للموسم 1 — لا حذف"
+  },
+  {
+   "ch": "shoofcima",
+   "mid": 134,
+   "ep": 8,
+   "size": 62219176,
+   "caption": "حب للايجار (مدبلج) الموسم 2 — الحلقة 8",
+   "urls": [
+    "https://yam.ahwaktv.net/watch.php?vid=0f22eddc8"
+   ],
+   "verdict": "wrong_season_review",
+   "reason": "الكابشن يقول الموسم 2؛ عيّنات المصدر تشير للموسم 1 — لا حذف"
+  },
+  {
+   "ch": "shoofcima",
+   "mid": 133,
+   "ep": 7,
+   "size": 59324068,
+   "caption": "حب للايجار (مدبلج) الموسم 2 — الحلقة 7",
+   "urls": [
+    "https://yam.ahwaktv.net/watch.php?vid=792c1ef9e"
+   ],
+   "verdict": "wrong_season_review",
+   "reason": "الكابشن يقول الموسم 2؛ عيّنات المصدر تشير للموسم 1 — لا حذف"
+  },
+  {
+   "ch": "shoofcima",
+   "mid": 132,
+   "ep": 6,
+   "size": 58893098,
+   "caption": "حب للايجار (مدبلج) الموسم 2 — الحلقة 6",
+   "urls": [
+    "https://yam.ahwaktv.net/watch.php?vid=b049529f8"
+   ],
+   "verdict": "wrong_season_review",
+   "reason": "الكابشن يقول الموسم 2؛ عيّنات المصدر تشير للموسم 1 — لا حذف"
+  },
+  {
+   "ch": "shoofcima",
+   "mid": 131,
+   "ep": 5,
+   "size": 60153587,
+   "caption": "حب للايجار (مدبلج) الموسم 2 — الحلقة 5",
+   "urls": [
+    "https://yam.ahwaktv.net/watch.php?vid=ccd1c6762"
+   ],
+   "verdict": "wrong_season_review",
+   "reason": "الكابشن يقول الموسم 2؛ عيّنات المصدر تشير للموسم 1 — لا حذف"
+  },
+  {
+   "ch": "shoofcima",
+   "mid": 130,
+   "ep": 4,
+   "size": 57659332,
+   "caption": "حب للايجار (مدبلج) الموسم 2 — الحلقة 4",
+   "urls": [
+    "https://yam.ahwaktv.net/watch.php?vid=7b1593d53"
+   ],
+   "verdict": "wrong_season_review",
+   "reason": "الكابشن يقول الموسم 2؛ عيّنات المصدر تشير للموسم 1 — لا حذف"
+  },
+  {
+   "ch": "shoofcima",
+   "mid": 129,
+   "ep": 3,
+   "size": 55306572,
+   "caption": "حب للايجار (مدبلج) الموسم 2 — الحلقة 3",
+   "urls": [
+    "https://yam.ahwaktv.net/watch.php?vid=da491f350"
+   ],
+   "verdict": "wrong_season_review",
+   "reason": "الكابشن يقول الموسم 2؛ عيّنات المصدر تشير للموسم 1 — لا حذف"
+  },
+  {
+   "ch": "shoofcima",
+   "mid": 128,
+   "ep": 2,
+   "size": 59870629,
+   "caption": "حب للايجار (مدبلج) الموسم 2 — الحلقة 2",
+   "urls": [
+    "https://yam.ahwaktv.net/watch.php?vid=46932f335"
+   ],
+   "verdict": "wrong_season_review",
+   "reason": "الكابشن يقول الموسم 2؛ عيّنات المصدر تشير للموسم 1 — لا حذف"
+  },
+  {
+   "ch": "shoofcima",
+   "mid": 127,
+   "ep": 1,
+   "size": 54920923,
+   "caption": "حب للايجار (مدبلج) الموسم 2 — الحلقة 1",
+   "urls": [
+    "https://yam.ahwaktv.net/watch.php?vid=E9f43f583"
+   ],
+   "verdict": "wrong_season_review",
+   "reason": "الكابشن يقول الموسم 2؛ عيّنات المصدر تشير للموسم 1 — لا حذف"
+  }
+ ]
+}

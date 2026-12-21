@@ -1,0 +1,1105 @@
+{
+ "updated_at": 1797749557,
+ "count": 157,
+ "locks": {
+  "فيلم المشروع اكس": {
+   "path": "posters/orig-فيلم-المشروع-اكس-923.jpg",
+   "sha": "eadac024cb939c11",
+   "ratio": 1.25,
+   "src": "elcinema:/work/2091456/",
+   "locked_at": "2026-12-19 15:40:39"
+  },
+  "فيلم وش في وش": {
+   "path": "posters/orig-فيلم-وش-في-وش-0d508ab7.jpg",
+   "sha": "8194de1d0350a259",
+   "ratio": 1.26,
+   "src": "elcinema:/work/2079031/",
+   "locked_at": "2026-11-09 18:01:32"
+  },
+  "فيلم مقسوم": {
+   "path": "posters/orig-فيلم-مقسوم-b88b384c.jpg",
+   "sha": "bb9f34d9e894f8bb",
+   "ratio": 1.25,
+   "src": "elcinema:/work/2083340/",
+   "locked_at": "2026-11-09 18:01:37"
+  },
+  "فيلم عالماشي": {
+   "path": "posters/orig-فيلم-عالماشي-8e7f94ed.jpg",
+   "sha": "af47aedcfe1c9122",
+   "ratio": 1.42,
+   "src": "elcinema:/work/2084051/",
+   "locked_at": "2026-11-09 18:01:41"
+  },
+  "مسلسل منتهي الصلاحيه": {
+   "path": "posters/orig-مسلسل-منتهي-الصلاحيه-c1063c82.jpg",
+   "sha": "ced96d52deb1c577",
+   "ratio": 1.4,
+   "src": "elcinema:/work/2042237/",
+   "locked_at": "2026-12-10 21:37:51"
+  },
+  "مسلسل لام شمسيه": {
+   "path": "posters/orig-لام-شمسيه-884bd858.jpg",
+   "sha": "92418c0c87e28b0c",
+   "ratio": 1.25,
+   "src": "elcinema:/work/2090082/",
+   "locked_at": "2026-11-09 18:01:51"
+  },
+  "مسلسل الحلانجي": {
+   "path": "posters/orig-الحلانجي-bc6baf9c.jpg",
+   "sha": "dd465219303fd41d",
+   "ratio": 1.23,
+   "src": "elcinema:/work/2091319/",
+   "locked_at": "2026-11-09 18:01:56"
+  },
+  "مسلسل سيد الناس": {
+   "path": "posters/orig-سيد-الناس-31aafee0.jpg",
+   "sha": "07e3334eb76a62c3",
+   "ratio": 1.25,
+   "src": "elcinema:/work/2087914/",
+   "locked_at": "2026-11-09 18:02:02"
+  },
+  "الاصليين": {
+   "path": "posters/orig-الاصليين-6af40d68.jpg",
+   "sha": "42ff3509ae1fb9ab",
+   "ratio": 1.4,
+   "src": "elcinema:/work/2044362/",
+   "locked_at": "2026-11-09 18:02:24"
+  },
+  "الوريث": {
+   "path": "posters/orig-الوريث.jpg",
+   "sha": "7dc33079e74df3d2",
+   "ratio": 1.26,
+   "src": "elcinema:/work/2095655/",
+   "locked_at": "2026-12-10 21:38:32"
+  },
+  "مسلسل عائشة": {
+   "path": "posters/orig-مسلسل-عائشة-c1039949.jpg",
+   "sha": "dc0d7394a259c67e",
+   "ratio": 1.44,
+   "src": "elcinema:/work/1002062/",
+   "locked_at": "2026-11-09 18:03:33"
+  },
+  "العبقري": {
+   "path": "posters/orig-العبقري-73eae2ed.jpg",
+   "sha": "3373c011c35d7d9b",
+   "ratio": 1.42,
+   "src": "elcinema:/work/1004237/",
+   "locked_at": "2026-11-09 18:04:06"
+  },
+  "الحقيقة والخيال": {
+   "path": "posters/orig-الحقيقة-والخيال-b4f5d201.jpg",
+   "sha": "306b33e25f8e82f1",
+   "ratio": 1.4,
+   "src": "elcinema:/work/2043112/",
+   "locked_at": "2026-11-10 08:52:10"
+  },
+  "ابو نسب": {
+   "path": "posters/orig-ابو-نسب-537.jpg",
+   "sha": "a6890b14b96f19b7",
+   "ratio": 1.43,
+   "src": "elcinema:/work/2078925/",
+   "locked_at": "2026-11-10 11:51:18"
+  },
+  "اتنين غيرنا": {
+   "path": "posters/orig-اتنين-غيرنا-894.jpg",
+   "sha": "f7312bd5ffd1e70e",
+   "ratio": 1.49,
+   "src": "elcinema:/work/2096453/",
+   "locked_at": "2026-11-10 11:51:26"
+  },
+  "اخي فوق الشجره": {
+   "path": "posters/orig-اخي-فوق-الشجره-544.jpg",
+   "sha": "9862887e0b9e8654",
+   "ratio": 1.44,
+   "src": "elcinema:/work/2074500/",
+   "locked_at": "2026-11-10 11:51:38"
+  },
+  "اش اش": {
+   "path": "posters/orig-اش-اش-728.jpg",
+   "sha": "6ec84aa09f438b26",
+   "ratio": 1.25,
+   "src": "elcinema:/work/2087894/",
+   "locked_at": "2026-11-10 11:51:46"
+  },
+  "الاخ الكبير": {
+   "path": "posters/orig-الاخ-الكبير-969.jpg",
+   "sha": "ea9b351c1067b765",
+   "ratio": 1.39,
+   "src": "elcinema:/work/2059425/",
+   "locked_at": "2026-11-10 11:51:55"
+  },
+  "الحلانجي": {
+   "path": "posters/orig-الحلانجي-823.jpg",
+   "sha": "dd465219303fd41d",
+   "ratio": 1.23,
+   "src": "elcinema:/work/2091319/",
+   "locked_at": "2026-11-10 11:52:40"
+  },
+  "الست موناليزا": {
+   "path": "posters/orig-الست-موناليزا-924.jpg",
+   "sha": "ed2fff2780d06cf5",
+   "ratio": 1.25,
+   "src": "elcinema:/work/2097084/",
+   "locked_at": "2026-11-10 11:53:04"
+  },
+  "السرب": {
+   "path": "posters/orig-السرب-536.jpg",
+   "sha": "9729733033cc7c1f",
+   "ratio": 1.25,
+   "src": "elcinema:/work/2067013/",
+   "locked_at": "2026-11-10 11:53:09"
+  },
+  "المداح": {
+   "path": "posters/orig-المداح-942.jpg",
+   "sha": "7b393311b845b0f8",
+   "ratio": 1.43,
+   "src": "elcinema:/work/2068005/",
+   "locked_at": "2026-11-10 11:53:42"
+  },
+  "النص": {
+   "path": "posters/orig-النص-1207.jpg",
+   "sha": "537397eaf28cc394",
+   "ratio": 1.34,
+   "src": "elcinema:/work/2090983/",
+   "locked_at": "2026-11-10 11:54:06"
+  },
+  "انا لحبيبي": {
+   "path": "posters/orig-انا-لحبيبي-545.jpg",
+   "sha": "1b3cc609f69b5eb1",
+   "ratio": 1.5,
+   "src": "elcinema:/work/2025123/",
+   "locked_at": "2026-11-10 11:54:25"
+  },
+  "اوراق النسيان": {
+   "path": "posters/orig-اوراق-النسيان-1372.jpg",
+   "sha": "4f30a0d40baa2cae",
+   "ratio": 1.41,
+   "src": "elcinema:/work/2082145/",
+   "locked_at": "2026-11-10 11:54:39"
+  },
+  "بدون سابق انذار": {
+   "path": "posters/orig-بدون-سابق-انذار-564.jpg",
+   "sha": "29a246390554899e",
+   "ratio": 1.25,
+   "src": "elcinema:/work/2083044/",
+   "locked_at": "2026-11-10 11:54:44"
+  },
+  "برغم القانون": {
+   "path": "posters/orig-برغم-القانون-1290.jpg",
+   "sha": "c5261f4c7a69926c",
+   "ratio": 1.25,
+   "src": "elcinema:/work/2085904/",
+   "locked_at": "2026-11-10 11:54:48"
+  },
+  "جرح قديم": {
+   "path": "posters/orig-جرح-قديم-854.jpg",
+   "sha": "5669567aae81be8d",
+   "ratio": 1.25,
+   "src": "elcinema:/work/2092449/",
+   "locked_at": "2026-12-19 15:40:13"
+  },
+  "جوما": {
+   "path": "posters/orig-جوما-758.jpg",
+   "sha": "72e6dfdcd3f487e6",
+   "ratio": 1.4,
+   "src": "elcinema:/work/2089113/",
+   "locked_at": "2026-12-19 15:40:22"
+  },
+  "حالات نادرة": {
+   "path": "posters/orig-حالات-نادرة-1334.jpg",
+   "sha": "31c92b9bc9362a1c",
+   "ratio": 1.3,
+   "src": "elcinema:/work/2096920/",
+   "locked_at": "2026-11-10 11:55:20"
+  },
+  "حد اقصى": {
+   "path": "posters/orig-حد-اقصى-957.jpg",
+   "sha": "b8fdf850a0553cbc",
+   "ratio": 1.25,
+   "src": "elcinema:/work/2097753/",
+   "locked_at": "2026-11-10 11:55:35"
+  },
+  "حكيم باشا": {
+   "path": "posters/orig-حكيم-باشا-885.jpg",
+   "sha": "bf1b301d572de457",
+   "ratio": 1.25,
+   "src": "elcinema:/work/2088311/",
+   "locked_at": "2026-12-19 15:40:24"
+  },
+  "خالد نور وولده نور خالد": {
+   "path": "posters/orig-خالد-نور-وولده-نور-خالد-1304.jpg",
+   "sha": "b0790f0b0c40a161",
+   "ratio": 1.25,
+   "src": "elcinema:/work/2083411/",
+   "locked_at": "2026-11-10 11:55:47"
+  },
+  "ساعته وتاريخه": {
+   "path": "posters/orig-ساعته-وتاريخه-1146.jpg",
+   "sha": "2f560dc26cd3e56c",
+   "ratio": 1.25,
+   "src": "elcinema:/work/2090896/",
+   "locked_at": "2026-11-10 11:55:51"
+  },
+  "سيد الناس": {
+   "path": "posters/orig-سيد-الناس-792.jpg",
+   "sha": "07e3334eb76a62c3",
+   "ratio": 1.25,
+   "src": "elcinema:/work/2087914/",
+   "locked_at": "2026-11-10 11:55:55"
+  },
+  "صحاب الارض": {
+   "path": "posters/orig-صحاب-الارض-969.jpg",
+   "sha": "4b9332e02546e504",
+   "ratio": 1.25,
+   "src": "elcinema:/work/2097153/",
+   "locked_at": "2026-11-10 11:55:58"
+  },
+  "ضربة معلم": {
+   "path": "posters/orig-ضربة-معلم-1014.jpg",
+   "sha": "39de118c981c2eb5",
+   "ratio": 1.25,
+   "src": "elcinema:/work/2065749/",
+   "locked_at": "2026-11-10 11:56:01"
+  },
+  "عالماشي": {
+   "path": "posters/orig-عالماشي-535.jpg",
+   "sha": "af47aedcfe1c9122",
+   "ratio": 1.42,
+   "src": "elcinema:/work/2084051/",
+   "locked_at": "2026-11-10 11:56:06"
+  },
+  "عايشة الدور": {
+   "path": "posters/orig-عايشة-الدور-917.jpg",
+   "sha": "9a0999548a43fb34",
+   "ratio": 1.25,
+   "src": "elcinema:/work/2091612/",
+   "locked_at": "2026-12-19 15:40:28"
+  },
+  "عهد انيس": {
+   "path": "posters/orig-عهد-انيس-1224.jpg",
+   "sha": "2a248e0554ec3d4a",
+   "ratio": 1.25,
+   "src": "elcinema:/work/2091509/",
+   "locked_at": "2026-11-10 11:56:16"
+  },
+  "عين سحرية": {
+   "path": "posters/orig-عين-سحرية-932.jpg",
+   "sha": "6744bc77cc73bae6",
+   "ratio": 1.25,
+   "src": "elcinema:/work/2096591/",
+   "locked_at": "2026-11-10 11:56:21"
+  },
+  "فن الحرب": {
+   "path": "posters/orig-فن-الحرب-1006.jpg",
+   "sha": "1a76a46cedd69670",
+   "ratio": 1.33,
+   "src": "elcinema:/work/2096564/",
+   "locked_at": "2026-11-10 11:56:30"
+  },
+  "فيلم 19 ب": {
+   "path": "posters/orig-فيلم-19-ب-32.jpg",
+   "sha": "bdf31de920eaf7ad",
+   "ratio": 1.25,
+   "src": "elcinema:/work/2074641/",
+   "locked_at": "2026-11-10 11:56:39"
+  },
+  "فيلم ال هارون": {
+   "path": "posters/orig-فيلم-ال-هارون-34.jpg",
+   "sha": "781d7ae11c2545e0",
+   "ratio": 1.24,
+   "src": "elcinema:/work/2068108/",
+   "locked_at": "2026-11-10 11:56:50"
+  },
+  "فيلم الاصليين": {
+   "path": "posters/orig-فيلم-الاصليين-169.jpg",
+   "sha": "42ff3509ae1fb9ab",
+   "ratio": 1.4,
+   "src": "elcinema:/work/2044362/",
+   "locked_at": "2026-11-10 11:56:55"
+  },
+  "فيلم العنكبوت": {
+   "path": "posters/orig-فيلم-العنكبوت-31.jpg",
+   "sha": "e983532519c5a967",
+   "ratio": 1.25,
+   "src": "elcinema:/work/2058180/",
+   "locked_at": "2026-11-10 11:56:59"
+  },
+  "فيلم اهل الكهف": {
+   "path": "posters/orig-فيلم-اهل-الكهف-35.jpg",
+   "sha": "86093b1b5194db68",
+   "ratio": 1.25,
+   "src": "elcinema:/work/2065010/",
+   "locked_at": "2026-11-10 11:57:06"
+  },
+  "فيلم شماريخ": {
+   "path": "posters/orig-فيلم-شماريخ-37.jpg",
+   "sha": "155c109bfda41851",
+   "ratio": 1.26,
+   "src": "elcinema:/work/2077569/",
+   "locked_at": "2026-11-10 11:57:11"
+  },
+  "فيلم يوم-13": {
+   "path": "posters/orig-فيلم-يوم-13-161.jpg",
+   "sha": "f212046e17a9b6a2",
+   "ratio": 1.78,
+   "src": "elcinema:/work/2060584/",
+   "locked_at": "2026-11-10 11:57:24"
+  },
+  "قابيل": {
+   "path": "posters/orig-قابيل-1154.jpg",
+   "sha": "b69bc143bc4ef464",
+   "ratio": 1.4,
+   "src": "elcinema:/work/2056050/",
+   "locked_at": "2026-11-10 11:57:34"
+  },
+  "قلبي ومفتاحة": {
+   "path": "posters/orig-قلبي-ومفتاحة-902.jpg",
+   "sha": "bc8f3241fb449f48",
+   "ratio": 1.25,
+   "src": "elcinema:/work/2090977/",
+   "locked_at": "2026-11-10 11:57:37"
+  },
+  "كارثة طبيعية": {
+   "path": "posters/orig-كارثة-طبيعية-1217.jpg",
+   "sha": "e80dc39fd5e75806",
+   "ratio": 1.25,
+   "src": "elcinema:/work/2090131/",
+   "locked_at": "2026-11-10 11:57:49"
+  },
+  "لام شمسية": {
+   "path": "posters/orig-لام-شمسية-833.jpg",
+   "sha": "92418c0c87e28b0c",
+   "ratio": 1.25,
+   "src": "elcinema:/work/2090082/",
+   "locked_at": "2026-11-10 11:59:30"
+  },
+  "لعبة الحظ": {
+   "path": "posters/orig-لعبة-الحظ-388.jpg",
+   "sha": "02d1e8838fe008af",
+   "ratio": 1.45,
+   "src": "elcinema:/work/2029911/",
+   "locked_at": "2026-11-10 11:59:35"
+  },
+  "لعبة حب": {
+   "path": "posters/orig-لعبة-حب-838.jpg",
+   "sha": "88a91de5114d7af9",
+   "ratio": 1.42,
+   "src": "elcinema:/work/2084351/",
+   "locked_at": "2026-11-10 11:59:39"
+  },
+  "لعبة نيوتن": {
+   "path": "posters/orig-لعبة-نيوتن-1061.jpg",
+   "sha": "a06e3f3476adf620",
+   "ratio": 1.25,
+   "src": "elcinema:/work/2061422/",
+   "locked_at": "2026-11-10 11:59:43"
+  },
+  "مقسوم": {
+   "path": "posters/orig-مقسوم-540.jpg",
+   "sha": "bb9f34d9e894f8bb",
+   "ratio": 1.25,
+   "src": "elcinema:/work/2083340/",
+   "locked_at": "2026-11-10 12:00:27"
+  },
+  "مملكة الحرير": {
+   "path": "posters/orig-مملكة-الحرير-1119.jpg",
+   "sha": "68b841f05565121e",
+   "ratio": 1.39,
+   "src": "elcinema:/work/2089398/",
+   "locked_at": "2026-11-10 12:00:32"
+  },
+  "مناعة": {
+   "path": "posters/orig-مناعة-909.jpg",
+   "sha": "411ff8eaaa37f7f5",
+   "ratio": 1.41,
+   "src": "elcinema:/work/2097616/",
+   "locked_at": "2026-11-10 12:00:37"
+  },
+  "منتهي الصلاحية": {
+   "path": "posters/orig-منتهي-الصلاحية-848.jpg",
+   "sha": "d787986931ce6864",
+   "ratio": 1.22,
+   "src": "elcinema:/work/2090248/",
+   "locked_at": "2026-11-10 12:00:42"
+  },
+  "موعد مع الماضي": {
+   "path": "posters/orig-موعد-مع-الماضي-1109.jpg",
+   "sha": "1da9fec48f3ce013",
+   "ratio": 1.25,
+   "src": "elcinema:/work/2083908/",
+   "locked_at": "2026-11-10 12:00:49"
+  },
+  "وش في وش": {
+   "path": "posters/orig-وش-في-وش-542.jpg",
+   "sha": "8194de1d0350a259",
+   "ratio": 1.26,
+   "src": "elcinema:/work/2079031/",
+   "locked_at": "2026-11-10 12:00:58"
+  },
+  "فوي فوي فوي": {
+   "path": "posters/film-voy-voy-voy.jpg",
+   "sha": "owner-upload",
+   "ratio": 1.25,
+   "src": "owner:telegram",
+   "locked_at": "2026-11-10 13:48:08"
+  },
+  "19 ب": {
+   "path": "posters/orig-فيلم-19-ب-32.jpg",
+   "sha": "bdf31de920eaf7ad",
+   "ratio": 1.25,
+   "src": "elcinema:/work/2074641/",
+   "locked_at": "2026-11-11 14:07:51"
+  },
+  "ال هارون": {
+   "path": "posters/orig-فيلم-ال-هارون-34.jpg",
+   "sha": "781d7ae11c2545e0",
+   "ratio": 1.24,
+   "src": "elcinema:/work/2068108/",
+   "locked_at": "2026-11-11 14:08:07"
+  },
+  "العنكبوت": {
+   "path": "posters/orig-فيلم-العنكبوت-31.jpg",
+   "sha": "e983532519c5a967",
+   "ratio": 1.25,
+   "src": "elcinema:/work/2058180/",
+   "locked_at": "2026-11-11 14:08:09"
+  },
+  "اهل الكهف": {
+   "path": "posters/orig-فيلم-اهل-الكهف-35.jpg",
+   "sha": "86093b1b5194db68",
+   "ratio": 1.25,
+   "src": "elcinema:/work/2065010/",
+   "locked_at": "2026-11-11 14:08:13"
+  },
+  "شماريخ": {
+   "path": "posters/orig-فيلم-شماريخ-37.jpg",
+   "sha": "155c109bfda41851",
+   "ratio": 1.26,
+   "src": "elcinema:/work/2077569/",
+   "locked_at": "2026-11-11 14:08:16"
+  },
+  "يوم-13": {
+   "path": "posters/orig-فيلم-يوم-13-161.jpg",
+   "sha": "f212046e17a9b6a2",
+   "ratio": 1.78,
+   "src": "elcinema:/work/2060584/",
+   "locked_at": "2026-11-11 14:08:18"
+  },
+  "النص - الموسم 1": {
+   "path": "posters/orig-النص-الموسم-1-1207.jpg",
+   "sha": "537397eaf28cc394",
+   "ratio": 1.34,
+   "src": "elcinema:/work/2090983/",
+   "locked_at": "2026-11-16 07:00:30"
+  },
+  "النص - الموسم 2": {
+   "path": "posters/orig-النص-الموسم-2-1021.jpg",
+   "sha": "537397eaf28cc394",
+   "ratio": 1.34,
+   "src": "elcinema:/work/2090983/",
+   "locked_at": "2026-11-16 07:00:33"
+  },
+  "فيلم الفيل الازرق": {
+   "path": "posters/orig-فيلم-الفيل-الازرق-1017.jpg",
+   "sha": "33cd5f752f1fdd3f",
+   "ratio": 1.43,
+   "src": "elcinema:/work/2019662/",
+   "locked_at": "2026-11-16 07:01:13"
+  },
+  "اسود باهت": {
+   "path": "posters/pin-اسود-باهت-1192.jpg",
+   "sha": "cb05497b32d82d73",
+   "ratio": 1.5,
+   "src": "pinned:ar7-اسود-باهت.jpg",
+   "locked_at": "2026-11-16 07:02:21"
+  },
+  "الف ليله وليله": {
+   "path": "posters/pin-الف-ليله-وليله-609.jpg",
+   "sha": "7434ef37d1332ee0",
+   "ratio": 1.5,
+   "src": "pinned:ar3-الف-ليلة-وليلة.jpg",
+   "locked_at": "2026-11-16 07:02:21"
+  },
+  "المداح أسطورة النهاية": {
+   "path": "posters/pin-المداح-أسطورة-النهاية-1001.jpg",
+   "sha": "77e1926895af1552",
+   "ratio": 1.5,
+   "src": "pinned:ar7-المداح-أسطورة-النهاية.jpg",
+   "locked_at": "2026-11-16 07:02:21"
+  },
+  "المصيدة": {
+   "path": "posters/pin-المصيدة-940.jpg",
+   "sha": "5f7f5712a052c5aa",
+   "ratio": 1.5,
+   "src": "pinned:ar3-المصيدة.jpg",
+   "locked_at": "2026-11-16 07:02:21"
+  },
+  "تراب الماس": {
+   "path": "posters/pin-تراب-الماس-1018.jpg",
+   "sha": "837efe94abc920c8",
+   "ratio": 1.5,
+   "src": "pinned:ar6-تراب-الماس.jpg",
+   "locked_at": "2026-11-16 07:02:21"
+  },
+  "فى كل اسبوع يوم جمعة": {
+   "path": "posters/pin-فى-كل-اسبوع-يوم-جمعة-1071.jpg",
+   "sha": "56b282121402f273",
+   "ratio": 1.5,
+   "src": "pinned:ar4-فى-كل-اسبوع-يوم-جمعة.jpg",
+   "locked_at": "2026-11-16 07:02:21"
+  },
+  "فيلم اكس مراتي": {
+   "path": "posters/pin-فيلم-اكس-مراتي-22.jpg",
+   "sha": "7008e47b8979ae34",
+   "ratio": 1.5,
+   "src": "pinned:ar8-فيلم-اكس-مراتي.jpg",
+   "locked_at": "2026-11-16 07:02:21"
+  },
+  "قهوة المحطة": {
+   "path": "posters/pin-قهوة-المحطة-1323.jpg",
+   "sha": "35f225c56920a8b0",
+   "ratio": 1.5,
+   "src": "pinned:l-قهوة-المحطة.jpg",
+   "locked_at": "2026-11-16 07:02:21"
+  },
+  "ابن سينا العبقري الصغير ( )": {
+   "path": "posters/tr-ابن-سينا-العبقري-الصغير.jpg",
+   "sha": "c99570fb66f285eb",
+   "ratio": 1.42,
+   "src": "tr-ابن-سينا-العبقري-الصغ",
+   "locked_at": "2026-11-16 07:02:22"
+  },
+  "ابواب القدر - الموسم 2": {
+   "path": "posters/tr-ابواب-القدر-الموسم-2.jpg",
+   "sha": "9b00550a63547770",
+   "ratio": 1.25,
+   "src": "tr-ابواب-القدر-الموسم-2.",
+   "locked_at": "2026-11-16 07:02:22"
+  },
+  "احتمال حب": {
+   "path": "posters/tr-احتمال-حب.jpg",
+   "sha": "ebb60801c346742f",
+   "ratio": 1.43,
+   "src": "tr-احتمال-حب.jpg",
+   "locked_at": "2026-11-16 07:02:22"
+  },
+  "التفاح الحرام": {
+   "path": "posters/im-التفاح-الحرام.jpg",
+   "sha": "62e8c4bbe7d5392b",
+   "ratio": 1.4,
+   "src": "im-التفاح-الحرام.jpg",
+   "locked_at": "2026-11-16 07:02:22"
+  },
+  "التفاح الحرام - الموسم 2": {
+   "path": "posters/im-التفاح-الحرام.jpg",
+   "sha": "62e8c4bbe7d5392b",
+   "ratio": 1.4,
+   "src": "im-التفاح-الحرام.jpg",
+   "locked_at": "2026-11-16 07:02:22"
+  },
+  "التفاح الحرام - الموسم 3": {
+   "path": "posters/im-التفاح-الحرام.jpg",
+   "sha": "62e8c4bbe7d5392b",
+   "ratio": 1.4,
+   "src": "im-التفاح-الحرام.jpg",
+   "locked_at": "2026-11-16 07:02:22"
+  },
+  "التفاح الحرام - الموسم 4": {
+   "path": "posters/im-التفاح-الحرام.jpg",
+   "sha": "62e8c4bbe7d5392b",
+   "ratio": 1.4,
+   "src": "im-التفاح-الحرام.jpg",
+   "locked_at": "2026-11-16 07:02:22"
+  },
+  "التفاح الحرام - الموسم 5": {
+   "path": "posters/im-التفاح-الحرام.jpg",
+   "sha": "62e8c4bbe7d5392b",
+   "ratio": 1.4,
+   "src": "im-التفاح-الحرام.jpg",
+   "locked_at": "2026-11-16 07:02:22"
+  },
+  "الحب ورطة": {
+   "path": "posters/tr-الحب-ورطة.jpg",
+   "sha": "95bb7df72facbcee",
+   "ratio": 1.42,
+   "src": "tr-الحب-ورطة.jpg",
+   "locked_at": "2026-11-16 07:02:22"
+  },
+  "الحب ورطة - الموسم 1": {
+   "path": "posters/tr-الحب-ورطة.jpg",
+   "sha": "95bb7df72facbcee",
+   "ratio": 1.42,
+   "src": "tr-الحب-ورطة.jpg",
+   "locked_at": "2026-11-16 07:02:22"
+  },
+  "الخفقان": {
+   "path": "posters/tr-الخفقان.jpg",
+   "sha": "22fbd8868ede1533",
+   "ratio": 1.25,
+   "src": "tr-الخفقان.jpg",
+   "locked_at": "2026-11-16 07:02:22"
+  },
+  "الخياط": {
+   "path": "posters/im-الخياط.jpg",
+   "sha": "cae1b73e58a8b9a8",
+   "ratio": 1.4,
+   "src": "im-الخياط.jpg",
+   "locked_at": "2026-11-16 07:02:22"
+  },
+  "الخياط - الموسم 1": {
+   "path": "posters/im-الخياط.jpg",
+   "sha": "cae1b73e58a8b9a8",
+   "ratio": 1.4,
+   "src": "im-الخياط.jpg",
+   "locked_at": "2026-11-16 07:02:22"
+  },
+  "الخياط - الموسم 2": {
+   "path": "posters/im-الخياط.jpg",
+   "sha": "cae1b73e58a8b9a8",
+   "ratio": 1.4,
+   "src": "im-الخياط.jpg",
+   "locked_at": "2026-11-16 07:02:22"
+  },
+  "الخياط - الموسم 3": {
+   "path": "posters/im-الخياط.jpg",
+   "sha": "cae1b73e58a8b9a8",
+   "ratio": 1.4,
+   "src": "im-الخياط.jpg",
+   "locked_at": "2026-11-16 07:02:22"
+  },
+  "الصندوق الاسود": {
+   "path": "posters/pin-الصندوق-الاسود.jpg",
+   "sha": "ee87addee654a728",
+   "ratio": 1.5,
+   "src": "pin-الصندوق-الاسود.jpg",
+   "locked_at": "2026-11-16 07:02:22"
+  },
+  "العشق المر": {
+   "path": "posters/tr2-العشق-المر.jpg",
+   "sha": "983885c5ca4c434f",
+   "ratio": 1.43,
+   "src": "tr2-العشق-المر.jpg",
+   "locked_at": "2026-11-16 07:02:22"
+  },
+  "القلعة المنظمة": {
+   "path": "posters/tr-القلعة-المنظمة.jpg",
+   "sha": "f49c18c33f08ea88",
+   "ratio": 1.5,
+   "src": "tr-القلعة-المنظمة.jpg",
+   "locked_at": "2026-11-16 07:02:22"
+  },
+  "الليله الكبيره": {
+   "path": "posters/pin-الليله-الكبيره.jpg",
+   "sha": "f5e00431c54bd380",
+   "ratio": 1.5,
+   "src": "pin-الليله-الكبيره.jpg",
+   "locked_at": "2026-11-16 07:02:22"
+  },
+  "المحافظ - الموسم 1": {
+   "path": "posters/fin-المحافظ.jpg",
+   "sha": "2d587b0e578a9555",
+   "ratio": 1.48,
+   "src": "fin-المحافظ.jpg",
+   "locked_at": "2026-11-16 07:02:22"
+  },
+  "المحافظ - الموسم 2": {
+   "path": "posters/fin-المحافظ.jpg",
+   "sha": "2d587b0e578a9555",
+   "ratio": 1.48,
+   "src": "fin-المحافظ.jpg",
+   "locked_at": "2026-11-16 07:02:22"
+  },
+  "المحافظ - الموسم 3": {
+   "path": "posters/fin-المحافظ.jpg",
+   "sha": "2d587b0e578a9555",
+   "ratio": 1.48,
+   "src": "fin-المحافظ.jpg",
+   "locked_at": "2026-11-16 07:02:22"
+  },
+  "المحافظ - الموسم 4": {
+   "path": "posters/fin-المحافظ.jpg",
+   "sha": "2d587b0e578a9555",
+   "ratio": 1.48,
+   "src": "fin-المحافظ.jpg",
+   "locked_at": "2026-11-16 07:02:22"
+  },
+  "المشردون": {
+   "path": "posters/imdb-المشردون.jpg",
+   "sha": "55ff9094f575956d",
+   "ratio": 1.39,
+   "src": "imdb-المشردون.jpg",
+   "locked_at": "2026-11-16 07:02:22"
+  },
+  "المشردون - الموسم 2": {
+   "path": "posters/imdb-المشردون.jpg",
+   "sha": "55ff9094f575956d",
+   "ratio": 1.39,
+   "src": "imdb-المشردون.jpg",
+   "locked_at": "2026-11-16 07:02:22"
+  },
+  "الوريث - ولي العهد": {
+   "path": "posters/tr-الوريث---ولي-العهد.jpg",
+   "sha": "1246d9a405c474d3",
+   "ratio": 1.25,
+   "src": "tr-الوريث---ولي-العهد.jp",
+   "locked_at": "2026-11-16 07:02:22"
+  },
+  "انت من احببت": {
+   "path": "posters/fin-انت-من-احببت.jpg",
+   "sha": "9563738b52a8d4fa",
+   "ratio": 1.39,
+   "src": "fin-انت-من-احببت.jpg",
+   "locked_at": "2026-11-16 07:02:22"
+  },
+  "انت من احببت - الموسم 2": {
+   "path": "posters/fin-انت-من-احببت.jpg",
+   "sha": "9563738b52a8d4fa",
+   "ratio": 1.39,
+   "src": "fin-انت-من-احببت.jpg",
+   "locked_at": "2026-11-16 07:02:22"
+  },
+  "جودا أكبر": {
+   "path": "posters/imdb-جودا-أكبر.jpg",
+   "sha": "fb328271f94350b1",
+   "ratio": 1.42,
+   "src": "imdb-جودا-أكبر.jpg",
+   "locked_at": "2026-11-16 07:02:22"
+  },
+  "حب للايجار - الموسم 1": {
+   "path": "posters/tr-حب-للايجار.jpg",
+   "sha": "e0a328889fa35574",
+   "ratio": 1.38,
+   "src": "tr-حب-للايجار.jpg",
+   "locked_at": "2026-11-16 07:02:22"
+  },
+  "حب للايجار - الموسم 2": {
+   "path": "posters/tr-حب-للايجار.jpg",
+   "sha": "e0a328889fa35574",
+   "ratio": 1.38,
+   "src": "tr-حب-للايجار.jpg",
+   "locked_at": "2026-11-16 07:02:22"
+  },
+  "حياتي الرائعة": {
+   "path": "posters/fin-حياتي-الرائعة.jpg",
+   "sha": "bc6be224204dd674",
+   "ratio": 1.5,
+   "src": "fin-حياتي-الرائعة.jpg",
+   "locked_at": "2026-11-16 07:02:22"
+  },
+  "فتاة النافذة": {
+   "path": "posters/im-فتاة-النافذة.jpg",
+   "sha": "00a8820c8225e0ed",
+   "ratio": 1.4,
+   "src": "im-فتاة-النافذة.jpg",
+   "locked_at": "2026-11-16 07:02:22"
+  },
+  "فيلم ابو نسب": {
+   "path": "posters/gen_فيلم-ابو-نسب-2c114a52.jpg",
+   "sha": "e5d23dd9a9e56755",
+   "ratio": 1.5,
+   "src": "gen_فيلم-ابو-نسب-2c114a5",
+   "locked_at": "2026-11-16 07:02:22"
+  },
+  "فيلم اخي فوق الشجره": {
+   "path": "posters/gen_فيلم-اخي-فوق-الشجره-72eb4f30.jpg",
+   "sha": "f34f7c551911b60a",
+   "ratio": 1.5,
+   "src": "gen_فيلم-اخي-فوق-الشجره-",
+   "locked_at": "2026-11-16 07:02:22"
+  },
+  "فيلم الدشاش": {
+   "path": "posters/pin-فيلم-الدشاش.jpg",
+   "sha": "14beb317a86ed21b",
+   "ratio": 1.5,
+   "src": "pin-فيلم-الدشاش.jpg",
+   "locked_at": "2026-11-16 07:02:22"
+  },
+  "فيلم السرب": {
+   "path": "posters/gen_فيلم-السرب-5654b404.jpg",
+   "sha": "1e8cf5cde2080c33",
+   "ratio": 1.5,
+   "src": "gen_فيلم-السرب-5654b404.",
+   "locked_at": "2026-11-16 07:02:22"
+  },
+  "فيلم الهنا اللي انا فيه": {
+   "path": "posters/orig-فيلم-الهنا-اللي-انا-فيه-138942e7.jpg",
+   "sha": "97344d14a33f2e9f",
+   "ratio": 1.4,
+   "src": "orig-فيلم-الهنا-اللي-انا",
+   "locked_at": "2026-11-16 07:02:22"
+  },
+  "فيلم انا لحبيبي": {
+   "path": "posters/gen_فيلم-انا-لحبيبي-f8d497e9.jpg",
+   "sha": "d11e41e79384ad44",
+   "ratio": 1.5,
+   "src": "gen_فيلم-انا-لحبيبي-f8d4",
+   "locked_at": "2026-11-16 07:02:22"
+  },
+  "فيلم ريستارت": {
+   "path": "posters/orig-فيلم-ريستارت-c67c9168.jpg",
+   "sha": "614cbff603dcb5cc",
+   "ratio": 1.38,
+   "src": "orig-فيلم-ريستارت-c67c91",
+   "locked_at": "2026-11-16 07:02:22"
+  },
+  "فيلم شقو": {
+   "path": "posters/pin-فيلم-شقو.jpg",
+   "sha": "5f442184228cc139",
+   "ratio": 1.5,
+   "src": "pin-فيلم-شقو.jpg",
+   "locked_at": "2026-11-16 07:02:22"
+  },
+  "فيلم قوي قوي قوي": {
+   "path": "posters/real-فيلم-قوي-قوي-قوي.jpg",
+   "sha": "b20caea6a67eb079",
+   "ratio": 3.46,
+   "src": "real-فيلم-قوي-قوي-قوي.jp",
+   "locked_at": "2026-11-16 07:02:22"
+  },
+  "فيلم ليله عيد": {
+   "path": "posters/orig-فيلم-ليله-عيد-a654594a.jpg",
+   "sha": "97e315dfadd72c66",
+   "ratio": 1.54,
+   "src": "orig-فيلم-ليله-عيد-a6545",
+   "locked_at": "2026-11-16 07:02:22"
+  },
+  "فيلينتا - الموسم 1": {
+   "path": "posters/imdb-فيلينتا.jpg",
+   "sha": "0e8100ac5fe1aa2b",
+   "ratio": 1.43,
+   "src": "imdb-فيلينتا.jpg",
+   "locked_at": "2026-11-16 07:02:22"
+  },
+  "كذبتي الحلوه": {
+   "path": "posters/real-كذبتي-الحلوة.jpg",
+   "sha": "064c64c60c9be76e",
+   "ratio": 1.47,
+   "src": "real-كذبتي-الحلوة.jpg",
+   "locked_at": "2026-11-16 07:02:22"
+  },
+  "ما تراه ليس كما يبدو - الوكيل": {
+   "path": "posters/web-ما-تراه-ليس-كما-يبدو---الوكيل.jpg",
+   "sha": "dc8474fbd48a37da",
+   "ratio": 1.29,
+   "src": "web-ما-تراه-ليس-كما-يبدو",
+   "locked_at": "2026-11-16 07:02:22"
+  },
+  "ما تراه ليس كما يبدو - ديجافو": {
+   "path": "posters/web-ما-تراه-ليس-كما-يبدو---ديجافو.jpg",
+   "sha": "e535168a254c7467",
+   "ratio": 1.27,
+   "src": "web-ما-تراه-ليس-كما-يبدو",
+   "locked_at": "2026-11-16 07:02:22"
+  },
+  "ما تراه ليس كما يبدو - فلاش باك": {
+   "path": "posters/real-ما-تراه-ليس-كما-يبدو---فلاش-باك.jpg",
+   "sha": "d7e6c5f4a18f5620",
+   "ratio": 1.6,
+   "src": "real-ما-تراه-ليس-كما-يبد",
+   "locked_at": "2026-11-16 07:02:22"
+  },
+  "ما تراه ليس كما يبدو - نور مكسور": {
+   "path": "posters/web-ما-تراه-ليس-كما-يبدو---نور-مكسور.jpg",
+   "sha": "96ac4b82513c6d4b",
+   "ratio": 1.29,
+   "src": "web-ما-تراه-ليس-كما-يبدو",
+   "locked_at": "2026-11-16 07:02:22"
+  },
+  "ما تراه ليس كما يبدو - هند": {
+   "path": "posters/web-ما-تراه-ليس-كما-يبدو---هند.jpg",
+   "sha": "4138ef07b45cc4aa",
+   "ratio": 1.29,
+   "src": "web-ما-تراه-ليس-كما-يبدو",
+   "locked_at": "2026-11-16 07:02:22"
+  },
+  "منزل أبو خطوة حالات وحكايات": {
+   "path": "posters/gen_منزل-أبو-خطوة-حالات-وحكايات-16167889.jpg",
+   "sha": "175aa9b1a0833bf7",
+   "ratio": 1.5,
+   "src": "gen_منزل-أبو-خطوة-حالات-",
+   "locked_at": "2026-11-16 07:02:22"
+  },
+  "ورود وذنوب": {
+   "path": "posters/fin-ورود-وذنوب.jpg",
+   "sha": "5f2e386289134895",
+   "ratio": 1.25,
+   "src": "fin-ورود-وذنوب.jpg",
+   "locked_at": "2026-11-16 07:02:22"
+  },
+  "ورود وذنوب - الموسم 2": {
+   "path": "posters/fin-ورود-وذنوب.jpg",
+   "sha": "5f2e386289134895",
+   "ratio": 1.25,
+   "src": "fin-ورود-وذنوب.jpg",
+   "locked_at": "2026-11-16 07:02:22"
+  },
+  "ولد وبنت وشايب": {
+   "path": "posters/pin-ولد-وبنت-وشايب.jpg",
+   "sha": "c655528a42268aca",
+   "ratio": 1.5,
+   "src": "pin-ولد-وبنت-وشايب.jpg",
+   "locked_at": "2026-11-16 07:02:22"
+  },
+  "منورة باهلها": {
+   "path": "posters/pin-منورة-باهلها-1030.jpg",
+   "sha": "088742b98341af4c",
+   "ratio": 1.5,
+   "src": "pinned:fin-منورة-باهلها.jpg",
+   "locked_at": "2026-11-16 08:31:18"
+  },
+  "بـ 100 وش": {
+   "path": "posters/v2-بـ-100-وش.jpg",
+   "sha": "34b5111363421e81",
+   "ratio": 1.4,
+   "src": "v2-بـ-100-وش.jpg",
+   "locked_at": "2026-11-16 08:31:18"
+  },
+  "ما تراه ليس كما يبدو - بتوقيت 2028": {
+   "path": "posters/web-ما-تراه-ليس-كما-يبدو---بتوقيت-2028.jpg",
+   "sha": "88a489bc96246568",
+   "ratio": 1.29,
+   "src": "web-ما-تراه-ليس-كما-يبدو",
+   "locked_at": "2026-11-16 08:31:19"
+  },
+  "الحقيقة والخيال — (مدبلج)": {
+   "path": "posters/orig-الحقيقة-والخيال----مدبلج--365b04b7.jpg",
+   "sha": "306b33e25f8e82f1",
+   "ratio": 1.4,
+   "src": "elcinema:/work/2043112/",
+   "locked_at": "2026-11-18 17:32:07"
+  },
+  "فيلم أفاتار (مدبلج)": {
+   "path": "posters/real-افاتار-مدبلج.jpg",
+   "sha": "8dd0aee7d74952eb",
+   "ratio": 1.5,
+   "src": "real-افاتار-مدبلج.jpg",
+   "locked_at": "2026-11-18 17:32:43"
+  },
+  "الف ليلة وليلة: جودر": {
+   "path": "posters/pin-الف-ليله-وليله-جودر.jpg",
+   "sha": "26e67f210d35ed0b",
+   "ratio": 1.5,
+   "src": "pin-الف-ليله-وليله-جودر.",
+   "locked_at": "2026-11-18 17:32:43"
+  },
+  "البيت بيتي الموسم 2": {
+   "path": "posters/real-البيت-بيتي.jpg",
+   "sha": "7847173f9ccefd82",
+   "ratio": 1.5,
+   "src": "real-البيت-بيتي.jpg",
+   "locked_at": "2026-11-18 17:32:43"
+  },
+  "فيلم ليلة العيد": {
+   "path": "posters/orig-فيلم-ليلة-العيد.jpg",
+   "sha": "aed3fff0665db876",
+   "ratio": 1.43,
+   "src": "elcinema:/work/2020930/",
+   "locked_at": "2026-11-30 10:19:32"
+  },
+  "فيلم يوم 13": {
+   "path": "posters/orig-فيلم-يوم-13.jpg",
+   "sha": "f212046e17a9b6a2",
+   "ratio": 1.78,
+   "src": "elcinema:/work/2060584/",
+   "locked_at": "2026-11-30 10:41:01"
+  },
+  "الصندوق": {
+   "path": "posters/orig-الصندوق.jpg",
+   "sha": "0cb08f4b0286bf5d",
+   "ratio": 1.4,
+   "src": "elcinema:/work/2078020/",
+   "locked_at": "2026-11-30 11:02:27"
+  },
+  "عائشة": {
+   "path": "posters/orig-عائشة.jpg",
+   "sha": "4f5a9018d5f99921",
+   "ratio": 1.3,
+   "src": "elcinema:/work/2078173/",
+   "locked_at": "2026-11-30 11:45:26"
+  },
+  "الفيل الازرق": {
+   "path": "posters/orig-فيلم-الفيل-الازرق-1017.jpg",
+   "sha": "33cd5f752f1fdd3f",
+   "ratio": 1.43,
+   "src": "elcinema:/work/2019662/",
+   "locked_at": "2026-12-02 22:44:21"
+  },
+  "الدشاش": {
+   "path": "posters/orig-فيلم-الدشاش-921.jpg",
+   "sha": "d9273851dd0ae85f",
+   "ratio": 1.28,
+   "src": "elcinema:/work/2089507/",
+   "locked_at": "2026-12-02 22:44:31"
+  },
+  "الهنا اللي انا فيه": {
+   "path": "posters/orig-فيلم-الهنا-اللي-انا-فيه-920.jpg",
+   "sha": "97344d14a33f2e9f",
+   "ratio": 1.4,
+   "src": "elcinema:/work/2089034/",
+   "locked_at": "2026-12-02 22:44:35"
+  },
+  "ريستارت": {
+   "path": "posters/orig-فيلم-ريستارت-919.jpg",
+   "sha": "614cbff603dcb5cc",
+   "ratio": 1.38,
+   "src": "elcinema:/work/2084476/",
+   "locked_at": "2026-12-02 22:44:38"
+  },
+  "ليلة العيد": {
+   "path": "posters/orig-فيلم-ليلة-العيد.jpg",
+   "sha": "aed3fff0665db876",
+   "ratio": 1.43,
+   "src": "elcinema:/work/2020930/",
+   "locked_at": "2026-12-02 22:44:58"
+  },
+  "يوم 13": {
+   "path": "posters/orig-فيلم-يوم-13.jpg",
+   "sha": "f212046e17a9b6a2",
+   "ratio": 1.78,
+   "src": "elcinema:/work/2060584/",
+   "locked_at": "2026-12-02 22:45:02"
+  },
+  "العبقري مدبلج": {
+   "path": "posters/orig-العبقري-مدبلج.jpg",
+   "sha": "478d2889b7d984db",
+   "ratio": 1.333,
+   "src": "elcinema:/work/2089665/",
+   "locked_at": "2026-12-02 22:45:42"
+  },
+  "المشروع اكس": {
+   "path": "posters/orig-فيلم-المشروع-اكس-923.jpg",
+   "sha": "eadac024cb939c11",
+   "ratio": 1.25,
+   "src": "elcinema:/work/2091456/",
+   "locked_at": "2026-12-10 21:37:25"
+  },
+  "قلبي ومفتاحه": {
+   "path": "posters/orig-قلبي-ومفتاحه-901.jpg",
+   "sha": "bc8f3241fb449f48",
+   "ratio": 1.25,
+   "src": "elcinema:/work/2090977/",
+   "locked_at": "2026-12-19 15:40:45"
+  },
+  "جودا أكبر - الموسم 4": {
+   "path": "posters/imdb-جودا-أكبر.jpg",
+   "sha": "fb328271f94350b1",
+   "ratio": 1.42,
+   "src": "imdb-جودا-أكبر.jpg",
+   "locked_at": "2026-12-19 15:40:57"
+  },
+  "مازلت في 17": {
+   "path": "posters/real-مازلت-في-17.jpg",
+   "sha": "b64a85fa23034131",
+   "ratio": 1.5,
+   "src": "real-مازلت-في-17.jpg",
+   "locked_at": "2026-12-19 15:40:57"
+  },
+  "فاطمة - الموسم 1": {
+   "path": "posters/orig-فاطمة-الموسم-1-4632.jpg",
+   "sha": "2f50f2c2e235ed2d",
+   "ratio": 1.25,
+   "src": "elcinema:/work/2098423/",
+   "locked_at": "2026-12-20 06:52:37"
+  }
+ }
+}

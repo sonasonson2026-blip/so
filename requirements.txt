@@ -1,9 +1,53 @@
-python-telegram-bot==20.3
-telethon==1.28.5
-sqlalchemy==2.0.23
-alembic==1.12.1
-psycopg2-binary==2.9.9  # لـ PostgreSQL على Railway
-python-dotenv==1.0.0
-requests==2.31.0
-beautifulsoup4==4.12.2
-pytz==2023.3
+# ═══════════════════════════════════════════════════════════════
+# Shoof — متطلبات التشغيل (Railway)
+# ═══════════════════════════════════════════════════════════════
+
+# ── Telegram ──
+pyrogram==2.0.106
+tgcrypto==1.2.5
+# Telethon — مطلوب لـ tools/scan_library.py و tools/apply_caption_force.py
+telethon==1.36.0
+
+# ── بيئة ──
+python-dotenv>=1.0.0
+
+# ── الشبكة / تجاوز Cloudflare (u3seq, yam, الصور) ──
+curl_cffi>=0.7.4
+requests>=2.31.0
+# تجاوز Cloudflare في checker.py / fetch_posters.py (مع رجوع تلقائي إلى requests)
+cloudscraper>=1.2.71
+
+# ── التنزيل (HLS / m3u8) ──
+yt-dlp[default]>=2024.12.13
+
+# ── فك تشفير HLS AES-128 ──
+cryptography>=42.0.0
+
+# ── تحليل HTML ──
+beautifulsoup4>=4.12.0
+lxml>=5.0.0
+
+# ── الصور (placeholder + معاينة) ──
+Pillow>=10.0.0
+
+# ── ffmpeg المدمج (احتياطي) ──
+imageio-ffmpeg>=0.4.9
+
+# ── خادم الويب لمشغّل Railway (railway_runner.py) ──
+fastapi>=0.115.0
+uvicorn[standard]>=0.32.0
+
+# ── كِرنل Kaggle (حراسة إعادة التشغيل من Railway) ──
+kaggle>=1.6.17
+six
+python-slugify
+python-dateutil
+tqdm
+urllib3
+certifi
+websocket-client
+bleach
+protobuf
+
+# ── لوحة التحكم (نماذج login/رفع البوسترات) ──
+python-multipart>=0.0.9

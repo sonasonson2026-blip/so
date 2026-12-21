@@ -1,0 +1,65 @@
+{
+  "sources": {
+    "u3seq": {
+      "last_at": "2026-12-19T15:34:43.227368+00:00",
+      "last_ms": 38872.6,
+      "ok": true,
+      "fails": 0,
+      "ok_count": 1394,
+      "items": 110,
+      "last_error": "",
+      "fails_at": 1795025056.633975
+    },
+    "yam": {
+      "last_at": "2026-12-12T01:14:45.326685+00:00",
+      "last_ms": 396861.0,
+      "ok": true,
+      "fails": 0,
+      "ok_count": 507,
+      "items": 7456,
+      "last_error": "",
+      "fails_at": 1797038048.5946207
+    },
+    "egybest": {
+      "last_at": "2026-11-18T17:47:46.927877+00:00",
+      "last_ms": 107609.5,
+      "ok": false,
+      "fails": 7,
+      "ok_count": 563,
+      "items": 498,
+      "last_error": "empty",
+      "fails_at": 1795024066.9278991
+    },
+    "larooza": {
+      "last_at": "2026-12-19T15:34:04.352794+00:00",
+      "last_ms": 12523.4,
+      "ok": true,
+      "fails": 0,
+      "ok_count": 829,
+      "items": 2092,
+      "last_error": "",
+      "fails_at": 0
+    },
+    "shahid4u": {
+      "last_at": "2026-12-19T15:39:14.579826+00:00",
+      "last_ms": 271329.8,
+      "ok": true,
+      "fails": 0,
+      "fails_at": 1797694723.2297912,
+      "last_error": "",
+      "items": 763,
+      "ok_count": 24
+    },
+    "cima4u": {
+      "last_at": "2026-12-19T15:28:38.478089+00:00",
+      "last_ms": 240000.5,
+      "ok": false,
+      "fails": 8,
+      "fails_at": 1797694118.4781158,
+      "last_error": "timeout>240s",
+      "items": 151,
+      "ok_count": 1
+    }
+  },
+  "updated_at": "2026-12-19T15:39:14.579855+00:00"
+}

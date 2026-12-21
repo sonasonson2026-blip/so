@@ -1,0 +1,939 @@
+{
+ "at": 1797865511,
+ "at_iso": "2026-12-21 15:05:11",
+ "works": 128,
+ "episodes": 2767,
+ "issues_total": 76,
+ "issues": [
+  {
+   "work": "حب للايجار (مدبلج) الموسم 2",
+   "type": "gaps",
+   "missing": [
+    10,
+    11,
+    35,
+    76
+   ],
+   "range": [
+    1,
+    122
+   ],
+   "count": 118
+  },
+  {
+   "work": "كذبتي الحلوه (مدبلج)",
+   "type": "gaps",
+   "missing": [
+    79
+   ],
+   "range": [
+    1,
+    84
+   ],
+   "count": 83
+  },
+  {
+   "work": "التفاح الحرام الموسم 4",
+   "type": "gaps",
+   "missing": [
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    78,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89
+   ],
+   "range": [
+    1,
+    90
+   ],
+   "count": 69
+  },
+  {
+   "work": "التفاح الحرام الموسم 5",
+   "type": "not_starting_at_1",
+   "first": 26,
+   "expected": 1
+  },
+  {
+   "work": "التفاح الحرام الموسم 5",
+   "type": "gaps",
+   "missing": [
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42
+   ],
+   "range": [
+    26,
+    86
+   ],
+   "count": 45
+  },
+  {
+   "work": "لعبة حب",
+   "type": "gaps",
+   "missing": [
+    63
+   ],
+   "range": [
+    1,
+    90
+   ],
+   "count": 89
+  },
+  {
+   "work": "منتهي الصلاحيه",
+   "type": "not_starting_at_1",
+   "first": 2,
+   "expected": 1
+  },
+  {
+   "work": "المداح",
+   "type": "caption_num_mismatch",
+   "num": 3,
+   "caption_num": 4,
+   "mid": 845
+  },
+  {
+   "work": "المداح",
+   "type": "caption_num_mismatch",
+   "num": 4,
+   "caption_num": 6,
+   "mid": 847
+  },
+  {
+   "work": "المداح",
+   "type": "caption_num_mismatch",
+   "num": 5,
+   "caption_num": 8,
+   "mid": 849
+  },
+  {
+   "work": "المداح",
+   "type": "caption_num_mismatch",
+   "num": 6,
+   "caption_num": 10,
+   "mid": 851
+  },
+  {
+   "work": "المداح",
+   "type": "caption_num_mismatch",
+   "num": 7,
+   "caption_num": 12,
+   "mid": 853
+  },
+  {
+   "work": "المداح",
+   "type": "caption_num_mismatch",
+   "num": 8,
+   "caption_num": 14,
+   "mid": 855
+  },
+  {
+   "work": "المداح",
+   "type": "caption_num_mismatch",
+   "num": 9,
+   "caption_num": 16,
+   "mid": 857
+  },
+  {
+   "work": "المداح",
+   "type": "caption_num_mismatch",
+   "num": 10,
+   "caption_num": 18,
+   "mid": 859
+  },
+  {
+   "work": "المداح",
+   "type": "caption_num_mismatch",
+   "num": 11,
+   "caption_num": 20,
+   "mid": 861
+  },
+  {
+   "work": "المداح",
+   "type": "caption_num_mismatch",
+   "num": 12,
+   "caption_num": 22,
+   "mid": 863
+  },
+  {
+   "work": "المداح",
+   "type": "caption_num_mismatch",
+   "num": 13,
+   "caption_num": 24,
+   "mid": 865
+  },
+  {
+   "work": "المداح",
+   "type": "caption_num_mismatch",
+   "num": 14,
+   "caption_num": 26,
+   "mid": 942
+  },
+  {
+   "work": "الست موناليزا",
+   "type": "gaps",
+   "missing": [
+    14
+   ],
+   "range": [
+    1,
+    15
+   ],
+   "count": 14
+  },
+  {
+   "work": "النص الثاني الموسم 2",
+   "type": "not_starting_at_1",
+   "first": 2,
+   "expected": 1
+  },
+  {
+   "work": "ورود وذنوب (مدبلج)",
+   "type": "gaps",
+   "missing": [
+    10,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39
+   ],
+   "range": [
+    1,
+    40
+   ],
+   "count": 15
+  },
+  {
+   "work": "فتاة النافذة (مدبلج)",
+   "type": "not_starting_at_1",
+   "first": 59,
+   "expected": 1
+  },
+  {
+   "work": "فتاة النافذة (مدبلج)",
+   "type": "gaps",
+   "missing": [
+    101
+   ],
+   "range": [
+    59,
+    103
+   ],
+   "count": 44
+  },
+  {
+   "work": "فيلم أفاتار (مدبلج)",
+   "type": "not_starting_at_1",
+   "first": 2,
+   "expected": 1
+  },
+  {
+   "work": "احتمال حب (مدبلج)",
+   "type": "gaps",
+   "missing": [
+    26,
+    27,
+    28,
+    29,
+    30,
+    31
+   ],
+   "range": [
+    1,
+    75
+   ],
+   "count": 69
+  },
+  {
+   "work": "حياتي الرائعة (مدبلج)",
+   "type": "gaps",
+   "missing": [
+    29,
+    30,
+    77,
+    78,
+    94
+   ],
+   "range": [
+    1,
+    99
+   ],
+   "count": 94
+  },
+  {
+   "work": "الخفقان (مدبلج)",
+   "type": "gaps",
+   "missing": [
+    6
+   ],
+   "range": [
+    1,
+    42
+   ],
+   "count": 41
+  },
+  {
+   "work": "جودا أكبر",
+   "type": "gaps",
+   "missing": [
+    2,
+    8,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    42
+   ],
+   "range": [
+    1,
+    44
+   ],
+   "count": 24
+  },
+  {
+   "work": "الحقيقة والخيال",
+   "type": "not_starting_at_1",
+   "first": 20,
+   "expected": 1
+  },
+  {
+   "work": "القلعة المنظمة (مدبلج)",
+   "type": "caption_num_mismatch",
+   "num": 7,
+   "caption_num": 8,
+   "mid": 1702
+  },
+  {
+   "work": "القلعة المنظمة (مدبلج)",
+   "type": "caption_num_mismatch",
+   "num": 8,
+   "caption_num": 9,
+   "mid": 1703
+  },
+  {
+   "work": "القلعة المنظمة (مدبلج)",
+   "type": "caption_num_mismatch",
+   "num": 9,
+   "caption_num": 10,
+   "mid": 1704
+  },
+  {
+   "work": "القلعة المنظمة (مدبلج)",
+   "type": "caption_num_mismatch",
+   "num": 10,
+   "caption_num": 11,
+   "mid": 1705
+  },
+  {
+   "work": "القلعة المنظمة (مدبلج)",
+   "type": "caption_num_mismatch",
+   "num": 11,
+   "caption_num": 12,
+   "mid": 1706
+  },
+  {
+   "work": "القلعة المنظمة (مدبلج)",
+   "type": "caption_num_mismatch",
+   "num": 12,
+   "caption_num": 13,
+   "mid": 1707
+  },
+  {
+   "work": "القلعة المنظمة (مدبلج)",
+   "type": "caption_num_mismatch",
+   "num": 13,
+   "caption_num": 14,
+   "mid": 1708
+  },
+  {
+   "work": "القلعة المنظمة (مدبلج)",
+   "type": "caption_num_mismatch",
+   "num": 14,
+   "caption_num": 15,
+   "mid": 1709
+  },
+  {
+   "work": "القلعة المنظمة (مدبلج)",
+   "type": "caption_num_mismatch",
+   "num": 15,
+   "caption_num": 16,
+   "mid": 1710
+  },
+  {
+   "work": "القلعة المنظمة (مدبلج)",
+   "type": "caption_num_mismatch",
+   "num": 16,
+   "caption_num": 18,
+   "mid": 1711
+  },
+  {
+   "work": "القلعة المنظمة (مدبلج)",
+   "type": "caption_num_mismatch",
+   "num": 17,
+   "caption_num": 20,
+   "mid": 1712
+  },
+  {
+   "work": "القلعة المنظمة (مدبلج)",
+   "type": "caption_num_mismatch",
+   "num": 18,
+   "caption_num": 24,
+   "mid": 1714
+  },
+  {
+   "work": "القلعة المنظمة (مدبلج)",
+   "type": "caption_num_mismatch",
+   "num": 19,
+   "caption_num": 26,
+   "mid": 1716
+  },
+  {
+   "work": "القلعة المنظمة (مدبلج)",
+   "type": "caption_num_mismatch",
+   "num": 20,
+   "caption_num": 27,
+   "mid": 1717
+  },
+  {
+   "work": "القلعة المنظمة (مدبلج)",
+   "type": "caption_num_mismatch",
+   "num": 21,
+   "caption_num": 30,
+   "mid": 1718
+  },
+  {
+   "work": "القلعة المنظمة (مدبلج)",
+   "type": "caption_num_mismatch",
+   "num": 22,
+   "caption_num": 34,
+   "mid": 1719
+  },
+  {
+   "work": "القلعة المنظمة",
+   "type": "caption_num_mismatch",
+   "num": 1,
+   "caption_num": 22,
+   "mid": 1713
+  },
+  {
+   "work": "القلعة المنظمة",
+   "type": "caption_num_mismatch",
+   "num": 2,
+   "caption_num": 25,
+   "mid": 1715
+  },
+  {
+   "work": "القلعة المنظمة",
+   "type": "caption_num_mismatch",
+   "num": 3,
+   "caption_num": 35,
+   "mid": 1720
+  },
+  {
+   "work": "المشردون",
+   "type": "not_starting_at_1",
+   "first": 3,
+   "expected": 1
+  },
+  {
+   "work": "المشردون",
+   "type": "gaps",
+   "missing": [
+    4,
+    5
+   ],
+   "range": [
+    3,
+    7
+   ],
+   "count": 3
+  },
+  {
+   "work": "المشردون 2 الموسم الثاني",
+   "type": "not_starting_at_1",
+   "first": 4,
+   "expected": 1
+  },
+  {
+   "work": "الوريث - ولي العهد (مدبلج)",
+   "type": "not_starting_at_1",
+   "first": 16,
+   "expected": 1
+  },
+  {
+   "work": "انت من احببت (مدبلج)",
+   "type": "gaps",
+   "missing": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35
+   ],
+   "range": [
+    1,
+    59
+   ],
+   "count": 25
+  },
+  {
+   "work": "انت من احببت",
+   "type": "not_starting_at_1",
+   "first": 60,
+   "expected": 1
+  },
+  {
+   "work": "انت من احببت 2 الموسم الثاني",
+   "type": "not_starting_at_1",
+   "first": 2,
+   "expected": 1
+  },
+  {
+   "work": "التفاح الحرام (مدبلج) الموسم 2",
+   "type": "not_starting_at_1",
+   "first": 100,
+   "expected": 1
+  },
+  {
+   "work": "احتمال حب",
+   "type": "not_starting_at_1",
+   "first": 18,
+   "expected": 1
+  },
+  {
+   "work": "احتمال حب",
+   "type": "gaps",
+   "missing": [
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75
+   ],
+   "range": [
+    18,
+    106
+   ],
+   "count": 32
+  },
+  {
+   "work": "ورود وذنوب",
+   "type": "not_starting_at_1",
+   "first": 10,
+   "expected": 1
+  },
+  {
+   "work": "ورود وذنوب",
+   "type": "gaps",
+   "missing": [
+    11,
+    12,
+    13,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57
+   ],
+   "range": [
+    10,
+    108
+   ],
+   "count": 65
+  },
+  {
+   "work": "ورود وذنوب الموسم 2",
+   "type": "not_starting_at_1",
+   "first": 109,
+   "expected": 1
+  },
+  {
+   "work": "مازلت في 17",
+   "type": "not_starting_at_1",
+   "first": 61,
+   "expected": 1
+  },
+  {
+   "work": "حياتي الرائعة مدبلج",
+   "type": "not_starting_at_1",
+   "first": 86,
+   "expected": 1
+  },
+  {
+   "work": "حياتي الرائعة مدبلج",
+   "type": "gaps",
+   "missing": [
+    88,
+    89,
+    90,
+    91,
+    92,
+    93
+   ],
+   "range": [
+    86,
+    94
+   ],
+   "count": 3
+  },
+  {
+   "work": "فاطمة الموسم الاول",
+   "type": "gaps",
+   "missing": [
+    8,
+    31,
+    44,
+    75
+   ],
+   "range": [
+    1,
+    90
+   ],
+   "count": 86
+  },
+  {
+   "work": "فيلم يوم",
+   "type": "not_starting_at_1",
+   "first": 13,
+   "expected": 1
+  },
+  {
+   "work": "الف ليله وليله",
+   "type": "gaps",
+   "missing": [
+    27
+   ],
+   "range": [
+    1,
+    30
+   ],
+   "count": 29
+  },
+  {
+   "work": "ساعته وتاريخه",
+   "type": "gaps",
+   "missing": [
+    16,
+    26
+   ],
+   "range": [
+    1,
+    27
+   ],
+   "count": 25
+  },
+  {
+   "work": "قابيل",
+   "type": "gaps",
+   "missing": [
+    4,
+    5
+   ],
+   "range": [
+    1,
+    30
+   ],
+   "count": 28
+  },
+  {
+   "work": "ولد وبنت وشايب",
+   "type": "gaps",
+   "missing": [
+    8
+   ],
+   "range": [
+    1,
+    10
+   ],
+   "count": 9
+  },
+  {
+   "work": "فيلينتا مدبلج الموسم 1",
+   "type": "gaps",
+   "missing": [
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103
+   ],
+   "range": [
+    1,
+    164
+   ],
+   "count": 104
+  },
+  {
+   "work": "فيلينتا (مدبلج) الموسم 1",
+   "type": "not_starting_at_1",
+   "first": 44,
+   "expected": 1
+  },
+  {
+   "work": "الخفقان",
+   "type": "not_starting_at_1",
+   "first": 6,
+   "expected": 1
+  },
+  {
+   "work": "افاتار الجزء",
+   "type": "not_starting_at_1",
+   "first": 2,
+   "expected": 1
+  },
+  {
+   "work": "الحقيقة والخيال (مدبلج)",
+   "type": "gaps",
+   "missing": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+   ],
+   "range": [
+    1,
+    20
+   ],
+   "count": 2
+  }
+ ]
+}

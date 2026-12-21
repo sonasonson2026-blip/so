@@ -1,0 +1,28 @@
+[
+ {
+  "at": "2026-11-23T12:39:32+00:00",
+  "key": "احتمال حب|ep107",
+  "message_ids": [
+   4640,
+   4641
+  ]
+ },
+ {
+  "at": "2026-11-23T12:35:00+00:00",
+  "key": "احتمال حب|ep107",
+  "message_ids": [
+   4640,
+   4641
+  ],
+  "reason": "audit repair after push conflict; no Telegram deletion"
+ },
+ {
+  "at": "2026-11-25T14:26:00+00:00",
+  "key": "مسلسل العبقري مدبلج|ep5",
+  "message_ids": [
+   4669,
+   4670
+  ],
+  "reason": "overlapping Kaggle sessions; pre-upload remote ledger refresh added"
+ }
+]
