@@ -2153,9 +2153,9 @@
         "html_m3u8",
         "vidsp_player"
       ],
-      "extract_updated": "2026-12-21T16:37:15Z",
+      "extract_updated": "2026-12-21T16:52:21Z",
       "impersonation": "safari17_0",
-      "kind": "ytdlp",
+      "kind": "m3u8",
       "last_ok": "2026-12-21T15:01:16Z",
       "result": {
         "fail": 180,
@@ -2164,17 +2164,17 @@
       "stats": {
         "curl_segments": {
           "avg_sec": 0.0,
-          "fail": 90,
+          "fail": 92,
           "ok": 0
         },
         "ffmpeg": {
           "avg_sec": 0.0,
-          "fail": 90,
+          "fail": 92,
           "ok": 0
         },
         "ytdlp": {
           "avg_sec": 0.0,
-          "fail": 245,
+          "fail": 247,
           "ok": 0
         }
       }
@@ -3153,6 +3153,6 @@
       }
     }
   },
-  "updated": "2026-12-21T16:49:30Z",
+  "updated": "2026-12-21T17:05:04Z",
   "version": 1
 }

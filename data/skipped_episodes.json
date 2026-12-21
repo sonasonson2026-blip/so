@@ -13929,6 +13929,12 @@
       "reason": "download_failed",
       "at": "2026-12-21T16:52:09.669474+00:00",
       "err": "timeout>900s"
+    },
+    {
+      "episode": 4,
+      "reason": "download_failed",
+      "at": "2026-12-21T17:07:17.108855+00:00",
+      "err": "timeout>900s"
     }
   ],
   "المنظمة الموسم السادس": [
