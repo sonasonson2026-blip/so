@@ -1,0 +1,119 @@
+{
+ "generated_at": "2026-12-21T16:48:23.482755+00:00",
+ "series": {
+  "الوريث": {
+   "found": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26
+   ],
+   "new_episodes": [
+    {
+     "ep": 9,
+     "url": "https://u.3seq.com/video/modablaj-veliaht-episode-09/"
+    },
+    {
+     "ep": 10,
+     "url": "https://u.3seq.com/video/modablaj-veliaht-episode-10/"
+    },
+    {
+     "ep": 11,
+     "url": "https://u.3seq.com/video/modablaj-veliaht-episode-11/"
+    },
+    {
+     "ep": 12,
+     "url": "https://u.3seq.com/video/modablaj-veliaht-episode-12/"
+    },
+    {
+     "ep": 13,
+     "url": "https://u.3seq.com/video/modablaj-veliaht-episode-13/"
+    }
+   ],
+   "missing_in_u3seq": [],
+   "failed_in_queue": [
+    {
+     "ep": 3,
+     "old": "https://u.3seq.com/video/modablaj-veliaht-episode-03-ylyo/",
+     "new": "https://u.3seq.com/video/modablaj-veliaht-episode-03-ylyo/",
+     "same": true
+    }
+   ],
+   "already_uploaded": [
+    1,
+    2,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26
+   ]
+  },
+  "الوصال": {
+   "found": [],
+   "new_episodes": [],
+   "missing_in_u3seq": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30
+   ],
+   "failed_in_queue": [],
+   "already_uploaded": []
+  }
+ }
+}
