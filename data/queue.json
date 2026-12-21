@@ -16,7 +16,7 @@
       "requeued_from": "https://laroza1.monster/video.php?vid=3f7740a66",
       "requeued_at": "2026-12-20T19:00:48.332959+00:00",
       "error": "download_failed",
-      "last_try": "2026-12-21T17:07:17.111253+00:00"
+      "last_try": "2026-12-21T17:07:18.907766+00:00"
     },
     {
       "name": "الوريث",
@@ -34,7 +34,7 @@
       "requeued_from": "https://laroza1.monster/video.php?vid=e81e99886",
       "requeued_at": "2026-12-20T19:00:48.332975+00:00",
       "error": "download_failed",
-      "last_try": "2026-12-21T17:07:17.111261+00:00"
+      "last_try": "2026-12-21T17:07:18.907775+00:00"
     },
     {
       "name": "الوريث",
@@ -613,5 +613,5 @@
       "last_try": "2026-12-21T15:19:31.155944+00:00"
     }
   ],
-  "updated_at": "2026-12-21T17:07:17.111298+00:00"
+  "updated_at": "2026-12-21T17:07:18.907830+00:00"
 }
