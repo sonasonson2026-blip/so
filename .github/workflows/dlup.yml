@@ -1,0 +1,124 @@
+name: Shoof DLUP (تنزيل + رفع)
+
+on:
+  # schedule:
+  #   - cron: '10,40 * * * *'
+  workflow_dispatch:
+
+concurrency:
+  group: shoof-dlup
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  dlup:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+
+    steps:
+      - name: 📥 Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: 🐍 Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: 'pip'
+
+      - name: 📦 Install ffmpeg
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg
+          ffmpeg -version | head -1
+          nproc
+
+      - name: 🧅 Install & start Tor (تجاوز الحجب الجغرافي للمشغّل)
+        run: |
+          sudo apt-get install -y -qq tor
+          sudo bash -c 'printf "\nSocksPort 9050\nControlPort 9051\nCookieAuthentication 0\n" >> /etc/tor/torrc'
+          sudo service tor stop 2>/dev/null || true
+          sudo pkill -x tor 2>/dev/null || true
+          sleep 2
+          sudo service tor start 2>/dev/null || sudo tor --RunAsDaemon 1 2>/dev/null || true
+          for i in $(seq 1 30); do
+            if (echo > /dev/tcp/127.0.0.1/9050) 2>/dev/null; then echo "tor up"; break; fi
+            sleep 2
+          done
+          curl -s --max-time 60 --socks5-hostname 127.0.0.1:9050 \
+            https://api.ipify.org || echo "(tor egress check failed)"
+          echo
+
+      - name: 📦 Install Python deps
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: 🔑 Create .env
+        env:
+          API_ID: ${{ secrets.API_ID }}
+          API_HASH: ${{ secrets.API_HASH }}
+          SESSION_STRING: ${{ secrets.SESSION_STRING }}
+          CHANNEL_ID: ${{ secrets.CHANNEL_ID }}
+          CHECK_CHANNELS: ${{ secrets.CHECK_CHANNELS }}
+          SOURCE_BASE_URL: ${{ secrets.SOURCE_BASE_URL }}
+          SOURCE_CATEGORY: ${{ secrets.SOURCE_CATEGORY }}
+          PROXY_URL: ${{ secrets.PROXY_URL || 'socks5h://127.0.0.1:9050' }}
+          PROXY_HOSTS: ${{ secrets.PROXY_HOSTS || 'okhd.site,vidspeeds.com,vidspeed.cyou,vidspeed.org,mp4plus.space,mp4plus.cyou,anafast.cyou,cdnplus.sbs' }}
+        run: |
+          if [ "${PROXY_URL}" = "socks5h://127.0.0.1:9050" ] && \
+             ! (echo > /dev/tcp/127.0.0.1/9050) 2>/dev/null; then
+            echo "⚠️ Tor غير متاح — سيُعطّل البروكسي"
+            PROXY_URL=""
+          fi
+          {
+            echo "API_ID=${API_ID}"
+            echo "API_HASH=${API_HASH}"
+            echo "SESSION_STRING=${SESSION_STRING}"
+            echo "CHANNEL_ID=${CHANNEL_ID}"
+            echo "SOURCE_BASE_URL=${SOURCE_BASE_URL:-https://u.3seq.cam}"
+            echo "SOURCE_CATEGORY=${SOURCE_CATEGORY:-0}"
+            echo "CHECK_CHANNELS=${CHECK_CHANNELS:-shoofcima,shoofFilm}"
+            # ★ الضغط السريع
+            echo "COMPRESS_PRESET=ultrafast"
+            echo "COMPRESS_CRF=28"
+            echo "COMPRESS_SCALE=240"
+            echo "COMPRESS_THREADS=0"
+            echo "COMPRESS_MAX_SIZE_MB=100"
+            # ★ توازٍ بين التنزيل والضغط
+            echo "SERIES_CONCURRENCY=2"
+            # ★ تأخير بين الحلقات بعد الرفع لتقليل FloodWait من تيليجرام
+            echo "UPLOAD_DELAY=6"
+            echo "UPLOAD_DELAY_JITTER=4"
+            # ★ الحد الزمني الناعم (150 دقيقة) — يوقف بدء عناصر جديدة بأمان
+            echo "DLUP_MAX_RUNTIME=9000"
+            echo "DLUP_PUSH_INTERVAL=600"
+            echo "EPISODE_TIMEOUT=2400"
+            # ★ تنزيل متوازٍ: اتصال واحد لكل مقطع كامل (أسرع من التجزئة على هذا CDN)
+            echo "SEG_WORKERS=128"
+            echo "SEG_CHUNK=0"
+            echo "SEG_WAVE=128"
+            echo "SEG_TIMEOUT=120"
+            echo "GIT_PUSH_ENABLED=true"
+            echo "PROXY_URL=${PROXY_URL}"
+            echo "PROXY_HOSTS=${PROXY_HOSTS}"
+          } > .env
+          grep -v -E "API_HASH|SESSION_STRING|API_ID|PROXY_URL" .env
+
+      - name: ⬇️ Run download + upload
+        run: |
+          ulimit -n 65535 || true
+          python dlup.py
+        continue-on-error: true
+
+      - name: 🩺 Upload diagnostics (عيّنات فشل الوسائط)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: media-diag
+          path: data/media/_diag
+          if-no-files-found: ignore
+          retention-days: 7
