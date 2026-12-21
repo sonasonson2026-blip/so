@@ -16,7 +16,7 @@
       "requeued_from": "https://laroza1.monster/video.php?vid=3f7740a66",
       "requeued_at": "2026-12-20T19:00:48.332959+00:00",
       "error": "download_failed",
-      "last_try": "2026-12-21T18:22:35.669288+00:00"
+      "last_try": "2026-12-21T18:37:37.142655+00:00"
     },
     {
       "name": "الوريث",
@@ -34,7 +34,7 @@
       "requeued_from": "https://laroza1.monster/video.php?vid=e81e99886",
       "requeued_at": "2026-12-20T19:00:48.332975+00:00",
       "error": "download_failed",
-      "last_try": "2026-12-21T18:22:35.669298+00:00"
+      "last_try": "2026-12-21T18:37:37.142664+00:00"
     },
     {
       "name": "الوريث",
@@ -52,7 +52,7 @@
       "requeued_from": "https://laroza1.monster/video.php?vid=7dbb877b0",
       "requeued_at": "2026-12-20T19:00:48.332989+00:00",
       "error": "download_failed",
-      "last_try": "2026-12-21T18:22:35.669302+00:00"
+      "last_try": "2026-12-21T18:37:37.142668+00:00"
     },
     {
       "name": "الوريث",
@@ -70,7 +70,7 @@
       "requeued_from": "https://laroza1.monster/video.php?vid=e8e415f98",
       "requeued_at": "2026-12-20T19:00:48.333002+00:00",
       "error": "download_failed",
-      "last_try": "2026-12-21T18:22:35.669310+00:00"
+      "last_try": "2026-12-21T18:37:37.142671+00:00"
     },
     {
       "name": "الوريث",
@@ -88,7 +88,7 @@
       "requeued_from": "https://laroza1.monster/video.php?vid=51a17a64a",
       "requeued_at": "2026-12-20T19:00:48.333015+00:00",
       "error": "download_failed",
-      "last_try": "2026-12-21T18:22:35.669316+00:00"
+      "last_try": "2026-12-21T18:37:37.142674+00:00"
     },
     {
       "name": "الوريث",
@@ -106,7 +106,7 @@
       "requeued_from": "https://laroza1.monster/video.php?vid=5a542056c",
       "requeued_at": "2026-12-20T19:00:48.333027+00:00",
       "error": "download_failed",
-      "last_try": "2026-12-21T18:22:35.669322+00:00"
+      "last_try": "2026-12-21T18:37:37.142676+00:00"
     },
     {
       "name": "الوريث",
@@ -124,7 +124,7 @@
       "requeued_from": "https://laroza1.monster/video.php?vid=b58ee0efe",
       "requeued_at": "2026-12-20T19:00:48.333102+00:00",
       "error": "download_failed",
-      "last_try": "2026-12-21T18:22:35.669328+00:00"
+      "last_try": "2026-12-21T18:37:37.142679+00:00"
     },
     {
       "name": "الوريث",
@@ -136,11 +136,13 @@
       "poster": "",
       "category": "مسلسلات تركية مدبلجة",
       "source": "u3seq-dubbed",
-      "status": "pending",
+      "status": "failed",
       "added_at": "2026-12-20T15:45:00+00:00",
       "num_verified": true,
       "requeued_from": "https://laroza1.monster/video.php?vid=095c08143",
-      "requeued_at": "2026-12-20T19:00:48.333123+00:00"
+      "requeued_at": "2026-12-20T19:00:48.333123+00:00",
+      "error": "download_failed",
+      "last_try": "2026-12-21T18:37:37.142682+00:00"
     },
     {
       "name": "الوصال",
@@ -623,5 +625,5 @@
       "last_try": "2026-12-21T15:19:31.155944+00:00"
     }
   ],
-  "updated_at": "2026-12-21T18:22:35.669373+00:00"
+  "updated_at": "2026-12-21T18:37:37.142714+00:00"
 }
