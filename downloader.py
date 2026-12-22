@@ -957,6 +957,10 @@ def _ytdlp_simple(url, out_path, referer, cookies=""):
         (["--impersonate", "chrome", "--allow-unplayable-formats"], 180),
         (["--impersonate", "chrome", "--extractor-args",
           "generic:impersonate"], 180),
+        # ★ يوتيوب من مراكز البيانات يطلب تسجيل دخول أحيانًا: جرّب عملاء
+        #   embedded/tv التي لا تتطلب حسابًا (تُتجاهل على بقية المواقع).
+        (["--impersonate", "chrome", "--extractor-args",
+          "youtube:player_client=tv_embedded,web_embedded,android_vr"], 240),
         ([], 120),  # بدون impersonate (بعض المواقع ترفض البصمة)
         (["--impersonate", "chrome", "--force-generic-extractor"], 150),
     ]
