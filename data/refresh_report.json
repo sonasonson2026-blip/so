@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T16:48:23.482755+00:00",
+ "generated_at": "2026-12-22T18:13:57.697017+00:00",
  "series": {
   "الوريث": {
    "found": [
@@ -55,15 +55,52 @@
    "missing_in_u3seq": [],
    "failed_in_queue": [
     {
-     "ep": 3,
-     "old": "https://u.3seq.com/video/modablaj-veliaht-episode-03-ylyo/",
-     "new": "https://u.3seq.com/video/modablaj-veliaht-episode-03-ylyo/",
+     "ep": 4,
+     "old": "https://u.3seq.com/video/modablaj-veliaht-episode-04-deop/",
+     "new": "https://u.3seq.com/video/modablaj-veliaht-episode-04-deop/",
+     "same": true
+    },
+    {
+     "ep": 5,
+     "old": "https://u.3seq.com/video/modablaj-veliaht-episode-05-jtqw/",
+     "new": "https://u.3seq.com/video/modablaj-veliaht-episode-05-jtqw/",
+     "same": true
+    },
+    {
+     "ep": 6,
+     "old": "https://u.3seq.com/video/modablaj-veliaht-episode-06-s3yh/",
+     "new": "https://u.3seq.com/video/modablaj-veliaht-episode-06-s3yh/",
+     "same": true
+    },
+    {
+     "ep": 7,
+     "old": "https://u.3seq.com/video/modablaj-veliaht-episode-07/",
+     "new": "https://u.3seq.com/video/modablaj-veliaht-episode-07/",
+     "same": true
+    },
+    {
+     "ep": 8,
+     "old": "https://u.3seq.com/video/modablaj-veliaht-episode-08/",
+     "new": "https://u.3seq.com/video/modablaj-veliaht-episode-08/",
+     "same": true
+    },
+    {
+     "ep": 14,
+     "old": "https://u.3seq.com/video/modablaj-veliaht-episode-14/",
+     "new": "https://u.3seq.com/video/modablaj-veliaht-episode-14/",
+     "same": true
+    },
+    {
+     "ep": 15,
+     "old": "https://u.3seq.com/video/modablaj-veliaht-episode-15/",
+     "new": "https://u.3seq.com/video/modablaj-veliaht-episode-15/",
      "same": true
     }
    ],
    "already_uploaded": [
     1,
     2,
+    3,
     16,
     17,
     18,
@@ -113,7 +150,171 @@
     30
    ],
    "failed_in_queue": [],
-   "already_uploaded": []
+   "already_uploaded": [],
+   "youtube_playlist_count": 66,
+   "youtube_playlist_error": "",
+   "youtube_new_vs_queue": [
+    {
+     "ep": 1,
+     "url": "https://www.youtube.com/watch?v=eTE2bTP9I-4"
+    },
+    {
+     "ep": 2,
+     "url": "https://www.youtube.com/watch?v=Uy9GVTQFoPo"
+    },
+    {
+     "ep": 3,
+     "url": "https://www.youtube.com/watch?v=f3DmTaRTF1Y"
+    },
+    {
+     "ep": 4,
+     "url": "https://www.youtube.com/watch?v=-LQdxex8Kng"
+    },
+    {
+     "ep": 5,
+     "url": "https://www.youtube.com/watch?v=MeHCTPvql-Q"
+    },
+    {
+     "ep": 6,
+     "url": "https://www.youtube.com/watch?v=q7EmRPY6Jjg"
+    },
+    {
+     "ep": 7,
+     "url": "https://www.youtube.com/watch?v=xXHzNUQrSno"
+    },
+    {
+     "ep": 8,
+     "url": "https://www.youtube.com/watch?v=ryTwTeBqAdE"
+    },
+    {
+     "ep": 9,
+     "url": "https://www.youtube.com/watch?v=A_G2ejyQctQ"
+    },
+    {
+     "ep": 10,
+     "url": "https://www.youtube.com/watch?v=v1wo28ppVBM"
+    },
+    {
+     "ep": 11,
+     "url": "https://www.youtube.com/watch?v=EBTEwIeG-tE"
+    },
+    {
+     "ep": 12,
+     "url": "https://www.youtube.com/watch?v=U_6tHq7E4ek"
+    },
+    {
+     "ep": 13,
+     "url": "https://www.youtube.com/watch?v=xPEcDjP36l4"
+    },
+    {
+     "ep": 14,
+     "url": "https://www.youtube.com/watch?v=zjSEXO0KJ00"
+    },
+    {
+     "ep": 15,
+     "url": "https://www.youtube.com/watch?v=FhL2ErhjiDc"
+    },
+    {
+     "ep": 16,
+     "url": "https://www.youtube.com/watch?v=KnF_P0tfcU4"
+    },
+    {
+     "ep": 17,
+     "url": "https://www.youtube.com/watch?v=uvZCFmxfyTI"
+    },
+    {
+     "ep": 18,
+     "url": "https://www.youtube.com/watch?v=NFSY6mMvO38"
+    },
+    {
+     "ep": 19,
+     "url": "https://www.youtube.com/watch?v=yXPvBXEAHzY"
+    },
+    {
+     "ep": 20,
+     "url": "https://www.youtube.com/watch?v=c9HTXebbW64"
+    },
+    {
+     "ep": 21,
+     "url": "https://www.youtube.com/watch?v=7a2ULBJ_88A"
+    },
+    {
+     "ep": 22,
+     "url": "https://www.youtube.com/watch?v=2ruKLBiksMA"
+    },
+    {
+     "ep": 23,
+     "url": "https://www.youtube.com/watch?v=OpwmKxvDnYs"
+    },
+    {
+     "ep": 24,
+     "url": "https://www.youtube.com/watch?v=OAFibbJT_dI"
+    },
+    {
+     "ep": 25,
+     "url": "https://www.youtube.com/watch?v=PJYI1NgEOf0"
+    },
+    {
+     "ep": 26,
+     "url": "https://www.youtube.com/watch?v=N4TRPn2QOI4"
+    },
+    {
+     "ep": 27,
+     "url": "https://www.youtube.com/watch?v=GziuWSAewmE"
+    },
+    {
+     "ep": 28,
+     "url": "https://www.youtube.com/watch?v=NaT1DcB5WEE"
+    },
+    {
+     "ep": 29,
+     "url": "https://www.youtube.com/watch?v=3RPABQ8QEzs"
+    },
+    {
+     "ep": 30,
+     "url": "https://www.youtube.com/watch?v=dvaCHiby4LA"
+    },
+    {
+     "ep": 31,
+     "url": "https://www.youtube.com/watch?v=Vur936il1Ns"
+    },
+    {
+     "ep": 32,
+     "url": "https://www.youtube.com/watch?v=FKSv8Bu_OUc"
+    },
+    {
+     "ep": 33,
+     "url": "https://www.youtube.com/watch?v=jG-NA4uogFs"
+    },
+    {
+     "ep": 34,
+     "url": "https://www.youtube.com/watch?v=_2wgy8Hfb-A"
+    },
+    {
+     "ep": 35,
+     "url": "https://www.youtube.com/watch?v=u_vZzn4I-Gw"
+    },
+    {
+     "ep": 36,
+     "url": "https://www.youtube.com/watch?v=JV5CRBcvJQs"
+    },
+    {
+     "ep": 37,
+     "url": "https://www.youtube.com/watch?v=u8vqvcbriL8"
+    },
+    {
+     "ep": 38,
+     "url": "https://www.youtube.com/watch?v=IPjFS11MhCc"
+    },
+    {
+     "ep": 39,
+     "url": "https://www.youtube.com/watch?v=EXv5SFvLmHA"
+    },
+    {
+     "ep": 40,
+     "url": "https://www.youtube.com/watch?v=cyDkeLZcO4E"
+    }
+   ]
   }
  }
 }
