@@ -12,6 +12,7 @@
 import json
 import os
 import re
+import subprocess
 import sys
 import time
 from datetime import datetime, timezone
@@ -20,6 +21,11 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 
 from sources import u3seq  # noqa: E402
+
+# قوائم التشغيل الرسمية المدبلجة على يوتيوب
+YT_PLAYLISTS = {
+    'الوصال': 'https://www.youtube.com/playlist?list=PLhQ-0joa8ZrpRSgTgqOCLe6F7aL7ZoeBl',
+}
 
 QUEUE = os.path.join(ROOT, 'data', 'queue.json')
 UPLOADED = os.path.join(ROOT, 'data', 'uploaded.json')
@@ -67,6 +73,30 @@ def dubbed_map(name, budget_s=180):
     return out
 
 
+def youtube_playlist(url, timeout=240):
+    """{رقم الحلقة: video_id} من playlist عبر yt-dlp (بلا تنزيل)."""
+    try:
+        r = subprocess.run(
+            [sys.executable, '-m', 'yt_dlp', '--flat-playlist', '--no-warnings',
+             '--print', '%(id)s\t%(title)s', url],
+            capture_output=True, text=True, timeout=timeout)
+    except Exception as e:
+        return {}, 'timeout/err ' + str(e)[:100]
+    if r.returncode != 0:
+        return {}, (r.stderr or '').strip()[-200:]
+    out = {}
+    for line in r.stdout.splitlines():
+        if '\t' not in line:
+            continue
+        vid, title = line.split('\t', 1)
+        m = re.search(r'الحلقة\s*(\d+)', title)
+        if not m:
+            m = re.search(r'(\d+)', title)
+        if m:
+            out.setdefault(int(m.group(1)), vid.strip())
+    return out, ''
+
+
 def uploaded_ep(uploaded, core, num):
     """هل الحلقة مرفوعة فعلًا (سجل حقيقي بملف) تحت أي اسم بديل؟"""
     for k, v in uploaded.items():
@@ -97,6 +127,16 @@ def main():
         links = dubbed_map(name)
         rep = {'found': sorted(links), 'new_episodes': [], 'missing_in_u3seq': [],
                'failed_in_queue': [], 'already_uploaded': []}
+        if name in YT_PLAYLISTS:
+            yt, yterr = youtube_playlist(YT_PLAYLISTS[name])
+            rep['youtube_playlist_count'] = len(yt)
+            rep['youtube_playlist_error'] = yterr
+            rep['youtube_new_vs_queue'] = [
+                {'ep': ep, 'url': 'https://www.youtube.com/watch?v=' + vid}
+                for ep, vid in sorted(yt.items())
+                if (in_queue.get((name, ep)) or {}).get('url', '') not in
+                   ('https://www.youtube.com/watch?v=' + vid, 'https://youtu.be/' + vid)
+            ][:40]
         for ep, url in sorted(links.items()):
             if uploaded_ep(uploaded, core, ep):
                 rep['already_uploaded'].append(ep)
@@ -116,6 +156,9 @@ def main():
         print('  جديدة غير موجودة في الطابور: %s' % [x['ep'] for x in rep['new_episodes']], flush=True)
         print('  فاشلة في الطابور: %s' % [(x['ep'], 'نفسها' if x['same'] else 'رابط مختلف') for x in rep['failed_in_queue']], flush=True)
         print('  مرفوعة مسبقًا: %s' % rep['already_uploaded'][:20], flush=True)
+        if 'youtube_playlist_count' in rep:
+            print('  playlist يوتيوب: %s حلقة | خطأ: %s' % (rep['youtube_playlist_count'], rep['youtube_playlist_error'][:120]), flush=True)
+            print('  جديدة/مختلفة عن الطابور: %s' % [(x['ep']) for x in rep['youtube_new_vs_queue']], flush=True)
 
     os.makedirs(os.path.dirname(REPORT), exist_ok=True)
     with open(REPORT, 'w', encoding='utf-8') as f:
