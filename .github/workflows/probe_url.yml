@@ -41,6 +41,9 @@ jobs:
         run: |
           mkdir -p data
           timeout 600 python extractor.py "$URL" > data/probe_url.log 2>&1 || true
+          if [ -f tools/probe_almesh.py ]; then
+            timeout 300 python tools/probe_almesh.py "$URL" >> data/probe_url.log 2>&1 || true
+          fi
           tail -40 data/probe_url.log
 
       - name: 📄 Commit log
