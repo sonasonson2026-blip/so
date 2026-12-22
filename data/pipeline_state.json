@@ -1,5 +1,5 @@
 {
-  "category_cursor": 1,
+  "category_cursor": 2,
   "category_order": [
     "مسلسلات تركية مدبلجة",
     "مسلسلات عربية",
@@ -8,11 +8,7 @@
     "مسلسلات كورية مدبلجة",
     "مسلسلات هندية مدبلجة"
   ],
-  "active_work": {
-    "name": "الوريث",
-    "category": "مسلسلات تركية مدبلجة",
-    "key": "مسلسلات تركية مدبلجة||الوريث"
-  },
+  "active_work": null,
   "work_status": {
     "مسلسلات تركية مدبلجة||مسلسل فاطمة الموسم الاول": {
       "status": "active",
@@ -487,7 +483,7 @@
       "last_download_fail_at": "2026-11-24T02:33:32.273865+00:00"
     },
     "مسلسلات تركية مدبلجة||الوريث": {
-      "status": "active",
+      "status": "completed",
       "episodes": {
         "5": {
           "status": "uploaded",
@@ -535,7 +531,8 @@
       "note": "reset for retry missing eps 1-15 (user request 2026-12-20)",
       "download_fail_count": 0,
       "upload_fail_count": 0,
-      "last_download_fail_at": "2026-12-21T18:37:38.801350+00:00"
+      "last_download_fail_at": "2026-12-21T18:37:38.801350+00:00",
+      "completed_at": "2026-12-22T19:42:10.525930+00:00"
     },
     "مسلسلات تركية مدبلجة||مسلسل الوريث - ولي العهد مدبلج": {
       "status": "skipped_download_failures",
@@ -1254,5 +1251,5 @@
   },
   "batch_size": 1,
   "paused_manual": false,
-  "updated_at": "2026-12-22T19:42:08+00:00"
+  "updated_at": "2026-12-22T19:42:10+00:00"
 }
