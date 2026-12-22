@@ -81,20 +81,19 @@ def youtube_playlist(url, timeout=240):
              '--print', '%(id)s\t%(title)s', url],
             capture_output=True, text=True, timeout=timeout)
     except Exception as e:
-        return {}, 'timeout/err ' + str(e)[:100]
+        return {}, 'timeout/err ' + str(e)[:100], []
     if r.returncode != 0:
-        return {}, (r.stderr or '').strip()[-200:]
-    out = {}
+        return {}, (r.stderr or '').strip()[-200:], []
+    out, raw = {}, []
     for line in r.stdout.splitlines():
         if '\t' not in line:
             continue
         vid, title = line.split('\t', 1)
+        raw.append(vid.strip() + ' | ' + title.strip())
         m = re.search(r'الحلقة\s*(\d+)', title)
-        if not m:
-            m = re.search(r'(\d+)', title)
         if m:
             out.setdefault(int(m.group(1)), vid.strip())
-    return out, ''
+    return out, '', raw
 
 
 def uploaded_ep(uploaded, core, num):
@@ -128,9 +127,10 @@ def main():
         rep = {'found': sorted(links), 'new_episodes': [], 'missing_in_u3seq': [],
                'failed_in_queue': [], 'already_uploaded': []}
         if name in YT_PLAYLISTS:
-            yt, yterr = youtube_playlist(YT_PLAYLISTS[name])
+            yt, yterr, ytraw = youtube_playlist(YT_PLAYLISTS[name])
             rep['youtube_playlist_count'] = len(yt)
             rep['youtube_playlist_error'] = yterr
+            rep['youtube_playlist_raw'] = ytraw[:80]
             rep['youtube_new_vs_queue'] = [
                 {'ep': ep, 'url': 'https://www.youtube.com/watch?v=' + vid}
                 for ep, vid in sorted(yt.items())
