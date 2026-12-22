@@ -1,8 +1,9 @@
 name: Shoof DLUP (تنزيل + رفع)
 
 on:
-  # schedule:
-  #   - cron: '10,40 * * * *'
+  # دورة: عمل 2س45د ثم خمول ~10-15د ثم إعادة تشغيل (كل 3 ساعات)
+  schedule:
+    - cron: '40 */3 * * *'
   workflow_dispatch:
 
 concurrency:
@@ -15,7 +16,7 @@ permissions:
 jobs:
   dlup:
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 180
 
     steps:
       - name: 📥 Checkout
@@ -96,8 +97,8 @@ jobs:
             # ★ تأخير بين الحلقات بعد الرفع لتقليل FloodWait من تيليجرام
             echo "UPLOAD_DELAY=6"
             echo "UPLOAD_DELAY_JITTER=4"
-            # ★ الحد الزمني الناعم (90 دقيقة) — يوقف بدء عناصر جديدة بأمان
-            echo "DLUP_MAX_RUNTIME=5400"
+            # ★ الحد الزمني الناعم (165 دقيقة = 2س45د) — يوقف بدء عناصر جديدة بأمان
+            echo "DLUP_MAX_RUNTIME=9900"
             echo "DLUP_PUSH_INTERVAL=600"
             echo "EPISODE_TIMEOUT=2400"
             # ★ تنزيل متوازٍ: اتصال واحد لكل مقطع كامل (أسرع من التجزئة على هذا CDN)
