@@ -1223,13 +1223,13 @@
       ],
       "impersonation": "safari17_0",
       "kind": "m3u8",
-      "last_ok": "2026-12-21T14:35:24Z",
+      "last_ok": "2026-12-22T18:03:30Z",
       "stats": {
         "curl_segments": {
-          "avg_sec": 26.18,
+          "avg_sec": 26.61,
           "fail": 0,
-          "last_ok": "2026-12-21T14:35:24Z",
-          "ok": 19
+          "last_ok": "2026-12-22T18:03:30Z",
+          "ok": 20
         }
       }
     },
@@ -2155,13 +2155,13 @@
         "html_m3u8",
         "vidsp_player"
       ],
-      "extract_updated": "2026-12-22T17:55:01Z",
+      "extract_updated": "2026-12-22T18:02:40Z",
       "impersonation": "safari17_0",
       "kind": "m3u8",
-      "last_ok": "2026-12-22T17:55:56Z",
+      "last_ok": "2026-12-22T18:03:30Z",
       "result": {
         "fail": 189,
-        "ok": 1070
+        "ok": 1071
       },
       "stats": {
         "curl_segments": {
@@ -3156,6 +3156,6 @@
       }
     }
   },
-  "updated": "2026-12-22T17:55:56Z",
+  "updated": "2026-12-22T18:03:30Z",
   "version": 1
 }
