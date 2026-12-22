@@ -59,18 +59,18 @@
       "extract": [
         "redirect"
       ],
-      "extract_updated": "2026-12-22T20:43:17Z",
+      "extract_updated": "2026-12-22T20:43:28Z",
       "impersonation": "safari17_0",
       "kind": "ytdlp",
       "last_ok": "",
       "result": {
-        "fail": 211,
+        "fail": 212,
         "ok": 0
       },
       "stats": {
         "ytdlp": {
           "avg_sec": 0.0,
-          "fail": 211,
+          "fail": 212,
           "ok": 0
         }
       }
@@ -3173,6 +3173,6 @@
       }
     }
   },
-  "updated": "2026-12-22T20:43:25Z",
+  "updated": "2026-12-22T20:43:37Z",
   "version": 1
 }
