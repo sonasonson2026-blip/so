@@ -368,6 +368,22 @@ def servers_egybest(url: str):
 
 
 
+def servers_almeshkah(url: str):
+    """فنون tv (PHP Melody): الحلقة تعرض سيرفراتها كـ data-embed="<iframe src=...>"."""
+    r = http_get(url, timeout=30)
+    if not r or r.status_code >= 400:
+        return [], url
+    embeds = []
+    for m in re.finditer(r'data-embed=["\'](.*?)["\']', r.text, re.I | re.S):
+        for u in _iframe_srcs(m.group(1)):
+            if u not in embeds:
+                embeds.append(u)
+    for u in _iframe_srcs(r.text):
+        if u not in embeds:
+            embeds.append(u)
+    return embeds, url
+
+
 def _filecode_of(embed_url: str):
     """يستخرج filecode من رابط الـembed (vidaraa.cc/e/XXXX أو ?filecode=XXXX)."""
     m = re.search(r"[?&]filecode=([A-Za-z0-9]+)", embed_url)
@@ -429,6 +445,8 @@ def source_of(url: str) -> str:
     # لاروزا قالب melody/echo مطابق لـ egybest (og:video → embed.php → okhd)
     if "larooza" in u or "laroz" in u:
         return "egybest"
+    if "almeshkah" in u:
+        return "almeshkah"
     return "u3seq"
 
 
@@ -439,6 +457,8 @@ def get_servers(url: str):
         return servers_yam(url)
     if src == "egybest":
         return servers_egybest(url)
+    if src == "almeshkah":
+        return servers_almeshkah(url)
     return servers_u3seq(url)
 
 
