@@ -15084,6 +15084,11 @@
       "episode": 57,
       "reason": "download_failed",
       "at": "2026-12-22T20:43:48.580477+00:00"
+    },
+    {
+      "episode": 58,
+      "reason": "download_failed",
+      "at": "2026-12-22T20:44:00.028601+00:00"
     }
   ]
 }
