@@ -1,14 +1,22 @@
-URL: https://z1.almeshkah.net/watch.php?vid=07248ac50 | source: almeshkah
-referer: https://z1.almeshkah.net/watch.php?vid=07248ac50
+URL: https://www.youtube.com/watch?v=eTE2bTP9I-4 | source: u3seq
+referer: https://www.youtube.com/watch/?do=watch
 embeds:
+   https://accounts.google.com/ServiceLogin?service=youtube&uilel=3&passive=true&continue=https%3A%2F%2Fwww.youtube.com%2Fsignin%3Faction_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Dar%26next%3D%252Fsignin_passive%26feature%3Dpassive&hl=ar
 m3u8 candidates:
-URL: https://z1.almeshkah.net/watch.php?vid=07248ac50
-status: 200 len: 135776
+URL: https://www.youtube.com/watch?v=eTE2bTP9I-4
+status: 200 len: 1328673
 count 'data-embed' 0
-count '<iframe' 0
-count 'player' 27
+count '<iframe' 1
+count 'player' 1649
 count 'm3u8' 0
 count '.mp4' 0
 count 'cf-challenge' 0
 count 'Just a moment' 0
 saved data/probe_page.html
+video id: eTE2bTP9I-4
+embed  default  rc=1 ok=False :: ERROR: [youtube] eTE2bTP9I-4: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://gi
+embed  clients  rc=1 ok=False :: ERROR: [youtube] eTE2bTP9I-4: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://gi
+mweb   default  rc=1 ok=False :: ERROR: [youtube] eTE2bTP9I-4: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://gi
+mweb   clients  rc=1 ok=False :: ERROR: [youtube] eTE2bTP9I-4: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://gi
+watch  default  rc=1 ok=False :: ERROR: [youtube] eTE2bTP9I-4: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://gi
+watch  clients  rc=1 ok=False :: ERROR: [youtube] eTE2bTP9I-4: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://gi
