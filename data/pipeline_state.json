@@ -1233,7 +1233,7 @@
         },
         "28": {
           "status": "failed",
-          "at": "2026-12-22T16:52:36+00:00",
+          "at": "2026-12-22T19:54:41+00:00",
           "err": "download_failed"
         },
         "29": {
@@ -1248,12 +1248,12 @@
         }
       },
       "created_at": "2026-12-21T15:10:48+00:00",
-      "updated_at": "2026-12-22T19:54:17+00:00",
-      "download_fail_count": 87,
-      "last_download_fail_at": "2026-12-22T19:54:17.486567+00:00"
+      "updated_at": "2026-12-22T19:54:41+00:00",
+      "download_fail_count": 88,
+      "last_download_fail_at": "2026-12-22T19:54:41.773115+00:00"
     }
   },
   "batch_size": 1,
   "paused_manual": false,
-  "updated_at": "2026-12-22T19:54:17+00:00"
+  "updated_at": "2026-12-22T19:54:41+00:00"
 }
