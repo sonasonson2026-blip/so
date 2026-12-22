@@ -14409,6 +14409,11 @@
       "episode": 18,
       "reason": "download_failed",
       "at": "2026-12-22T19:50:17.738214+00:00"
+    },
+    {
+      "episode": 19,
+      "reason": "download_failed",
+      "at": "2026-12-22T19:50:47.954798+00:00"
     }
   ]
 }
