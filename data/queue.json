@@ -13,7 +13,7 @@
       "status": "failed",
       "added_at": "2026-12-20T16:15:00+00:00",
       "num_verified": true,
-      "last_try": "2026-12-22T20:03:25.779760+00:00",
+      "last_try": "2026-12-22T20:03:45.852003+00:00",
       "error": "download_failed"
     },
     {
@@ -29,7 +29,7 @@
       "status": "failed",
       "added_at": "2026-12-20T16:15:00+00:00",
       "num_verified": true,
-      "last_try": "2026-12-22T20:03:25.779767+00:00",
+      "last_try": "2026-12-22T20:03:45.852010+00:00",
       "error": "download_failed"
     },
     {
@@ -45,7 +45,7 @@
       "status": "failed",
       "added_at": "2026-12-20T16:15:00+00:00",
       "num_verified": true,
-      "last_try": "2026-12-22T20:03:25.779770+00:00",
+      "last_try": "2026-12-22T20:03:45.852013+00:00",
       "error": "download_failed"
     },
     {
@@ -61,7 +61,7 @@
       "status": "failed",
       "added_at": "2026-12-20T16:15:00+00:00",
       "num_verified": true,
-      "last_try": "2026-12-22T20:03:25.779772+00:00",
+      "last_try": "2026-12-22T20:03:45.852016+00:00",
       "error": "download_failed"
     },
     {
@@ -77,7 +77,7 @@
       "status": "failed",
       "added_at": "2026-12-20T16:15:00+00:00",
       "num_verified": true,
-      "last_try": "2026-12-22T20:03:25.779775+00:00",
+      "last_try": "2026-12-22T20:03:45.852022+00:00",
       "error": "download_failed"
     },
     {
@@ -93,7 +93,7 @@
       "status": "failed",
       "added_at": "2026-12-20T16:15:00+00:00",
       "num_verified": true,
-      "last_try": "2026-12-22T20:03:25.779780+00:00",
+      "last_try": "2026-12-22T20:03:45.852026+00:00",
       "error": "download_failed"
     },
     {
@@ -109,7 +109,7 @@
       "status": "failed",
       "added_at": "2026-12-20T16:15:00+00:00",
       "num_verified": true,
-      "last_try": "2026-12-22T20:03:25.779784+00:00",
+      "last_try": "2026-12-22T20:03:45.852029+00:00",
       "error": "download_failed"
     },
     {
@@ -125,7 +125,7 @@
       "status": "failed",
       "added_at": "2026-12-20T16:15:00+00:00",
       "num_verified": true,
-      "last_try": "2026-12-22T20:03:25.779787+00:00",
+      "last_try": "2026-12-22T20:03:45.852033+00:00",
       "error": "download_failed"
     },
     {
@@ -141,7 +141,7 @@
       "status": "failed",
       "added_at": "2026-12-20T16:15:00+00:00",
       "num_verified": true,
-      "last_try": "2026-12-22T20:03:25.779790+00:00",
+      "last_try": "2026-12-22T20:03:45.852035+00:00",
       "error": "download_failed"
     },
     {
@@ -157,7 +157,7 @@
       "status": "failed",
       "added_at": "2026-12-20T16:15:00+00:00",
       "num_verified": true,
-      "last_try": "2026-12-22T20:03:25.779794+00:00",
+      "last_try": "2026-12-22T20:03:45.852038+00:00",
       "error": "download_failed"
     },
     {
@@ -173,7 +173,7 @@
       "status": "failed",
       "added_at": "2026-12-20T16:15:00+00:00",
       "num_verified": true,
-      "last_try": "2026-12-22T20:03:25.779798+00:00",
+      "last_try": "2026-12-22T20:03:45.852041+00:00",
       "error": "download_failed"
     },
     {
@@ -189,7 +189,7 @@
       "status": "failed",
       "added_at": "2026-12-20T16:15:00+00:00",
       "num_verified": true,
-      "last_try": "2026-12-22T20:03:25.779801+00:00",
+      "last_try": "2026-12-22T20:03:45.852044+00:00",
       "error": "download_failed"
     },
     {
@@ -205,7 +205,7 @@
       "status": "failed",
       "added_at": "2026-12-20T16:15:00+00:00",
       "num_verified": true,
-      "last_try": "2026-12-22T20:03:25.779804+00:00",
+      "last_try": "2026-12-22T20:03:45.852047+00:00",
       "error": "download_failed"
     },
     {
@@ -221,7 +221,7 @@
       "status": "failed",
       "added_at": "2026-12-20T16:15:00+00:00",
       "num_verified": true,
-      "last_try": "2026-12-22T20:03:25.779806+00:00",
+      "last_try": "2026-12-22T20:03:45.852051+00:00",
       "error": "download_failed"
     },
     {
@@ -234,10 +234,11 @@
       "poster": "",
       "category": "مسلسلات تركية مدبلجة",
       "source": "youtube-tabii-dubbed",
-      "status": "pending",
+      "status": "failed",
       "added_at": "2026-12-20T16:15:00+00:00",
       "num_verified": true,
-      "last_try": "2026-12-22T19:55:32.940094+00:00"
+      "last_try": "2026-12-22T20:03:45.852054+00:00",
+      "error": "download_failed"
     },
     {
       "name": "الوصال",
@@ -969,5 +970,5 @@
       "num_verified": true
     }
   ],
-  "updated_at": "2026-12-22T20:03:25.779855+00:00"
+  "updated_at": "2026-12-22T20:03:45.852091+00:00"
 }
