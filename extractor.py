@@ -374,8 +374,8 @@ def servers_almeshkah(url: str):
     if not r or r.status_code >= 400:
         return [], url
     embeds = []
-    for m in re.finditer(r'data-embed=["\'](.*?)["\']', r.text, re.I | re.S):
-        for u in _iframe_srcs(m.group(1)):
+    for m in re.finditer(r'data-embed=(?:"([^"]*)"|\'([^\']*)\')', r.text, re.I | re.S):
+        for u in _iframe_srcs(m.group(1) or m.group(2) or ''):
             if u not in embeds:
                 embeds.append(u)
     for u in _iframe_srcs(r.text):
