@@ -1,629 +1,637 @@
 {
-  "items": [
-    {
-      "name": "الوريث",
-      "num": 3,
-      "url": "https://u.3seq.com/video/modablaj-veliaht-episode-03-ylyo/",
-      "urls": [
-        "https://u.3seq.com/video/modablaj-veliaht-episode-03-ylyo/"
-      ],
-      "poster": "",
-      "category": "مسلسلات تركية مدبلجة",
-      "source": "u3seq-dubbed",
-      "status": "failed",
-      "added_at": "2026-12-20T15:45:00+00:00",
-      "num_verified": true,
-      "requeued_from": "https://laroza1.monster/video.php?vid=3f7740a66",
-      "requeued_at": "2026-12-20T19:00:48.332959+00:00",
-      "error": "download_failed",
-      "last_try": "2026-12-21T18:37:42.116040+00:00"
-    },
-    {
-      "name": "الوريث",
-      "num": 4,
-      "url": "https://u.3seq.com/video/modablaj-veliaht-episode-04-deop/",
-      "urls": [
-        "https://u.3seq.com/video/modablaj-veliaht-episode-04-deop/"
-      ],
-      "poster": "",
-      "category": "مسلسلات تركية مدبلجة",
-      "source": "u3seq-dubbed",
-      "status": "failed",
-      "added_at": "2026-12-20T15:45:00+00:00",
-      "num_verified": true,
-      "requeued_from": "https://laroza1.monster/video.php?vid=e81e99886",
-      "requeued_at": "2026-12-20T19:00:48.332975+00:00",
-      "error": "download_failed",
-      "last_try": "2026-12-21T18:37:42.116051+00:00"
-    },
-    {
-      "name": "الوريث",
-      "num": 5,
-      "url": "https://u.3seq.com/video/modablaj-veliaht-episode-05-jtqw/",
-      "urls": [
-        "https://u.3seq.com/video/modablaj-veliaht-episode-05-jtqw/"
-      ],
-      "poster": "",
-      "category": "مسلسلات تركية مدبلجة",
-      "source": "u3seq-dubbed",
-      "status": "failed",
-      "added_at": "2026-12-20T15:45:00+00:00",
-      "num_verified": true,
-      "requeued_from": "https://laroza1.monster/video.php?vid=7dbb877b0",
-      "requeued_at": "2026-12-20T19:00:48.332989+00:00",
-      "error": "download_failed",
-      "last_try": "2026-12-21T18:37:42.116055+00:00"
-    },
-    {
-      "name": "الوريث",
-      "num": 6,
-      "url": "https://u.3seq.com/video/modablaj-veliaht-episode-06-s3yh/",
-      "urls": [
-        "https://u.3seq.com/video/modablaj-veliaht-episode-06-s3yh/"
-      ],
-      "poster": "",
-      "category": "مسلسلات تركية مدبلجة",
-      "source": "u3seq-dubbed",
-      "status": "failed",
-      "added_at": "2026-12-20T15:45:00+00:00",
-      "num_verified": true,
-      "requeued_from": "https://laroza1.monster/video.php?vid=e8e415f98",
-      "requeued_at": "2026-12-20T19:00:48.333002+00:00",
-      "error": "download_failed",
-      "last_try": "2026-12-21T18:37:42.116058+00:00"
-    },
-    {
-      "name": "الوريث",
-      "num": 7,
-      "url": "https://u.3seq.com/video/modablaj-veliaht-episode-07/",
-      "urls": [
-        "https://u.3seq.com/video/modablaj-veliaht-episode-07/"
-      ],
-      "poster": "",
-      "category": "مسلسلات تركية مدبلجة",
-      "source": "u3seq-dubbed",
-      "status": "failed",
-      "added_at": "2026-12-20T15:45:00+00:00",
-      "num_verified": true,
-      "requeued_from": "https://laroza1.monster/video.php?vid=51a17a64a",
-      "requeued_at": "2026-12-20T19:00:48.333015+00:00",
-      "error": "download_failed",
-      "last_try": "2026-12-21T18:37:42.116061+00:00"
-    },
-    {
-      "name": "الوريث",
-      "num": 8,
-      "url": "https://u.3seq.com/video/modablaj-veliaht-episode-08/",
-      "urls": [
-        "https://u.3seq.com/video/modablaj-veliaht-episode-08/"
-      ],
-      "poster": "",
-      "category": "مسلسلات تركية مدبلجة",
-      "source": "u3seq-dubbed",
-      "status": "failed",
-      "added_at": "2026-12-20T15:45:00+00:00",
-      "num_verified": true,
-      "requeued_from": "https://laroza1.monster/video.php?vid=5a542056c",
-      "requeued_at": "2026-12-20T19:00:48.333027+00:00",
-      "error": "download_failed",
-      "last_try": "2026-12-21T18:37:42.116064+00:00"
-    },
-    {
-      "name": "الوريث",
-      "num": 14,
-      "url": "https://u.3seq.com/video/modablaj-veliaht-episode-14/",
-      "urls": [
-        "https://u.3seq.com/video/modablaj-veliaht-episode-14/"
-      ],
-      "poster": "",
-      "category": "مسلسلات تركية مدبلجة",
-      "source": "u3seq-dubbed",
-      "status": "failed",
-      "added_at": "2026-12-20T15:45:00+00:00",
-      "num_verified": true,
-      "requeued_from": "https://laroza1.monster/video.php?vid=b58ee0efe",
-      "requeued_at": "2026-12-20T19:00:48.333102+00:00",
-      "error": "download_failed",
-      "last_try": "2026-12-21T18:37:42.116066+00:00"
-    },
-    {
-      "name": "الوريث",
-      "num": 15,
-      "url": "https://u.3seq.com/video/modablaj-veliaht-episode-15/",
-      "urls": [
-        "https://u.3seq.com/video/modablaj-veliaht-episode-15/"
-      ],
-      "poster": "",
-      "category": "مسلسلات تركية مدبلجة",
-      "source": "u3seq-dubbed",
-      "status": "failed",
-      "added_at": "2026-12-20T15:45:00+00:00",
-      "num_verified": true,
-      "requeued_from": "https://laroza1.monster/video.php?vid=095c08143",
-      "requeued_at": "2026-12-20T19:00:48.333123+00:00",
-      "error": "download_failed",
-      "last_try": "2026-12-21T18:37:42.116068+00:00"
-    },
-    {
-      "name": "الوصال",
-      "num": 1,
-      "url": "https://www.youtube.com/watch?v=RT33eHsT5SI",
-      "urls": [
-        "https://www.youtube.com/watch?v=RT33eHsT5SI"
-      ],
-      "poster": "",
-      "category": "مسلسلات تركية مدبلجة",
-      "source": "youtube-tabii-dubbed",
-      "status": "failed",
-      "added_at": "2026-12-20T16:15:00+00:00",
-      "num_verified": true,
-      "error": "download_failed",
-      "last_try": "2026-12-22T16:53:14.431735+00:00"
-    },
-    {
-      "name": "الوصال",
-      "num": 2,
-      "url": "https://www.youtube.com/watch?v=fHLatXIpETM",
-      "urls": [
-        "https://www.youtube.com/watch?v=fHLatXIpETM"
-      ],
-      "poster": "",
-      "category": "مسلسلات تركية مدبلجة",
-      "source": "youtube-tabii-dubbed",
-      "status": "failed",
-      "added_at": "2026-12-20T16:15:00+00:00",
-      "num_verified": true,
-      "error": "download_failed",
-      "last_try": "2026-12-22T16:53:14.431747+00:00"
-    },
-    {
-      "name": "الوصال",
-      "num": 3,
-      "url": "https://www.youtube.com/watch?v=GGluWeso3Ho",
-      "urls": [
-        "https://www.youtube.com/watch?v=GGluWeso3Ho"
-      ],
-      "poster": "",
-      "category": "مسلسلات تركية مدبلجة",
-      "source": "youtube-tabii-dubbed",
-      "status": "failed",
-      "added_at": "2026-12-20T16:15:00+00:00",
-      "num_verified": true,
-      "error": "download_failed",
-      "last_try": "2026-12-22T16:53:14.431749+00:00"
-    },
-    {
-      "name": "الوصال",
-      "num": 4,
-      "url": "https://www.youtube.com/watch?v=a8f_9JNmlII",
-      "urls": [
-        "https://www.youtube.com/watch?v=a8f_9JNmlII"
-      ],
-      "poster": "",
-      "category": "مسلسلات تركية مدبلجة",
-      "source": "youtube-tabii-dubbed",
-      "status": "failed",
-      "added_at": "2026-12-20T16:15:00+00:00",
-      "num_verified": true,
-      "error": "download_failed",
-      "last_try": "2026-12-22T16:53:14.431752+00:00"
-    },
-    {
-      "name": "الوصال",
-      "num": 5,
-      "url": "https://www.youtube.com/watch?v=70wWIXkQWoQ",
-      "urls": [
-        "https://www.youtube.com/watch?v=70wWIXkQWoQ"
-      ],
-      "poster": "",
-      "category": "مسلسلات تركية مدبلجة",
-      "source": "youtube-tabii-dubbed",
-      "status": "failed",
-      "added_at": "2026-12-20T16:15:00+00:00",
-      "num_verified": true,
-      "error": "download_failed",
-      "last_try": "2026-12-22T16:53:14.431755+00:00"
-    },
-    {
-      "name": "الوصال",
-      "num": 6,
-      "url": "https://www.youtube.com/watch?v=kMamutn69Ps",
-      "urls": [
-        "https://www.youtube.com/watch?v=kMamutn69Ps"
-      ],
-      "poster": "",
-      "category": "مسلسلات تركية مدبلجة",
-      "source": "youtube-tabii-dubbed",
-      "status": "failed",
-      "added_at": "2026-12-20T16:15:00+00:00",
-      "num_verified": true,
-      "error": "download_failed",
-      "last_try": "2026-12-22T16:53:14.431758+00:00"
-    },
-    {
-      "name": "الوصال",
-      "num": 7,
-      "url": "https://www.youtube.com/watch?v=-d02KJiXJNs",
-      "urls": [
-        "https://www.youtube.com/watch?v=-d02KJiXJNs"
-      ],
-      "poster": "",
-      "category": "مسلسلات تركية مدبلجة",
-      "source": "youtube-tabii-dubbed",
-      "status": "failed",
-      "added_at": "2026-12-20T16:15:00+00:00",
-      "num_verified": true,
-      "error": "download_failed",
-      "last_try": "2026-12-22T16:53:14.431760+00:00"
-    },
-    {
-      "name": "الوصال",
-      "num": 8,
-      "url": "https://www.youtube.com/watch?v=mfr69pd5Zss",
-      "urls": [
-        "https://www.youtube.com/watch?v=mfr69pd5Zss"
-      ],
-      "poster": "",
-      "category": "مسلسلات تركية مدبلجة",
-      "source": "youtube-tabii-dubbed",
-      "status": "failed",
-      "added_at": "2026-12-20T16:15:00+00:00",
-      "num_verified": true,
-      "error": "download_failed",
-      "last_try": "2026-12-22T16:53:14.431762+00:00"
-    },
-    {
-      "name": "الوصال",
-      "num": 9,
-      "url": "https://www.youtube.com/watch?v=hwdgG7nqJUM",
-      "urls": [
-        "https://www.youtube.com/watch?v=hwdgG7nqJUM"
-      ],
-      "poster": "",
-      "category": "مسلسلات تركية مدبلجة",
-      "source": "youtube-tabii-dubbed",
-      "status": "failed",
-      "added_at": "2026-12-20T16:15:00+00:00",
-      "num_verified": true,
-      "error": "download_failed",
-      "last_try": "2026-12-22T16:53:14.431764+00:00"
-    },
-    {
-      "name": "الوصال",
-      "num": 10,
-      "url": "https://www.youtube.com/watch?v=wsRac-QMLhI",
-      "urls": [
-        "https://www.youtube.com/watch?v=wsRac-QMLhI"
-      ],
-      "poster": "",
-      "category": "مسلسلات تركية مدبلجة",
-      "source": "youtube-tabii-dubbed",
-      "status": "failed",
-      "added_at": "2026-12-20T16:15:00+00:00",
-      "num_verified": true,
-      "error": "download_failed",
-      "last_try": "2026-12-22T16:53:14.431766+00:00"
-    },
-    {
-      "name": "الوصال",
-      "num": 11,
-      "url": "https://www.youtube.com/watch?v=ZIKK-cHgAfU",
-      "urls": [
-        "https://www.youtube.com/watch?v=ZIKK-cHgAfU"
-      ],
-      "poster": "",
-      "category": "مسلسلات تركية مدبلجة",
-      "source": "youtube-tabii-dubbed",
-      "status": "failed",
-      "added_at": "2026-12-20T16:15:00+00:00",
-      "num_verified": true,
-      "error": "download_failed",
-      "last_try": "2026-12-22T16:53:14.431768+00:00"
-    },
-    {
-      "name": "الوصال",
-      "num": 12,
-      "url": "https://www.youtube.com/watch?v=7yqSs0llXc4",
-      "urls": [
-        "https://www.youtube.com/watch?v=7yqSs0llXc4"
-      ],
-      "poster": "",
-      "category": "مسلسلات تركية مدبلجة",
-      "source": "youtube-tabii-dubbed",
-      "status": "failed",
-      "added_at": "2026-12-20T16:15:00+00:00",
-      "num_verified": true,
-      "error": "download_failed",
-      "last_try": "2026-12-22T16:53:14.431770+00:00"
-    },
-    {
-      "name": "الوصال",
-      "num": 13,
-      "url": "https://www.youtube.com/watch?v=D_FwW74zE_8",
-      "urls": [
-        "https://www.youtube.com/watch?v=D_FwW74zE_8"
-      ],
-      "poster": "",
-      "category": "مسلسلات تركية مدبلجة",
-      "source": "youtube-tabii-dubbed",
-      "status": "failed",
-      "added_at": "2026-12-20T16:15:00+00:00",
-      "num_verified": true,
-      "error": "download_failed",
-      "last_try": "2026-12-22T16:53:14.431772+00:00"
-    },
-    {
-      "name": "الوصال",
-      "num": 14,
-      "url": "https://www.youtube.com/watch?v=5M-ukbXhADw",
-      "urls": [
-        "https://www.youtube.com/watch?v=5M-ukbXhADw"
-      ],
-      "poster": "",
-      "category": "مسلسلات تركية مدبلجة",
-      "source": "youtube-tabii-dubbed",
-      "status": "failed",
-      "added_at": "2026-12-20T16:15:00+00:00",
-      "num_verified": true,
-      "error": "download_failed",
-      "last_try": "2026-12-22T16:53:14.431775+00:00"
-    },
-    {
-      "name": "الوصال",
-      "num": 15,
-      "url": "https://www.youtube.com/watch?v=jPstdAJTmsk",
-      "urls": [
-        "https://www.youtube.com/watch?v=jPstdAJTmsk"
-      ],
-      "poster": "",
-      "category": "مسلسلات تركية مدبلجة",
-      "source": "youtube-tabii-dubbed",
-      "status": "failed",
-      "added_at": "2026-12-20T16:15:00+00:00",
-      "num_verified": true,
-      "error": "download_failed",
-      "last_try": "2026-12-22T16:53:14.431777+00:00"
-    },
-    {
-      "name": "الوصال",
-      "num": 16,
-      "url": "https://www.youtube.com/watch?v=W_s3PmwFjT8",
-      "urls": [
-        "https://www.youtube.com/watch?v=W_s3PmwFjT8"
-      ],
-      "poster": "",
-      "category": "مسلسلات تركية مدبلجة",
-      "source": "youtube-tabii-dubbed",
-      "status": "failed",
-      "added_at": "2026-12-20T16:15:00+00:00",
-      "num_verified": true,
-      "error": "download_failed",
-      "last_try": "2026-12-22T16:53:14.431780+00:00"
-    },
-    {
-      "name": "الوصال",
-      "num": 17,
-      "url": "https://www.youtube.com/watch?v=lDAb7w43Khs",
-      "urls": [
-        "https://www.youtube.com/watch?v=lDAb7w43Khs"
-      ],
-      "poster": "",
-      "category": "مسلسلات تركية مدبلجة",
-      "source": "youtube-tabii-dubbed",
-      "status": "failed",
-      "added_at": "2026-12-20T16:15:00+00:00",
-      "num_verified": true,
-      "error": "download_failed",
-      "last_try": "2026-12-22T16:53:14.431782+00:00"
-    },
-    {
-      "name": "الوصال",
-      "num": 18,
-      "url": "https://www.youtube.com/watch?v=wC9H1a9zVW8",
-      "urls": [
-        "https://www.youtube.com/watch?v=wC9H1a9zVW8"
-      ],
-      "poster": "",
-      "category": "مسلسلات تركية مدبلجة",
-      "source": "youtube-tabii-dubbed",
-      "status": "failed",
-      "added_at": "2026-12-20T16:15:00+00:00",
-      "num_verified": true,
-      "error": "download_failed",
-      "last_try": "2026-12-22T16:53:14.431784+00:00"
-    },
-    {
-      "name": "الوصال",
-      "num": 19,
-      "url": "https://www.youtube.com/watch?v=rYZVqakuI_8",
-      "urls": [
-        "https://www.youtube.com/watch?v=rYZVqakuI_8"
-      ],
-      "poster": "",
-      "category": "مسلسلات تركية مدبلجة",
-      "source": "youtube-tabii-dubbed",
-      "status": "failed",
-      "added_at": "2026-12-20T16:15:00+00:00",
-      "num_verified": true,
-      "error": "download_failed",
-      "last_try": "2026-12-22T16:53:14.431807+00:00"
-    },
-    {
-      "name": "الوصال",
-      "num": 20,
-      "url": "https://www.youtube.com/watch?v=5pf29lb5ehw",
-      "urls": [
-        "https://www.youtube.com/watch?v=5pf29lb5ehw"
-      ],
-      "poster": "",
-      "category": "مسلسلات تركية مدبلجة",
-      "source": "youtube-tabii-dubbed",
-      "status": "failed",
-      "added_at": "2026-12-20T16:15:00+00:00",
-      "num_verified": true,
-      "error": "download_failed",
-      "last_try": "2026-12-22T16:53:14.431810+00:00"
-    },
-    {
-      "name": "الوصال",
-      "num": 21,
-      "url": "https://www.youtube.com/watch?v=w_YuBSzJ7D8",
-      "urls": [
-        "https://www.youtube.com/watch?v=w_YuBSzJ7D8"
-      ],
-      "poster": "",
-      "category": "مسلسلات تركية مدبلجة",
-      "source": "youtube-tabii-dubbed",
-      "status": "failed",
-      "added_at": "2026-12-20T16:15:00+00:00",
-      "num_verified": true,
-      "error": "download_failed",
-      "last_try": "2026-12-22T16:53:14.431812+00:00"
-    },
-    {
-      "name": "الوصال",
-      "num": 22,
-      "url": "https://www.youtube.com/watch?v=xEkx8k_Dq1g",
-      "urls": [
-        "https://www.youtube.com/watch?v=xEkx8k_Dq1g"
-      ],
-      "poster": "",
-      "category": "مسلسلات تركية مدبلجة",
-      "source": "youtube-tabii-dubbed",
-      "status": "failed",
-      "added_at": "2026-12-20T16:15:00+00:00",
-      "num_verified": true,
-      "error": "download_failed",
-      "last_try": "2026-12-22T16:53:14.431814+00:00"
-    },
-    {
-      "name": "الوصال",
-      "num": 23,
-      "url": "https://www.youtube.com/watch?v=efU48PlNhAU",
-      "urls": [
-        "https://www.youtube.com/watch?v=efU48PlNhAU"
-      ],
-      "poster": "",
-      "category": "مسلسلات تركية مدبلجة",
-      "source": "youtube-tabii-dubbed",
-      "status": "failed",
-      "added_at": "2026-12-20T16:15:00+00:00",
-      "num_verified": true,
-      "error": "download_failed",
-      "last_try": "2026-12-22T16:53:14.431817+00:00"
-    },
-    {
-      "name": "الوصال",
-      "num": 24,
-      "url": "https://www.youtube.com/watch?v=t6WZiYModNo",
-      "urls": [
-        "https://www.youtube.com/watch?v=t6WZiYModNo"
-      ],
-      "poster": "",
-      "category": "مسلسلات تركية مدبلجة",
-      "source": "youtube-tabii-dubbed",
-      "status": "failed",
-      "added_at": "2026-12-20T16:15:00+00:00",
-      "num_verified": true,
-      "error": "download_failed",
-      "last_try": "2026-12-22T16:53:14.431820+00:00"
-    },
-    {
-      "name": "الوصال",
-      "num": 25,
-      "url": "https://www.youtube.com/watch?v=G8wRgWuuqnM",
-      "urls": [
-        "https://www.youtube.com/watch?v=G8wRgWuuqnM"
-      ],
-      "poster": "",
-      "category": "مسلسلات تركية مدبلجة",
-      "source": "youtube-tabii-dubbed",
-      "status": "failed",
-      "added_at": "2026-12-20T16:15:00+00:00",
-      "num_verified": true,
-      "error": "download_failed",
-      "last_try": "2026-12-22T16:53:14.431823+00:00"
-    },
-    {
-      "name": "الوصال",
-      "num": 26,
-      "url": "https://www.youtube.com/watch?v=ATOgE5s9tws",
-      "urls": [
-        "https://www.youtube.com/watch?v=ATOgE5s9tws"
-      ],
-      "poster": "",
-      "category": "مسلسلات تركية مدبلجة",
-      "source": "youtube-tabii-dubbed",
-      "status": "failed",
-      "added_at": "2026-12-20T16:15:00+00:00",
-      "num_verified": true,
-      "error": "download_failed",
-      "last_try": "2026-12-22T16:53:14.431826+00:00"
-    },
-    {
-      "name": "الوصال",
-      "num": 27,
-      "url": "https://www.youtube.com/watch?v=xYgMtdRN6xw",
-      "urls": [
-        "https://www.youtube.com/watch?v=xYgMtdRN6xw"
-      ],
-      "poster": "",
-      "category": "مسلسلات تركية مدبلجة",
-      "source": "youtube-tabii-dubbed",
-      "status": "failed",
-      "added_at": "2026-12-20T16:15:00+00:00",
-      "num_verified": true,
-      "error": "download_failed",
-      "last_try": "2026-12-22T16:53:14.431828+00:00"
-    },
-    {
-      "name": "الوصال",
-      "num": 28,
-      "url": "https://www.youtube.com/watch?v=aEZySaGY504",
-      "urls": [
-        "https://www.youtube.com/watch?v=aEZySaGY504"
-      ],
-      "poster": "",
-      "category": "مسلسلات تركية مدبلجة",
-      "source": "youtube-tabii-dubbed",
-      "status": "failed",
-      "added_at": "2026-12-20T16:15:00+00:00",
-      "num_verified": true,
-      "error": "download_failed",
-      "last_try": "2026-12-22T16:53:14.431830+00:00"
-    },
-    {
-      "name": "الوصال",
-      "num": 29,
-      "url": "https://www.youtube.com/watch?v=caqmLoCzrJM",
-      "urls": [
-        "https://www.youtube.com/watch?v=caqmLoCzrJM"
-      ],
-      "poster": "",
-      "category": "مسلسلات تركية مدبلجة",
-      "source": "youtube-tabii-dubbed",
-      "status": "failed",
-      "added_at": "2026-12-20T16:15:00+00:00",
-      "num_verified": true,
-      "error": "download_failed",
-      "last_try": "2026-12-22T16:53:14.431832+00:00"
-    },
-    {
-      "name": "الوصال",
-      "num": 30,
-      "url": "https://www.youtube.com/watch?v=zq6nxZrKbIs",
-      "urls": [
-        "https://www.youtube.com/watch?v=zq6nxZrKbIs"
-      ],
-      "poster": "",
-      "category": "مسلسلات تركية مدبلجة",
-      "source": "youtube-tabii-dubbed",
-      "status": "failed",
-      "added_at": "2026-12-20T16:15:00+00:00",
-      "num_verified": true,
-      "error": "download_failed",
-      "last_try": "2026-12-22T16:53:14.431835+00:00"
-    }
-  ],
-  "updated_at": "2026-12-22T16:53:14.431841+00:00"
+ "items": [
+  {
+   "name": "الوريث",
+   "num": 3,
+   "url": "https://u.3seq.com/video/modablaj-veliaht-episode-03-ylyo/",
+   "urls": [
+    "https://u.3seq.com/video/modablaj-veliaht-episode-03-ylyo/",
+    "https://cima4u.works/%d9%85%d8%b3%d9%84%d8%b3%d9%84-%d8%a7%d9%84%d9%88%d8%b1%d9%8a%d8%ab-%d8%a7%d9%84%d8%ac%d8%b2%d8%a1-%d8%a7%d9%84%d8%a7%d9%88%d9%84-%d8%a7%d9%84%d8%ad%d9%84%d9%82%d8%a9-3-%d9%85%d8%af%d8%a8%d9%84%d8%ac/"
+   ],
+   "poster": "",
+   "category": "مسلسلات تركية مدبلجة",
+   "source": "u3seq-dubbed",
+   "status": "failed",
+   "added_at": "2026-12-20T15:45:00+00:00",
+   "num_verified": true,
+   "requeued_from": "https://laroza1.monster/video.php?vid=3f7740a66",
+   "requeued_at": "2026-12-20T19:00:48.332959+00:00",
+   "error": "download_failed",
+   "last_try": "2026-12-21T18:37:42.116040+00:00"
+  },
+  {
+   "name": "الوريث",
+   "num": 4,
+   "url": "https://u.3seq.com/video/modablaj-veliaht-episode-04-deop/",
+   "urls": [
+    "https://u.3seq.com/video/modablaj-veliaht-episode-04-deop/",
+    "https://cima4u.works/%d9%85%d8%b3%d9%84%d8%b3%d9%84-%d8%a7%d9%84%d9%88%d8%b1%d9%8a%d8%ab-%d8%a7%d9%84%d8%ac%d8%b2%d8%a1-%d8%a7%d9%84%d8%a7%d9%88%d9%84-%d8%a7%d9%84%d8%ad%d9%84%d9%82%d8%a9-4-%d9%85%d8%af%d8%a8%d9%84%d8%ac/"
+   ],
+   "poster": "",
+   "category": "مسلسلات تركية مدبلجة",
+   "source": "u3seq-dubbed",
+   "status": "failed",
+   "added_at": "2026-12-20T15:45:00+00:00",
+   "num_verified": true,
+   "requeued_from": "https://laroza1.monster/video.php?vid=e81e99886",
+   "requeued_at": "2026-12-20T19:00:48.332975+00:00",
+   "error": "download_failed",
+   "last_try": "2026-12-21T18:37:42.116051+00:00"
+  },
+  {
+   "name": "الوريث",
+   "num": 5,
+   "url": "https://u.3seq.com/video/modablaj-veliaht-episode-05-jtqw/",
+   "urls": [
+    "https://u.3seq.com/video/modablaj-veliaht-episode-05-jtqw/",
+    "https://cima4u.works/%d9%85%d8%b3%d9%84%d8%b3%d9%84-%d8%a7%d9%84%d9%88%d8%b1%d9%8a%d8%ab-%d8%a7%d9%84%d8%ac%d8%b2%d8%a1-%d8%a7%d9%84%d8%a7%d9%88%d9%84-%d8%a7%d9%84%d8%ad%d9%84%d9%82%d8%a9-5-%d9%85%d8%af%d8%a8%d9%84%d8%ac/"
+   ],
+   "poster": "",
+   "category": "مسلسلات تركية مدبلجة",
+   "source": "u3seq-dubbed",
+   "status": "failed",
+   "added_at": "2026-12-20T15:45:00+00:00",
+   "num_verified": true,
+   "requeued_from": "https://laroza1.monster/video.php?vid=7dbb877b0",
+   "requeued_at": "2026-12-20T19:00:48.332989+00:00",
+   "error": "download_failed",
+   "last_try": "2026-12-21T18:37:42.116055+00:00"
+  },
+  {
+   "name": "الوريث",
+   "num": 6,
+   "url": "https://u.3seq.com/video/modablaj-veliaht-episode-06-s3yh/",
+   "urls": [
+    "https://u.3seq.com/video/modablaj-veliaht-episode-06-s3yh/",
+    "https://cima4u.works/%d9%85%d8%b3%d9%84%d8%b3%d9%84-%d8%a7%d9%84%d9%88%d8%b1%d9%8a%d8%ab-%d8%a7%d9%84%d8%ac%d8%b2%d8%a1-%d8%a7%d9%84%d8%a7%d9%88%d9%84-%d8%a7%d9%84%d8%ad%d9%84%d9%82%d8%a9-6-%d9%85%d8%af%d8%a8%d9%84%d8%ac/"
+   ],
+   "poster": "",
+   "category": "مسلسلات تركية مدبلجة",
+   "source": "u3seq-dubbed",
+   "status": "failed",
+   "added_at": "2026-12-20T15:45:00+00:00",
+   "num_verified": true,
+   "requeued_from": "https://laroza1.monster/video.php?vid=e8e415f98",
+   "requeued_at": "2026-12-20T19:00:48.333002+00:00",
+   "error": "download_failed",
+   "last_try": "2026-12-21T18:37:42.116058+00:00"
+  },
+  {
+   "name": "الوريث",
+   "num": 7,
+   "url": "https://u.3seq.com/video/modablaj-veliaht-episode-07/",
+   "urls": [
+    "https://u.3seq.com/video/modablaj-veliaht-episode-07/",
+    "https://cima4u.works/%d9%85%d8%b3%d9%84%d8%b3%d9%84-%d8%a7%d9%84%d9%88%d8%b1%d9%8a%d8%ab-%d8%a7%d9%84%d8%ac%d8%b2%d8%a1-%d8%a7%d9%84%d8%a7%d9%88%d9%84-%d8%a7%d9%84%d8%ad%d9%84%d9%82%d8%a9-7-%d9%85%d8%af%d8%a8%d9%84%d8%ac/"
+   ],
+   "poster": "",
+   "category": "مسلسلات تركية مدبلجة",
+   "source": "u3seq-dubbed",
+   "status": "failed",
+   "added_at": "2026-12-20T15:45:00+00:00",
+   "num_verified": true,
+   "requeued_from": "https://laroza1.monster/video.php?vid=51a17a64a",
+   "requeued_at": "2026-12-20T19:00:48.333015+00:00",
+   "error": "download_failed",
+   "last_try": "2026-12-21T18:37:42.116061+00:00"
+  },
+  {
+   "name": "الوريث",
+   "num": 8,
+   "url": "https://u.3seq.com/video/modablaj-veliaht-episode-08/",
+   "urls": [
+    "https://u.3seq.com/video/modablaj-veliaht-episode-08/",
+    "https://cima4u.works/%d9%85%d8%b3%d9%84%d8%b3%d9%84-%d8%a7%d9%84%d9%88%d8%b1%d9%8a%d8%ab-%d8%a7%d9%84%d8%ac%d8%b2%d8%a1-%d8%a7%d9%84%d8%a7%d9%88%d9%84-%d8%a7%d9%84%d8%ad%d9%84%d9%82%d8%a9-8-%d9%85%d8%af%d8%a8%d9%84%d8%ac/"
+   ],
+   "poster": "",
+   "category": "مسلسلات تركية مدبلجة",
+   "source": "u3seq-dubbed",
+   "status": "failed",
+   "added_at": "2026-12-20T15:45:00+00:00",
+   "num_verified": true,
+   "requeued_from": "https://laroza1.monster/video.php?vid=5a542056c",
+   "requeued_at": "2026-12-20T19:00:48.333027+00:00",
+   "error": "download_failed",
+   "last_try": "2026-12-21T18:37:42.116064+00:00"
+  },
+  {
+   "name": "الوريث",
+   "num": 14,
+   "url": "https://u.3seq.com/video/modablaj-veliaht-episode-14/",
+   "urls": [
+    "https://u.3seq.com/video/modablaj-veliaht-episode-14/",
+    "https://cima4u.works/%d9%85%d8%b3%d9%84%d8%b3%d9%84-%d8%a7%d9%84%d9%88%d8%b1%d9%8a%d8%ab-%d8%a7%d9%84%d8%ac%d8%b2%d8%a1-%d8%a7%d9%84%d8%a7%d9%88%d9%84-%d8%a7%d9%84%d8%ad%d9%84%d9%82%d8%a9-14-%d9%85%d8%af%d8%a8%d9%84%d8%ac/"
+   ],
+   "poster": "",
+   "category": "مسلسلات تركية مدبلجة",
+   "source": "u3seq-dubbed",
+   "status": "failed",
+   "added_at": "2026-12-20T15:45:00+00:00",
+   "num_verified": true,
+   "requeued_from": "https://laroza1.monster/video.php?vid=b58ee0efe",
+   "requeued_at": "2026-12-20T19:00:48.333102+00:00",
+   "error": "download_failed",
+   "last_try": "2026-12-21T18:37:42.116066+00:00"
+  },
+  {
+   "name": "الوريث",
+   "num": 15,
+   "url": "https://u.3seq.com/video/modablaj-veliaht-episode-15/",
+   "urls": [
+    "https://u.3seq.com/video/modablaj-veliaht-episode-15/",
+    "https://cima4u.works/%d9%85%d8%b3%d9%84%d8%b3%d9%84-%d8%a7%d9%84%d9%88%d8%b1%d9%8a%d8%ab-%d8%a7%d9%84%d8%ac%d8%b2%d8%a1-%d8%a7%d9%84%d8%a7%d9%88%d9%84-%d8%a7%d9%84%d8%ad%d9%84%d9%82%d8%a9-15-%d9%85%d8%af%d8%a8%d9%84%d8%ac/"
+   ],
+   "poster": "",
+   "category": "مسلسلات تركية مدبلجة",
+   "source": "u3seq-dubbed",
+   "status": "failed",
+   "added_at": "2026-12-20T15:45:00+00:00",
+   "num_verified": true,
+   "requeued_from": "https://laroza1.monster/video.php?vid=095c08143",
+   "requeued_at": "2026-12-20T19:00:48.333123+00:00",
+   "error": "download_failed",
+   "last_try": "2026-12-21T18:37:42.116068+00:00"
+  },
+  {
+   "name": "الوصال",
+   "num": 1,
+   "url": "https://www.youtube.com/watch?v=RT33eHsT5SI",
+   "urls": [
+    "https://www.youtube.com/watch?v=RT33eHsT5SI"
+   ],
+   "poster": "",
+   "category": "مسلسلات تركية مدبلجة",
+   "source": "youtube-tabii-dubbed",
+   "status": "failed",
+   "added_at": "2026-12-20T16:15:00+00:00",
+   "num_verified": true,
+   "error": "download_failed",
+   "last_try": "2026-12-22T16:53:14.431735+00:00"
+  },
+  {
+   "name": "الوصال",
+   "num": 2,
+   "url": "https://www.youtube.com/watch?v=fHLatXIpETM",
+   "urls": [
+    "https://www.youtube.com/watch?v=fHLatXIpETM"
+   ],
+   "poster": "",
+   "category": "مسلسلات تركية مدبلجة",
+   "source": "youtube-tabii-dubbed",
+   "status": "failed",
+   "added_at": "2026-12-20T16:15:00+00:00",
+   "num_verified": true,
+   "error": "download_failed",
+   "last_try": "2026-12-22T16:53:14.431747+00:00"
+  },
+  {
+   "name": "الوصال",
+   "num": 3,
+   "url": "https://www.youtube.com/watch?v=GGluWeso3Ho",
+   "urls": [
+    "https://www.youtube.com/watch?v=GGluWeso3Ho"
+   ],
+   "poster": "",
+   "category": "مسلسلات تركية مدبلجة",
+   "source": "youtube-tabii-dubbed",
+   "status": "failed",
+   "added_at": "2026-12-20T16:15:00+00:00",
+   "num_verified": true,
+   "error": "download_failed",
+   "last_try": "2026-12-22T16:53:14.431749+00:00"
+  },
+  {
+   "name": "الوصال",
+   "num": 4,
+   "url": "https://www.youtube.com/watch?v=a8f_9JNmlII",
+   "urls": [
+    "https://www.youtube.com/watch?v=a8f_9JNmlII"
+   ],
+   "poster": "",
+   "category": "مسلسلات تركية مدبلجة",
+   "source": "youtube-tabii-dubbed",
+   "status": "failed",
+   "added_at": "2026-12-20T16:15:00+00:00",
+   "num_verified": true,
+   "error": "download_failed",
+   "last_try": "2026-12-22T16:53:14.431752+00:00"
+  },
+  {
+   "name": "الوصال",
+   "num": 5,
+   "url": "https://www.youtube.com/watch?v=70wWIXkQWoQ",
+   "urls": [
+    "https://www.youtube.com/watch?v=70wWIXkQWoQ"
+   ],
+   "poster": "",
+   "category": "مسلسلات تركية مدبلجة",
+   "source": "youtube-tabii-dubbed",
+   "status": "failed",
+   "added_at": "2026-12-20T16:15:00+00:00",
+   "num_verified": true,
+   "error": "download_failed",
+   "last_try": "2026-12-22T16:53:14.431755+00:00"
+  },
+  {
+   "name": "الوصال",
+   "num": 6,
+   "url": "https://www.youtube.com/watch?v=kMamutn69Ps",
+   "urls": [
+    "https://www.youtube.com/watch?v=kMamutn69Ps"
+   ],
+   "poster": "",
+   "category": "مسلسلات تركية مدبلجة",
+   "source": "youtube-tabii-dubbed",
+   "status": "failed",
+   "added_at": "2026-12-20T16:15:00+00:00",
+   "num_verified": true,
+   "error": "download_failed",
+   "last_try": "2026-12-22T16:53:14.431758+00:00"
+  },
+  {
+   "name": "الوصال",
+   "num": 7,
+   "url": "https://www.youtube.com/watch?v=-d02KJiXJNs",
+   "urls": [
+    "https://www.youtube.com/watch?v=-d02KJiXJNs"
+   ],
+   "poster": "",
+   "category": "مسلسلات تركية مدبلجة",
+   "source": "youtube-tabii-dubbed",
+   "status": "failed",
+   "added_at": "2026-12-20T16:15:00+00:00",
+   "num_verified": true,
+   "error": "download_failed",
+   "last_try": "2026-12-22T16:53:14.431760+00:00"
+  },
+  {
+   "name": "الوصال",
+   "num": 8,
+   "url": "https://www.youtube.com/watch?v=mfr69pd5Zss",
+   "urls": [
+    "https://www.youtube.com/watch?v=mfr69pd5Zss"
+   ],
+   "poster": "",
+   "category": "مسلسلات تركية مدبلجة",
+   "source": "youtube-tabii-dubbed",
+   "status": "failed",
+   "added_at": "2026-12-20T16:15:00+00:00",
+   "num_verified": true,
+   "error": "download_failed",
+   "last_try": "2026-12-22T16:53:14.431762+00:00"
+  },
+  {
+   "name": "الوصال",
+   "num": 9,
+   "url": "https://www.youtube.com/watch?v=hwdgG7nqJUM",
+   "urls": [
+    "https://www.youtube.com/watch?v=hwdgG7nqJUM"
+   ],
+   "poster": "",
+   "category": "مسلسلات تركية مدبلجة",
+   "source": "youtube-tabii-dubbed",
+   "status": "failed",
+   "added_at": "2026-12-20T16:15:00+00:00",
+   "num_verified": true,
+   "error": "download_failed",
+   "last_try": "2026-12-22T16:53:14.431764+00:00"
+  },
+  {
+   "name": "الوصال",
+   "num": 10,
+   "url": "https://www.youtube.com/watch?v=wsRac-QMLhI",
+   "urls": [
+    "https://www.youtube.com/watch?v=wsRac-QMLhI"
+   ],
+   "poster": "",
+   "category": "مسلسلات تركية مدبلجة",
+   "source": "youtube-tabii-dubbed",
+   "status": "failed",
+   "added_at": "2026-12-20T16:15:00+00:00",
+   "num_verified": true,
+   "error": "download_failed",
+   "last_try": "2026-12-22T16:53:14.431766+00:00"
+  },
+  {
+   "name": "الوصال",
+   "num": 11,
+   "url": "https://www.youtube.com/watch?v=ZIKK-cHgAfU",
+   "urls": [
+    "https://www.youtube.com/watch?v=ZIKK-cHgAfU"
+   ],
+   "poster": "",
+   "category": "مسلسلات تركية مدبلجة",
+   "source": "youtube-tabii-dubbed",
+   "status": "failed",
+   "added_at": "2026-12-20T16:15:00+00:00",
+   "num_verified": true,
+   "error": "download_failed",
+   "last_try": "2026-12-22T16:53:14.431768+00:00"
+  },
+  {
+   "name": "الوصال",
+   "num": 12,
+   "url": "https://www.youtube.com/watch?v=7yqSs0llXc4",
+   "urls": [
+    "https://www.youtube.com/watch?v=7yqSs0llXc4"
+   ],
+   "poster": "",
+   "category": "مسلسلات تركية مدبلجة",
+   "source": "youtube-tabii-dubbed",
+   "status": "failed",
+   "added_at": "2026-12-20T16:15:00+00:00",
+   "num_verified": true,
+   "error": "download_failed",
+   "last_try": "2026-12-22T16:53:14.431770+00:00"
+  },
+  {
+   "name": "الوصال",
+   "num": 13,
+   "url": "https://www.youtube.com/watch?v=D_FwW74zE_8",
+   "urls": [
+    "https://www.youtube.com/watch?v=D_FwW74zE_8"
+   ],
+   "poster": "",
+   "category": "مسلسلات تركية مدبلجة",
+   "source": "youtube-tabii-dubbed",
+   "status": "failed",
+   "added_at": "2026-12-20T16:15:00+00:00",
+   "num_verified": true,
+   "error": "download_failed",
+   "last_try": "2026-12-22T16:53:14.431772+00:00"
+  },
+  {
+   "name": "الوصال",
+   "num": 14,
+   "url": "https://www.youtube.com/watch?v=5M-ukbXhADw",
+   "urls": [
+    "https://www.youtube.com/watch?v=5M-ukbXhADw"
+   ],
+   "poster": "",
+   "category": "مسلسلات تركية مدبلجة",
+   "source": "youtube-tabii-dubbed",
+   "status": "failed",
+   "added_at": "2026-12-20T16:15:00+00:00",
+   "num_verified": true,
+   "error": "download_failed",
+   "last_try": "2026-12-22T16:53:14.431775+00:00"
+  },
+  {
+   "name": "الوصال",
+   "num": 15,
+   "url": "https://www.youtube.com/watch?v=jPstdAJTmsk",
+   "urls": [
+    "https://www.youtube.com/watch?v=jPstdAJTmsk"
+   ],
+   "poster": "",
+   "category": "مسلسلات تركية مدبلجة",
+   "source": "youtube-tabii-dubbed",
+   "status": "failed",
+   "added_at": "2026-12-20T16:15:00+00:00",
+   "num_verified": true,
+   "error": "download_failed",
+   "last_try": "2026-12-22T16:53:14.431777+00:00"
+  },
+  {
+   "name": "الوصال",
+   "num": 16,
+   "url": "https://www.youtube.com/watch?v=W_s3PmwFjT8",
+   "urls": [
+    "https://www.youtube.com/watch?v=W_s3PmwFjT8"
+   ],
+   "poster": "",
+   "category": "مسلسلات تركية مدبلجة",
+   "source": "youtube-tabii-dubbed",
+   "status": "failed",
+   "added_at": "2026-12-20T16:15:00+00:00",
+   "num_verified": true,
+   "error": "download_failed",
+   "last_try": "2026-12-22T16:53:14.431780+00:00"
+  },
+  {
+   "name": "الوصال",
+   "num": 17,
+   "url": "https://www.youtube.com/watch?v=lDAb7w43Khs",
+   "urls": [
+    "https://www.youtube.com/watch?v=lDAb7w43Khs"
+   ],
+   "poster": "",
+   "category": "مسلسلات تركية مدبلجة",
+   "source": "youtube-tabii-dubbed",
+   "status": "failed",
+   "added_at": "2026-12-20T16:15:00+00:00",
+   "num_verified": true,
+   "error": "download_failed",
+   "last_try": "2026-12-22T16:53:14.431782+00:00"
+  },
+  {
+   "name": "الوصال",
+   "num": 18,
+   "url": "https://www.youtube.com/watch?v=wC9H1a9zVW8",
+   "urls": [
+    "https://www.youtube.com/watch?v=wC9H1a9zVW8"
+   ],
+   "poster": "",
+   "category": "مسلسلات تركية مدبلجة",
+   "source": "youtube-tabii-dubbed",
+   "status": "failed",
+   "added_at": "2026-12-20T16:15:00+00:00",
+   "num_verified": true,
+   "error": "download_failed",
+   "last_try": "2026-12-22T16:53:14.431784+00:00"
+  },
+  {
+   "name": "الوصال",
+   "num": 19,
+   "url": "https://www.youtube.com/watch?v=rYZVqakuI_8",
+   "urls": [
+    "https://www.youtube.com/watch?v=rYZVqakuI_8"
+   ],
+   "poster": "",
+   "category": "مسلسلات تركية مدبلجة",
+   "source": "youtube-tabii-dubbed",
+   "status": "failed",
+   "added_at": "2026-12-20T16:15:00+00:00",
+   "num_verified": true,
+   "error": "download_failed",
+   "last_try": "2026-12-22T16:53:14.431807+00:00"
+  },
+  {
+   "name": "الوصال",
+   "num": 20,
+   "url": "https://www.youtube.com/watch?v=5pf29lb5ehw",
+   "urls": [
+    "https://www.youtube.com/watch?v=5pf29lb5ehw"
+   ],
+   "poster": "",
+   "category": "مسلسلات تركية مدبلجة",
+   "source": "youtube-tabii-dubbed",
+   "status": "failed",
+   "added_at": "2026-12-20T16:15:00+00:00",
+   "num_verified": true,
+   "error": "download_failed",
+   "last_try": "2026-12-22T16:53:14.431810+00:00"
+  },
+  {
+   "name": "الوصال",
+   "num": 21,
+   "url": "https://www.youtube.com/watch?v=w_YuBSzJ7D8",
+   "urls": [
+    "https://www.youtube.com/watch?v=w_YuBSzJ7D8"
+   ],
+   "poster": "",
+   "category": "مسلسلات تركية مدبلجة",
+   "source": "youtube-tabii-dubbed",
+   "status": "failed",
+   "added_at": "2026-12-20T16:15:00+00:00",
+   "num_verified": true,
+   "error": "download_failed",
+   "last_try": "2026-12-22T16:53:14.431812+00:00"
+  },
+  {
+   "name": "الوصال",
+   "num": 22,
+   "url": "https://www.youtube.com/watch?v=xEkx8k_Dq1g",
+   "urls": [
+    "https://www.youtube.com/watch?v=xEkx8k_Dq1g"
+   ],
+   "poster": "",
+   "category": "مسلسلات تركية مدبلجة",
+   "source": "youtube-tabii-dubbed",
+   "status": "failed",
+   "added_at": "2026-12-20T16:15:00+00:00",
+   "num_verified": true,
+   "error": "download_failed",
+   "last_try": "2026-12-22T16:53:14.431814+00:00"
+  },
+  {
+   "name": "الوصال",
+   "num": 23,
+   "url": "https://www.youtube.com/watch?v=efU48PlNhAU",
+   "urls": [
+    "https://www.youtube.com/watch?v=efU48PlNhAU"
+   ],
+   "poster": "",
+   "category": "مسلسلات تركية مدبلجة",
+   "source": "youtube-tabii-dubbed",
+   "status": "failed",
+   "added_at": "2026-12-20T16:15:00+00:00",
+   "num_verified": true,
+   "error": "download_failed",
+   "last_try": "2026-12-22T16:53:14.431817+00:00"
+  },
+  {
+   "name": "الوصال",
+   "num": 24,
+   "url": "https://www.youtube.com/watch?v=t6WZiYModNo",
+   "urls": [
+    "https://www.youtube.com/watch?v=t6WZiYModNo"
+   ],
+   "poster": "",
+   "category": "مسلسلات تركية مدبلجة",
+   "source": "youtube-tabii-dubbed",
+   "status": "failed",
+   "added_at": "2026-12-20T16:15:00+00:00",
+   "num_verified": true,
+   "error": "download_failed",
+   "last_try": "2026-12-22T16:53:14.431820+00:00"
+  },
+  {
+   "name": "الوصال",
+   "num": 25,
+   "url": "https://www.youtube.com/watch?v=G8wRgWuuqnM",
+   "urls": [
+    "https://www.youtube.com/watch?v=G8wRgWuuqnM"
+   ],
+   "poster": "",
+   "category": "مسلسلات تركية مدبلجة",
+   "source": "youtube-tabii-dubbed",
+   "status": "failed",
+   "added_at": "2026-12-20T16:15:00+00:00",
+   "num_verified": true,
+   "error": "download_failed",
+   "last_try": "2026-12-22T16:53:14.431823+00:00"
+  },
+  {
+   "name": "الوصال",
+   "num": 26,
+   "url": "https://www.youtube.com/watch?v=ATOgE5s9tws",
+   "urls": [
+    "https://www.youtube.com/watch?v=ATOgE5s9tws"
+   ],
+   "poster": "",
+   "category": "مسلسلات تركية مدبلجة",
+   "source": "youtube-tabii-dubbed",
+   "status": "failed",
+   "added_at": "2026-12-20T16:15:00+00:00",
+   "num_verified": true,
+   "error": "download_failed",
+   "last_try": "2026-12-22T16:53:14.431826+00:00"
+  },
+  {
+   "name": "الوصال",
+   "num": 27,
+   "url": "https://www.youtube.com/watch?v=xYgMtdRN6xw",
+   "urls": [
+    "https://www.youtube.com/watch?v=xYgMtdRN6xw"
+   ],
+   "poster": "",
+   "category": "مسلسلات تركية مدبلجة",
+   "source": "youtube-tabii-dubbed",
+   "status": "failed",
+   "added_at": "2026-12-20T16:15:00+00:00",
+   "num_verified": true,
+   "error": "download_failed",
+   "last_try": "2026-12-22T16:53:14.431828+00:00"
+  },
+  {
+   "name": "الوصال",
+   "num": 28,
+   "url": "https://www.youtube.com/watch?v=aEZySaGY504",
+   "urls": [
+    "https://www.youtube.com/watch?v=aEZySaGY504"
+   ],
+   "poster": "",
+   "category": "مسلسلات تركية مدبلجة",
+   "source": "youtube-tabii-dubbed",
+   "status": "failed",
+   "added_at": "2026-12-20T16:15:00+00:00",
+   "num_verified": true,
+   "error": "download_failed",
+   "last_try": "2026-12-22T16:53:14.431830+00:00"
+  },
+  {
+   "name": "الوصال",
+   "num": 29,
+   "url": "https://www.youtube.com/watch?v=caqmLoCzrJM",
+   "urls": [
+    "https://www.youtube.com/watch?v=caqmLoCzrJM"
+   ],
+   "poster": "",
+   "category": "مسلسلات تركية مدبلجة",
+   "source": "youtube-tabii-dubbed",
+   "status": "failed",
+   "added_at": "2026-12-20T16:15:00+00:00",
+   "num_verified": true,
+   "error": "download_failed",
+   "last_try": "2026-12-22T16:53:14.431832+00:00"
+  },
+  {
+   "name": "الوصال",
+   "num": 30,
+   "url": "https://www.youtube.com/watch?v=zq6nxZrKbIs",
+   "urls": [
+    "https://www.youtube.com/watch?v=zq6nxZrKbIs"
+   ],
+   "poster": "",
+   "category": "مسلسلات تركية مدبلجة",
+   "source": "youtube-tabii-dubbed",
+   "status": "failed",
+   "added_at": "2026-12-20T16:15:00+00:00",
+   "num_verified": true,
+   "error": "download_failed",
+   "last_try": "2026-12-22T16:53:14.431835+00:00"
+  }
+ ],
+ "updated_at": "2026-12-22T17:53:35.523903+00:00"
 }
