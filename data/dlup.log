@@ -1,4 +1,4 @@
-# steplog dlup — pid 3669
+# steplog dlup — pid 4376
 📝 السجل: data/dlup.log
 ⚠️ فشل تطبيق قائمة المنع: ModuleNotFoundError No module named 'fix_numbering'
    ⚠️ إعادة التوجيه للمدبلج: cannot import name 'requeue_dubbed' from 'tools' (/home/runner/work/so/so/tools/__init__.py)
@@ -6,7 +6,7 @@
 ║          شوف — Download + Upload (dlup)            ║
 ╚══════════════════════════════════════════════════════════╝
 ✅ الإعدادات صحيحة
-🎯 العمل النشط: الوصال | التصنيف: مسلسلات تركية مدبلجة | حلقات معلقة: 30
+🎯 ملاذ أخير — رفع من العمل الوحيد المتاح: الوريث | متبقٍ 8
 
 ════════════════════════════════════════════════════════════
 📡 [الخطوة 1] فحص قنوات Telegram أولاً...
@@ -21,490 +21,53 @@
 [Uploader] 🎯 هدف الرفع: ShoofCima (@shoofcima → -1003538733863)
 
 ════════════════════════════════════════════════════════════
-🎬 العمل: الوصال | التصنيف: مسلسلات تركية مدبلجة | حجم الدفعة: 1
+🎬 العمل: الوريث | التصنيف: مسلسلات تركية مدبلجة | حجم الدفعة: 1
 ════════════════════════════════════════════════════════════
-   ⚠️ تنبيه: لا يوجد بوستر مسجل للعمل «الوصال» — سيستمر الرفع مع الميتاداتا المتاحة.
+   ⚠️ تنبيه: لا يوجد بوستر مسجل للعمل «الوريث» — سيستمر الرفع مع الميتاداتا المتاحة.
 
-📦 دفعة: حلقات [1] (متبقٍ بعد الدفعة 29)
-   ⬇️  تنزيل الدفعة (1)...
-    ↳ تحميل ep001...
-   🎯 المصدر: u3seq
-   🔎 1 مرشّح (يُجرَّب تكيّفياً)
-   ▶️  [1/1] accounts.google.com · redirect/ytdlp
-      [yt-dlp]
-      ⚠️ yt-dlp: %3Dtrue%26app%3Ddesktop%26hl%3Dar%26next%3D%252Fsignin_passive%26feature%3Dpassive&dsh=S-1340806720:1797957894753839&flowEntry=ServiceLogin&flowName=GlifWebSignIn&hl=ar&rhlk=js&rrk=47&service=youtube
-
-   ❌ فشلت كل المرشّحات (1)
-    ⚠️ فشل
-   ⚠️ حلقة 1: فشل تنزيل — تخطٍّ
-   ⚠️  فشل التحميل 31 مرات — سنكمل بقية حلقات العمل.
-   ⚠️ لم ينجح تنزيل أي عنصر في هذه الدفعة — استبعاد الفاشل والمتابعة للحلقات التالية.
-   🚀 تم دفع الموقع إلى GitHub
-
-📦 دفعة: حلقات [2] (متبقٍ بعد الدفعة 28)
-   ⬇️  تنزيل الدفعة (1)...
-    ↳ تحميل ep002...
-   🎯 المصدر: u3seq
-   🔎 1 مرشّح (يُجرَّب تكيّفياً)
-   ▶️  [1/1] accounts.google.com · redirect/ytdlp
-      [yt-dlp]
-      ⚠️ yt-dlp: %3Dtrue%26app%3Ddesktop%26hl%3Dar%26next%3D%252Fsignin_passive%26feature%3Dpassive&dsh=S-1340806720:1797957915126048&flowEntry=ServiceLogin&flowName=GlifWebSignIn&hl=ar&rhlk=js&rrk=47&service=youtube
-
-   ❌ فشلت كل المرشّحات (1)
-    ⚠️ فشل
-   ⚠️ حلقة 2: فشل تنزيل — تخطٍّ
-   ⚠️  فشل التحميل 32 مرات — سنكمل بقية حلقات العمل.
-   ⚠️ لم ينجح تنزيل أي عنصر في هذه الدفعة — استبعاد الفاشل والمتابعة للحلقات التالية.
-   🚀 تم دفع الموقع إلى GitHub
-
-📦 دفعة: حلقات [3] (متبقٍ بعد الدفعة 27)
+📦 دفعة: حلقات [3] (متبقٍ بعد الدفعة 7)
    ⬇️  تنزيل الدفعة (1)...
     ↳ تحميل ep003...
    🎯 المصدر: u3seq
-   🔎 1 مرشّح (يُجرَّب تكيّفياً)
-   ▶️  [1/1] accounts.google.com · redirect/ytdlp
-      [yt-dlp]
-      ⚠️ yt-dlp: n%3Dtrue%26app%3Ddesktop%26hl%3Dar%26next%3D%252Fsignin_passive%26feature%3Dpassive&dsh=S-283950145:1797957931827966&flowEntry=ServiceLogin&flowName=GlifWebSignIn&hl=ar&rhlk=js&rrk=47&service=youtube
-
-   ❌ فشلت كل المرشّحات (1)
-    ⚠️ فشل
-   ⚠️ حلقة 3: فشل تنزيل — تخطٍّ
-   ⚠️  فشل التحميل 33 مرات — سنكمل بقية حلقات العمل.
-   ⚠️ لم ينجح تنزيل أي عنصر في هذه الدفعة — استبعاد الفاشل والمتابعة للحلقات التالية.
-   🚀 تم دفع الموقع إلى GitHub
-
-📦 دفعة: حلقات [4] (متبقٍ بعد الدفعة 26)
-   ⬇️  تنزيل الدفعة (1)...
-    ↳ تحميل ep004...
-   🎯 المصدر: u3seq
-   🔎 1 مرشّح (يُجرَّب تكيّفياً)
-   ▶️  [1/1] accounts.google.com · redirect/ytdlp
-      [yt-dlp]
-      ⚠️ yt-dlp: n%3Dtrue%26app%3Ddesktop%26hl%3Dar%26next%3D%252Fsignin_passive%26feature%3Dpassive&dsh=S-671004696:1797957948791486&flowEntry=ServiceLogin&flowName=GlifWebSignIn&hl=ar&rhlk=js&rrk=47&service=youtube
-
-   ❌ فشلت كل المرشّحات (1)
-    ⚠️ فشل
-   ⚠️ حلقة 4: فشل تنزيل — تخطٍّ
-   ⚠️  فشل التحميل 34 مرات — سنكمل بقية حلقات العمل.
-   ⚠️ لم ينجح تنزيل أي عنصر في هذه الدفعة — استبعاد الفاشل والمتابعة للحلقات التالية.
-   🚀 تم دفع الموقع إلى GitHub
-
-📦 دفعة: حلقات [5] (متبقٍ بعد الدفعة 25)
-   ⬇️  تنزيل الدفعة (1)...
-    ↳ تحميل ep005...
-   🎯 المصدر: u3seq
-   🔎 1 مرشّح (يُجرَّب تكيّفياً)
-   ▶️  [1/1] accounts.google.com · redirect/ytdlp
-      [yt-dlp]
-      ⚠️ yt-dlp: n%3Dtrue%26app%3Ddesktop%26hl%3Dar%26next%3D%252Fsignin_passive%26feature%3Dpassive&dsh=S-283950145:1797957965783593&flowEntry=ServiceLogin&flowName=GlifWebSignIn&hl=ar&rhlk=js&rrk=47&service=youtube
-
-   ❌ فشلت كل المرشّحات (1)
-    ⚠️ فشل
-   ⚠️ حلقة 5: فشل تنزيل — تخطٍّ
-   ⚠️  فشل التحميل 35 مرات — سنكمل بقية حلقات العمل.
-   ⚠️ لم ينجح تنزيل أي عنصر في هذه الدفعة — استبعاد الفاشل والمتابعة للحلقات التالية.
-   🚀 تم دفع الموقع إلى GitHub
-
-📦 دفعة: حلقات [6] (متبقٍ بعد الدفعة 24)
-   ⬇️  تنزيل الدفعة (1)...
-    ↳ تحميل ep006...
-   🎯 المصدر: u3seq
-   🔎 1 مرشّح (يُجرَّب تكيّفياً)
-   ▶️  [1/1] accounts.google.com · redirect/ytdlp
-      [yt-dlp]
-      ⚠️ yt-dlp: n%3Dtrue%26app%3Ddesktop%26hl%3Dar%26next%3D%252Fsignin_passive%26feature%3Dpassive&dsh=S-434784188:1797957983353585&flowEntry=ServiceLogin&flowName=GlifWebSignIn&hl=ar&rhlk=js&rrk=47&service=youtube
-
-   ❌ فشلت كل المرشّحات (1)
-    ⚠️ فشل
-   ⚠️ حلقة 6: فشل تنزيل — تخطٍّ
-   ⚠️  فشل التحميل 36 مرات — سنكمل بقية حلقات العمل.
-   ⚠️ لم ينجح تنزيل أي عنصر في هذه الدفعة — استبعاد الفاشل والمتابعة للحلقات التالية.
-   🚀 تم دفع الموقع إلى GitHub
-
-📦 دفعة: حلقات [7] (متبقٍ بعد الدفعة 23)
-   ⬇️  تنزيل الدفعة (1)...
-    ↳ تحميل ep007...
-   🎯 المصدر: u3seq
-   🔎 1 مرشّح (يُجرَّب تكيّفياً)
-   ▶️  [1/1] accounts.google.com · redirect/ytdlp
-      [yt-dlp]
-      ⚠️ yt-dlp: n%3Dtrue%26app%3Ddesktop%26hl%3Dar%26next%3D%252Fsignin_passive%26feature%3Dpassive&dsh=S-434784188:1797958000509576&flowEntry=ServiceLogin&flowName=GlifWebSignIn&hl=ar&rhlk=js&rrk=47&service=youtube
-
-   ❌ فشلت كل المرشّحات (1)
-    ⚠️ فشل
-   ⚠️ حلقة 7: فشل تنزيل — تخطٍّ
-   ⚠️  فشل التحميل 37 مرات — سنكمل بقية حلقات العمل.
-   ⚠️ لم ينجح تنزيل أي عنصر في هذه الدفعة — استبعاد الفاشل والمتابعة للحلقات التالية.
-   🚀 تم دفع الموقع إلى GitHub
-
-📦 دفعة: حلقات [8] (متبقٍ بعد الدفعة 22)
-   ⬇️  تنزيل الدفعة (1)...
-    ↳ تحميل ep008...
-   🎯 المصدر: u3seq
-   🔎 1 مرشّح (يُجرَّب تكيّفياً)
-   ▶️  [1/1] accounts.google.com · redirect/ytdlp
-      [yt-dlp]
-      ⚠️ yt-dlp: n%3Dtrue%26app%3Ddesktop%26hl%3Dar%26next%3D%252Fsignin_passive%26feature%3Dpassive&dsh=S-671004696:1797958016880624&flowEntry=ServiceLogin&flowName=GlifWebSignIn&hl=ar&rhlk=js&rrk=47&service=youtube
-
-   ❌ فشلت كل المرشّحات (1)
-    ⚠️ فشل
-   ⚠️ حلقة 8: فشل تنزيل — تخطٍّ
-   ⚠️  فشل التحميل 38 مرات — سنكمل بقية حلقات العمل.
-   ⚠️ لم ينجح تنزيل أي عنصر في هذه الدفعة — استبعاد الفاشل والمتابعة للحلقات التالية.
-   🚀 تم دفع الموقع إلى GitHub
-
-📦 دفعة: حلقات [9] (متبقٍ بعد الدفعة 21)
-   ⬇️  تنزيل الدفعة (1)...
-    ↳ تحميل ep009...
-   🎯 المصدر: u3seq
-   🔎 1 مرشّح (يُجرَّب تكيّفياً)
-   ▶️  [1/1] accounts.google.com · redirect/ytdlp
-      [yt-dlp]
-      ⚠️ yt-dlp: in%3Dtrue%26app%3Ddesktop%26hl%3Dar%26next%3D%252Fsignin_passive%26feature%3Dpassive&dsh=S655373970:1797958033702473&flowEntry=ServiceLogin&flowName=GlifWebSignIn&hl=ar&rhlk=js&rrk=47&service=youtube
-
-   ❌ فشلت كل المرشّحات (1)
-    ⚠️ فشل
-   ⚠️ حلقة 9: فشل تنزيل — تخطٍّ
-   ⚠️  فشل التحميل 39 مرات — سنكمل بقية حلقات العمل.
-   ⚠️ لم ينجح تنزيل أي عنصر في هذه الدفعة — استبعاد الفاشل والمتابعة للحلقات التالية.
-   🚀 تم دفع الموقع إلى GitHub
-
-📦 دفعة: حلقات [10] (متبقٍ بعد الدفعة 20)
-   ⬇️  تنزيل الدفعة (1)...
-    ↳ تحميل ep010...
-   🎯 المصدر: u3seq
-   🔎 1 مرشّح (يُجرَّب تكيّفياً)
-   ▶️  [1/1] accounts.google.com · redirect/ytdlp
-      [yt-dlp]
-      ⚠️ yt-dlp: %3Dtrue%26app%3Ddesktop%26hl%3Dar%26next%3D%252Fsignin_passive%26feature%3Dpassive&dsh=S-1340806720:1797958050029597&flowEntry=ServiceLogin&flowName=GlifWebSignIn&hl=ar&rhlk=js&rrk=47&service=youtube
-
-   ❌ فشلت كل المرشّحات (1)
-    ⚠️ فشل
-   ⚠️ حلقة 10: فشل تنزيل — تخطٍّ
-   ⚠️  فشل التحميل 40 مرات — سنكمل بقية حلقات العمل.
-   ⚠️ لم ينجح تنزيل أي عنصر في هذه الدفعة — استبعاد الفاشل والمتابعة للحلقات التالية.
-   🚀 تم دفع الموقع إلى GitHub
-
-📦 دفعة: حلقات [11] (متبقٍ بعد الدفعة 19)
-   ⬇️  تنزيل الدفعة (1)...
-    ↳ تحميل ep011...
-   🎯 المصدر: u3seq
-   🔎 1 مرشّح (يُجرَّب تكيّفياً)
-   ▶️  [1/1] accounts.google.com · redirect/ytdlp
-      [yt-dlp]
-      ⚠️ yt-dlp: n%3Dtrue%26app%3Ddesktop%26hl%3Dar%26next%3D%252Fsignin_passive%26feature%3Dpassive&dsh=S-217594433:1797958066509025&flowEntry=ServiceLogin&flowName=GlifWebSignIn&hl=ar&rhlk=js&rrk=47&service=youtube
-
-   ❌ فشلت كل المرشّحات (1)
-    ⚠️ فشل
-   ⚠️ حلقة 11: فشل تنزيل — تخطٍّ
-   ⚠️  فشل التحميل 41 مرات — سنكمل بقية حلقات العمل.
-   ⚠️ لم ينجح تنزيل أي عنصر في هذه الدفعة — استبعاد الفاشل والمتابعة للحلقات التالية.
-   🚀 تم دفع الموقع إلى GitHub
-
-📦 دفعة: حلقات [12] (متبقٍ بعد الدفعة 18)
-   ⬇️  تنزيل الدفعة (1)...
-    ↳ تحميل ep012...
-   🎯 المصدر: u3seq
-   🔎 1 مرشّح (يُجرَّب تكيّفياً)
-   ▶️  [1/1] accounts.google.com · redirect/ytdlp
-      [yt-dlp]
-      ⚠️ yt-dlp: n%3Dtrue%26app%3Ddesktop%26hl%3Dar%26next%3D%252Fsignin_passive%26feature%3Dpassive&dsh=S1125246854:1797958082269070&flowEntry=ServiceLogin&flowName=GlifWebSignIn&hl=ar&rhlk=js&rrk=47&service=youtube
-
-   ❌ فشلت كل المرشّحات (1)
-    ⚠️ فشل
-   ⚠️ حلقة 12: فشل تنزيل — تخطٍّ
-   ⚠️  فشل التحميل 42 مرات — سنكمل بقية حلقات العمل.
-   ⚠️ لم ينجح تنزيل أي عنصر في هذه الدفعة — استبعاد الفاشل والمتابعة للحلقات التالية.
-   🚀 تم دفع الموقع إلى GitHub
-
-📦 دفعة: حلقات [13] (متبقٍ بعد الدفعة 17)
-   ⬇️  تنزيل الدفعة (1)...
-    ↳ تحميل ep013...
-   🎯 المصدر: u3seq
-   🔎 1 مرشّح (يُجرَّب تكيّفياً)
-   ▶️  [1/1] accounts.google.com · redirect/ytdlp
-      [yt-dlp]
-      ⚠️ yt-dlp: n%3Dtrue%26app%3Ddesktop%26hl%3Dar%26next%3D%252Fsignin_passive%26feature%3Dpassive&dsh=S-217594433:1797958098413268&flowEntry=ServiceLogin&flowName=GlifWebSignIn&hl=ar&rhlk=js&rrk=47&service=youtube
-
-   ❌ فشلت كل المرشّحات (1)
-    ⚠️ فشل
-   ⚠️ حلقة 13: فشل تنزيل — تخطٍّ
-   ⚠️  فشل التحميل 43 مرات — سنكمل بقية حلقات العمل.
-   ⚠️ لم ينجح تنزيل أي عنصر في هذه الدفعة — استبعاد الفاشل والمتابعة للحلقات التالية.
-   🚀 تم دفع الموقع إلى GitHub
-
-📦 دفعة: حلقات [14] (متبقٍ بعد الدفعة 16)
-   ⬇️  تنزيل الدفعة (1)...
-    ↳ تحميل ep014...
-   🎯 المصدر: u3seq
-   🔎 1 مرشّح (يُجرَّب تكيّفياً)
-   ▶️  [1/1] accounts.google.com · redirect/ytdlp
-      [yt-dlp]
-      ⚠️ yt-dlp: in%3Dtrue%26app%3Ddesktop%26hl%3Dar%26next%3D%252Fsignin_passive%26feature%3Dpassive&dsh=S507218356:1797958114651529&flowEntry=ServiceLogin&flowName=GlifWebSignIn&hl=ar&rhlk=js&rrk=47&service=youtube
-
-   ❌ فشلت كل المرشّحات (1)
-    ⚠️ فشل
-   ⚠️ حلقة 14: فشل تنزيل — تخطٍّ
-   ⚠️  فشل التحميل 44 مرات — سنكمل بقية حلقات العمل.
-   ⚠️ لم ينجح تنزيل أي عنصر في هذه الدفعة — استبعاد الفاشل والمتابعة للحلقات التالية.
-   🚀 تم دفع الموقع إلى GitHub
-
-📦 دفعة: حلقات [15] (متبقٍ بعد الدفعة 15)
-   ⬇️  تنزيل الدفعة (1)...
-    ↳ تحميل ep015...
-   🎯 المصدر: u3seq
-   🔎 1 مرشّح (يُجرَّب تكيّفياً)
-   ▶️  [1/1] accounts.google.com · redirect/ytdlp
-      [yt-dlp]
-      ⚠️ yt-dlp: in%3Dtrue%26app%3Ddesktop%26hl%3Dar%26next%3D%252Fsignin_passive%26feature%3Dpassive&dsh=S507218356:1797958131450975&flowEntry=ServiceLogin&flowName=GlifWebSignIn&hl=ar&rhlk=js&rrk=47&service=youtube
-
-   ❌ فشلت كل المرشّحات (1)
-    ⚠️ فشل
-   ⚠️ حلقة 15: فشل تنزيل — تخطٍّ
-   ⚠️  فشل التحميل 45 مرات — سنكمل بقية حلقات العمل.
-   ⚠️ لم ينجح تنزيل أي عنصر في هذه الدفعة — استبعاد الفاشل والمتابعة للحلقات التالية.
-   🚀 تم دفع الموقع إلى GitHub
-
-📦 دفعة: حلقات [16] (متبقٍ بعد الدفعة 14)
-   ⬇️  تنزيل الدفعة (1)...
-    ↳ تحميل ep016...
-   🎯 المصدر: u3seq
-   🔎 1 مرشّح (يُجرَّب تكيّفياً)
-   ▶️  [1/1] accounts.google.com · redirect/ytdlp
-      [yt-dlp]
-      ⚠️ yt-dlp: n%3Dtrue%26app%3Ddesktop%26hl%3Dar%26next%3D%252Fsignin_passive%26feature%3Dpassive&dsh=S-217594433:1797958148882155&flowEntry=ServiceLogin&flowName=GlifWebSignIn&hl=ar&rhlk=js&rrk=47&service=youtube
-
-   ❌ فشلت كل المرشّحات (1)
-    ⚠️ فشل
-   ⚠️ حلقة 16: فشل تنزيل — تخطٍّ
-   ⚠️  فشل التحميل 46 مرات — سنكمل بقية حلقات العمل.
-   ⚠️ لم ينجح تنزيل أي عنصر في هذه الدفعة — استبعاد الفاشل والمتابعة للحلقات التالية.
-   🚀 تم دفع الموقع إلى GitHub
-
-📦 دفعة: حلقات [17] (متبقٍ بعد الدفعة 13)
-   ⬇️  تنزيل الدفعة (1)...
-    ↳ تحميل ep017...
-   🎯 المصدر: u3seq
-   🔎 1 مرشّح (يُجرَّب تكيّفياً)
-   ▶️  [1/1] accounts.google.com · redirect/ytdlp
-      [yt-dlp]
-      ⚠️ yt-dlp: n%3Dtrue%26app%3Ddesktop%26hl%3Dar%26next%3D%252Fsignin_passive%26feature%3Dpassive&dsh=S1093112387:1797958164985216&flowEntry=ServiceLogin&flowName=GlifWebSignIn&hl=ar&rhlk=js&rrk=47&service=youtube
-
-   ❌ فشلت كل المرشّحات (1)
-    ⚠️ فشل
-   ⚠️ حلقة 17: فشل تنزيل — تخطٍّ
-   ⚠️  فشل التحميل 47 مرات — سنكمل بقية حلقات العمل.
-   ⚠️ لم ينجح تنزيل أي عنصر في هذه الدفعة — استبعاد الفاشل والمتابعة للحلقات التالية.
-   🚀 تم دفع الموقع إلى GitHub
-
-📦 دفعة: حلقات [18] (متبقٍ بعد الدفعة 12)
-   ⬇️  تنزيل الدفعة (1)...
-    ↳ تحميل ep018...
-   🎯 المصدر: u3seq
-   🔎 1 مرشّح (يُجرَّب تكيّفياً)
-   ▶️  [1/1] accounts.google.com · redirect/ytdlp
-      [yt-dlp]
-      ⚠️ yt-dlp: n%3Dtrue%26app%3Ddesktop%26hl%3Dar%26next%3D%252Fsignin_passive%26feature%3Dpassive&dsh=S-718013324:1797958180346448&flowEntry=ServiceLogin&flowName=GlifWebSignIn&hl=ar&rhlk=js&rrk=47&service=youtube
-
-   ❌ فشلت كل المرشّحات (1)
-    ⚠️ فشل
-   ⚠️ حلقة 18: فشل تنزيل — تخطٍّ
-   ⚠️  فشل التحميل 48 مرات — سنكمل بقية حلقات العمل.
-   ⚠️ لم ينجح تنزيل أي عنصر في هذه الدفعة — استبعاد الفاشل والمتابعة للحلقات التالية.
-   🚀 تم دفع الموقع إلى GitHub
-
-📦 دفعة: حلقات [19] (متبقٍ بعد الدفعة 11)
-   ⬇️  تنزيل الدفعة (1)...
-    ↳ تحميل ep019...
-   🎯 المصدر: u3seq
-   🔎 1 مرشّح (يُجرَّب تكيّفياً)
-   ▶️  [1/1] accounts.google.com · redirect/ytdlp
-      [yt-dlp]
-      ⚠️ yt-dlp: n%3Dtrue%26app%3Ddesktop%26hl%3Dar%26next%3D%252Fsignin_passive%26feature%3Dpassive&dsh=S-217594433:1797958196080341&flowEntry=ServiceLogin&flowName=GlifWebSignIn&hl=ar&rhlk=js&rrk=47&service=youtube
-
-   ❌ فشلت كل المرشّحات (1)
-    ⚠️ فشل
-   ⚠️ حلقة 19: فشل تنزيل — تخطٍّ
-   ⚠️  فشل التحميل 49 مرات — سنكمل بقية حلقات العمل.
-   ⚠️ لم ينجح تنزيل أي عنصر في هذه الدفعة — استبعاد الفاشل والمتابعة للحلقات التالية.
-   🚀 تم دفع الموقع إلى GitHub
-
-📦 دفعة: حلقات [20] (متبقٍ بعد الدفعة 10)
-   ⬇️  تنزيل الدفعة (1)...
-    ↳ تحميل ep020...
-   🎯 المصدر: u3seq
-   🔎 1 مرشّح (يُجرَّب تكيّفياً)
-   ▶️  [1/1] accounts.google.com · redirect/ytdlp
-      [yt-dlp]
-      ⚠️ yt-dlp: in%3Dtrue%26app%3Ddesktop%26hl%3Dar%26next%3D%252Fsignin_passive%26feature%3Dpassive&dsh=S507218356:1797958212803836&flowEntry=ServiceLogin&flowName=GlifWebSignIn&hl=ar&rhlk=js&rrk=47&service=youtube
-
-   ❌ فشلت كل المرشّحات (1)
-    ⚠️ فشل
-   ⚠️ حلقة 20: فشل تنزيل — تخطٍّ
-   ⚠️  فشل التحميل 50 مرات — سنكمل بقية حلقات العمل.
-   ⚠️ لم ينجح تنزيل أي عنصر في هذه الدفعة — استبعاد الفاشل والمتابعة للحلقات التالية.
-   🚀 تم دفع الموقع إلى GitHub
-
-📦 دفعة: حلقات [21] (متبقٍ بعد الدفعة 9)
-   ⬇️  تنزيل الدفعة (1)...
-    ↳ تحميل ep021...
-   🎯 المصدر: u3seq
-   🔎 1 مرشّح (يُجرَّب تكيّفياً)
-   ▶️  [1/1] accounts.google.com · redirect/ytdlp
-      [yt-dlp]
-      ⚠️ yt-dlp: n%3Dtrue%26app%3Ddesktop%26hl%3Dar%26next%3D%252Fsignin_passive%26feature%3Dpassive&dsh=S-217594433:1797958228441971&flowEntry=ServiceLogin&flowName=GlifWebSignIn&hl=ar&rhlk=js&rrk=47&service=youtube
-
-   ❌ فشلت كل المرشّحات (1)
-    ⚠️ فشل
-   ⚠️ حلقة 21: فشل تنزيل — تخطٍّ
-   ⚠️  فشل التحميل 51 مرات — سنكمل بقية حلقات العمل.
-   ⚠️ لم ينجح تنزيل أي عنصر في هذه الدفعة — استبعاد الفاشل والمتابعة للحلقات التالية.
-   🚀 تم دفع الموقع إلى GitHub
-
-📦 دفعة: حلقات [22] (متبقٍ بعد الدفعة 8)
-   ⬇️  تنزيل الدفعة (1)...
-    ↳ تحميل ep022...
-   🎯 المصدر: u3seq
-   🔎 1 مرشّح (يُجرَّب تكيّفياً)
-   ▶️  [1/1] accounts.google.com · redirect/ytdlp
-      [yt-dlp]
-      ⚠️ yt-dlp: n%3Dtrue%26app%3Ddesktop%26hl%3Dar%26next%3D%252Fsignin_passive%26feature%3Dpassive&dsh=S1093112387:1797958244451160&flowEntry=ServiceLogin&flowName=GlifWebSignIn&hl=ar&rhlk=js&rrk=47&service=youtube
-
-   ❌ فشلت كل المرشّحات (1)
-    ⚠️ فشل
-   ⚠️ حلقة 22: فشل تنزيل — تخطٍّ
-   ⚠️  فشل التحميل 52 مرات — سنكمل بقية حلقات العمل.
-   ⚠️ لم ينجح تنزيل أي عنصر في هذه الدفعة — استبعاد الفاشل والمتابعة للحلقات التالية.
-   🚀 تم دفع الموقع إلى GitHub
-
-📦 دفعة: حلقات [23] (متبقٍ بعد الدفعة 7)
-   ⬇️  تنزيل الدفعة (1)...
-    ↳ تحميل ep023...
-   🎯 المصدر: u3seq
-   🔎 1 مرشّح (يُجرَّب تكيّفياً)
-   ▶️  [1/1] accounts.google.com · redirect/ytdlp
-      [yt-dlp]
-      ⚠️ yt-dlp: n%3Dtrue%26app%3Ddesktop%26hl%3Dar%26next%3D%252Fsignin_passive%26feature%3Dpassive&dsh=S-718013324:1797958260342064&flowEntry=ServiceLogin&flowName=GlifWebSignIn&hl=ar&rhlk=js&rrk=47&service=youtube
-
-   ❌ فشلت كل المرشّحات (1)
-    ⚠️ فشل
-   ⚠️ حلقة 23: فشل تنزيل — تخطٍّ
-   ⚠️  فشل التحميل 53 مرات — سنكمل بقية حلقات العمل.
-   ⚠️ لم ينجح تنزيل أي عنصر في هذه الدفعة — استبعاد الفاشل والمتابعة للحلقات التالية.
-   🚀 تم دفع الموقع إلى GitHub
-
-📦 دفعة: حلقات [24] (متبقٍ بعد الدفعة 6)
-   ⬇️  تنزيل الدفعة (1)...
-    ↳ تحميل ep024...
-   🎯 المصدر: u3seq
-   🔎 1 مرشّح (يُجرَّب تكيّفياً)
-   ▶️  [1/1] accounts.google.com · redirect/ytdlp
-      [yt-dlp]
-      ⚠️ yt-dlp: n%3Dtrue%26app%3Ddesktop%26hl%3Dar%26next%3D%252Fsignin_passive%26feature%3Dpassive&dsh=S-217594433:1797958276302196&flowEntry=ServiceLogin&flowName=GlifWebSignIn&hl=ar&rhlk=js&rrk=47&service=youtube
-
-   ❌ فشلت كل المرشّحات (1)
-    ⚠️ فشل
-   ⚠️ حلقة 24: فشل تنزيل — تخطٍّ
-   ⚠️  فشل التحميل 54 مرات — سنكمل بقية حلقات العمل.
-   ⚠️ لم ينجح تنزيل أي عنصر في هذه الدفعة — استبعاد الفاشل والمتابعة للحلقات التالية.
-   🚀 تم دفع الموقع إلى GitHub
-
-📦 دفعة: حلقات [25] (متبقٍ بعد الدفعة 5)
-   ⬇️  تنزيل الدفعة (1)...
-    ↳ تحميل ep025...
-   🎯 المصدر: u3seq
-   🔎 1 مرشّح (يُجرَّب تكيّفياً)
-   ▶️  [1/1] accounts.google.com · redirect/ytdlp
-      [yt-dlp]
-      ⚠️ yt-dlp: n%3Dtrue%26app%3Ddesktop%26hl%3Dar%26next%3D%252Fsignin_passive%26feature%3Dpassive&dsh=S-718013324:1797958291911299&flowEntry=ServiceLogin&flowName=GlifWebSignIn&hl=ar&rhlk=js&rrk=47&service=youtube
-
-   ❌ فشلت كل المرشّحات (1)
-    ⚠️ فشل
-   ⚠️ حلقة 25: فشل تنزيل — تخطٍّ
-   ⚠️  فشل التحميل 55 مرات — سنكمل بقية حلقات العمل.
-   ⚠️ لم ينجح تنزيل أي عنصر في هذه الدفعة — استبعاد الفاشل والمتابعة للحلقات التالية.
-   🚀 تم دفع الموقع إلى GitHub
-
-📦 دفعة: حلقات [26] (متبقٍ بعد الدفعة 4)
-   ⬇️  تنزيل الدفعة (1)...
-    ↳ تحميل ep026...
-   🎯 المصدر: u3seq
-   🔎 1 مرشّح (يُجرَّب تكيّفياً)
-   ▶️  [1/1] accounts.google.com · redirect/ytdlp
-      [yt-dlp]
-      ⚠️ yt-dlp: n%3Dtrue%26app%3Ddesktop%26hl%3Dar%26next%3D%252Fsignin_passive%26feature%3Dpassive&dsh=S-217594433:1797958308736761&flowEntry=ServiceLogin&flowName=GlifWebSignIn&hl=ar&rhlk=js&rrk=47&service=youtube
-
-   ❌ فشلت كل المرشّحات (1)
-    ⚠️ فشل
-   ⚠️ حلقة 26: فشل تنزيل — تخطٍّ
-   ⚠️  فشل التحميل 56 مرات — سنكمل بقية حلقات العمل.
-   ⚠️ لم ينجح تنزيل أي عنصر في هذه الدفعة — استبعاد الفاشل والمتابعة للحلقات التالية.
-   🚀 تم دفع الموقع إلى GitHub
-
-📦 دفعة: حلقات [27] (متبقٍ بعد الدفعة 3)
-   ⬇️  تنزيل الدفعة (1)...
-    ↳ تحميل ep027...
-   🎯 المصدر: u3seq
-   🔎 1 مرشّح (يُجرَّب تكيّفياً)
-   ▶️  [1/1] accounts.google.com · redirect/ytdlp
-      [yt-dlp]
-      ⚠️ yt-dlp: n%3Dtrue%26app%3Ddesktop%26hl%3Dar%26next%3D%252Fsignin_passive%26feature%3Dpassive&dsh=S-217594433:1797958326116271&flowEntry=ServiceLogin&flowName=GlifWebSignIn&hl=ar&rhlk=js&rrk=47&service=youtube
-
-   ❌ فشلت كل المرشّحات (1)
-    ⚠️ فشل
-   ⚠️ حلقة 27: فشل تنزيل — تخطٍّ
-   ⚠️  فشل التحميل 57 مرات — سنكمل بقية حلقات العمل.
-   ⚠️ لم ينجح تنزيل أي عنصر في هذه الدفعة — استبعاد الفاشل والمتابعة للحلقات التالية.
-   🚀 تم دفع الموقع إلى GitHub
-
-📦 دفعة: حلقات [28] (متبقٍ بعد الدفعة 2)
-   ⬇️  تنزيل الدفعة (1)...
-    ↳ تحميل ep028...
-   🎯 المصدر: u3seq
-   🔎 1 مرشّح (يُجرَّب تكيّفياً)
-   ▶️  [1/1] accounts.google.com · redirect/ytdlp
-      [yt-dlp]
-      ⚠️ yt-dlp: in%3Dtrue%26app%3Ddesktop%26hl%3Dar%26next%3D%252Fsignin_passive%26feature%3Dpassive&dsh=S507218356:1797958342574789&flowEntry=ServiceLogin&flowName=GlifWebSignIn&hl=ar&rhlk=js&rrk=47&service=youtube
-
-   ❌ فشلت كل المرشّحات (1)
-    ⚠️ فشل
-   ⚠️ حلقة 28: فشل تنزيل — تخطٍّ
-   ⚠️  فشل التحميل 58 مرات — سنكمل بقية حلقات العمل.
-   ⚠️ لم ينجح تنزيل أي عنصر في هذه الدفعة — استبعاد الفاشل والمتابعة للحلقات التالية.
-   🚀 تم دفع الموقع إلى GitHub
-
-📦 دفعة: حلقات [29] (متبقٍ بعد الدفعة 1)
-   ⬇️  تنزيل الدفعة (1)...
-    ↳ تحميل ep029...
-   🎯 المصدر: u3seq
-   🔎 1 مرشّح (يُجرَّب تكيّفياً)
-   ▶️  [1/1] accounts.google.com · redirect/ytdlp
-      [yt-dlp]
-      ⚠️ yt-dlp: in%3Dtrue%26app%3Ddesktop%26hl%3Dar%26next%3D%252Fsignin_passive%26feature%3Dpassive&dsh=S507218356:1797958358501986&flowEntry=ServiceLogin&flowName=GlifWebSignIn&hl=ar&rhlk=js&rrk=47&service=youtube
-
-   ❌ فشلت كل المرشّحات (1)
-    ⚠️ فشل
-   ⚠️ حلقة 29: فشل تنزيل — تخطٍّ
-   ⚠️  فشل التحميل 59 مرات — سنكمل بقية حلقات العمل.
-   ⚠️ لم ينجح تنزيل أي عنصر في هذه الدفعة — استبعاد الفاشل والمتابعة للحلقات التالية.
-   🚀 تم دفع الموقع إلى GitHub
-
-📦 دفعة: حلقات [30] (متبقٍ بعد الدفعة 0)
-   ⬇️  تنزيل الدفعة (1)...
-    ↳ تحميل ep030...
-   🎯 المصدر: u3seq
-   🔎 1 مرشّح (يُجرَّب تكيّفياً)
-   ▶️  [1/1] accounts.google.com · redirect/ytdlp
-      [yt-dlp]
-      ⚠️ yt-dlp: n%3Dtrue%26app%3Ddesktop%26hl%3Dar%26next%3D%252Fsignin_passive%26feature%3Dpassive&dsh=S1125246854:1797958374867674&flowEntry=ServiceLogin&flowName=GlifWebSignIn&hl=ar&rhlk=js&rrk=47&service=youtube
-
-   ❌ فشلت كل المرشّحات (1)
-    ⚠️ فشل
-   ⚠️ حلقة 30: فشل تنزيل — تخطٍّ
-   ⚠️  فشل التحميل 60 مرات — سنكمل بقية حلقات العمل.
-   ⚠️ لم ينجح تنزيل أي عنصر في هذه الدفعة — استبعاد الفاشل والمتابعة للحلقات التالية.
-   🚀 تم دفع الموقع إلى GitHub
-⏸️  توقّف مؤقت في «الوصال»: 30 حلقة فشلت في هذه الدورة — ستعاد في دورة لاحقة
-   🚀 تم دفع الموقع إلى GitHub
-
-⏱️  انتهى في 8.3د | ✅ 0 حلقة مرفوعة | ❌ 30 فشل | متبقٍّ 38
+   [vidsp] real m3u8: https://s29.cdn-vids.xyz/hls2/01/00033/a7m7pu9jewfq_o/master.m3u8?t=SKaxYVeKDJNevpqoffJXGaxm1z0p4y3UmPspybXuRy
+   🔎 3 مرشّح (يُجرَّب تكيّفياً)
+   ▶️  [1/3] v.vidsp.net · vidsp_player/m3u8
+      ℹ️ variant واحد فقط (480p@477kbps) — نستخدمه مباشرة
+      📋 860 مقطع — فحص أول مقطع...
+      ✅ السيرفر يسمح بالتنزيل
+         ↳ 81703KB 4s (19365 KB/s) [128/860 seg]
+         ↳ 155285KB 10s (16292 KB/s) [256/860 seg]
+         ↳ 247810KB 15s (16715 KB/s) [384/860 seg]
+         ↳ 344040KB 19s (17762 KB/s) [512/860 seg]
+         ↳ 428816KB 24s (17742 KB/s) [640/860 seg]
+         ↳ 518891KB 29s (17620 KB/s) [768/860 seg]
+         ↳ 593335KB 34s (17213 KB/s) [860/860 seg]
+      🔗 دمج 860 مقطع (binary)...
+         ↳ 100/860
+         ↳ 200/860
+         ↳ 300/860
+         ↳ 400/860
+         ↳ 500/860
+         ↳ 600/860
+         ↳ 700/860
+         ↳ 800/860
+      ✅ دمج ثنائي: 579.4MB في 0.2s
+      📼 تحويل TS → MP4...
+      ✅ remux: 558.2MB في 4.4s
+      ✅ تنزيل: 558.2MB
+    📦 558.2MB
+   📈 رفع سقف الحجم 100→110MB (مدة 143 دقيقة تحتاج بتريت أعلى)
+   ⏱️  المدة: 143 دقيقة | الحجم: 558.2MB | الحد: 110MB
+   🎯 بتريت الفيديو المستهدف: 64 kbps (لضمان ≤ 110MB)
+   🎬 240p CRF=28 (ultrafast, threads=4)
+   🗜️  [1/2] 240p CRF=28 maxrate=64k (558.2MB → ?)
+   ✅ 558.2→108.6MB في 366s
+    ✅ ep003.mp4 (108.6MB)
+   ⬆️  رفع الدفعة (1 ملف جاهز)...
+   ✔️  [1/1] حلقة 3: جاهزة للرفع (108.6MB)
+   🔍 فحص الفيديو قبل الرفع...
+   ✅ صالح: h264+aac, 426x240, 8593s
+   📤 «الوريث الحلقة 3» | 108.6MB | 426x240 | 8593s
+   ✅ msg_id=4799
+   ✅ [1/1] حلقة 3 رُفعت — 108.6MB msg=4799
+   🧹 تنظيف كاش الوريث — ep003
