@@ -1405,16 +1405,21 @@
           "status": "failed",
           "at": "2026-12-22T20:23:05+00:00",
           "err": "download_failed"
+        },
+        "63": {
+          "status": "failed",
+          "at": "2026-12-22T20:23:31+00:00",
+          "err": "download_failed"
         }
       },
       "created_at": "2026-12-21T15:10:48+00:00",
-      "updated_at": "2026-12-22T20:23:05+00:00",
-      "download_fail_count": 62,
-      "last_download_fail_at": "2026-12-22T20:23:05.499878+00:00",
+      "updated_at": "2026-12-22T20:23:31+00:00",
+      "download_fail_count": 63,
+      "last_download_fail_at": "2026-12-22T20:23:31.369234+00:00",
       "upload_fail_count": 0
     }
   },
   "batch_size": 1,
   "paused_manual": false,
-  "updated_at": "2026-12-22T20:23:05+00:00"
+  "updated_at": "2026-12-22T20:23:31+00:00"
 }
