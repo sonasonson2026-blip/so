@@ -1,25 +1,6 @@
 {
   "items": [
     {
-      "name": "الوريث",
-      "num": 15,
-      "url": "https://u.3seq.com/video/modablaj-veliaht-episode-15/",
-      "urls": [
-        "https://u.3seq.com/video/modablaj-veliaht-episode-15/",
-        "https://cima4u.works/%d9%85%d8%b3%d9%84%d8%b3%d9%84-%d8%a7%d9%84%d9%88%d8%b1%d9%8a%d8%ab-%d8%a7%d9%84%d8%ac%d8%b2%d8%a1-%d8%a7%d9%84%d8%a7%d9%88%d9%84-%d8%a7%d9%84%d8%ad%d9%84%d9%82%d8%a9-15-%d9%85%d8%af%d8%a8%d9%84%d8%ac/"
-      ],
-      "poster": "",
-      "category": "مسلسلات تركية مدبلجة",
-      "source": "u3seq-dubbed",
-      "status": "failed",
-      "added_at": "2026-12-20T15:45:00+00:00",
-      "num_verified": true,
-      "requeued_from": "https://laroza1.monster/video.php?vid=095c08143",
-      "requeued_at": "2026-12-20T19:00:48.333123+00:00",
-      "error": "download_failed",
-      "last_try": "2026-12-21T18:37:42.116068+00:00"
-    },
-    {
       "name": "الوصال",
       "num": 1,
       "url": "https://www.youtube.com/watch?v=RT33eHsT5SI",
@@ -500,5 +481,5 @@
       "last_try": "2026-12-22T16:53:14.431835+00:00"
     }
   ],
-  "updated_at": "2026-12-22T19:19:34.260613+00:00"
+  "updated_at": "2026-12-22T19:41:55.922560+00:00"
 }
