@@ -1,0 +1,53 @@
+name: Probe URL (فحص رابط مصدر)
+
+on:
+  workflow_dispatch:
+    inputs:
+      url:
+        description: 'رابط الحلقة لفحصه'
+        required: true
+
+concurrency:
+  group: shoof-probe
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: 📥 Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: 🐍 Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: 'pip'
+
+      - name: 📦 Install deps
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: 🔎 Probe
+        env:
+          URL: ${{ inputs.url }}
+        run: |
+          mkdir -p data
+          timeout 600 python extractor.py "$URL" > data/probe_url.log 2>&1 || true
+          tail -40 data/probe_url.log
+
+      - name: 📄 Commit log
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email 'github-actions[bot]@users.noreply.github.com'
+          git add -f data/probe_url.log
+          git commit -q -m "probe url log $(date -u +%FT%TZ)" || true
+          git pull -q --rebase origin main || true
+          git push -q origin HEAD:main || true
