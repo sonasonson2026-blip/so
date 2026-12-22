@@ -947,7 +947,10 @@ def _ytdlp_simple(url, out_path, referer, cookies=""):
         # Origin فقط عند تطابق النطاق (بعض الـCDN يردّ 403 على Origin المقطوع)
         if _same_host(referer, url):
             base += ["--add-header", f"Origin:{_origin(referer)}"]
-    if config.PROXY_URL:
+    # ★ يوتيوب يحجب مخارج Tor بقوة أكبر من عناوين مراكز البيانات:
+    #   نتجاوز البروكسي ليوتيوب فقط، ونبقيه لبقية المواقع.
+    _is_yt = ('youtube.com' in url or 'youtu.be/' in url)
+    if config.PROXY_URL and not _is_yt:
         base += ["--proxy", config.PROXY_URL]
 
     # ★ نجرّب عدة تشكيلات: (impersonate + generic + allow-unplayable) — أي مصدر بأي طريقة
