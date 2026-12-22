@@ -1,4 +1,4 @@
-# steplog dlup — pid 3955
+# steplog dlup — pid 3669
 📝 السجل: data/dlup.log
 ⚠️ فشل تطبيق قائمة المنع: ModuleNotFoundError No module named 'fix_numbering'
    ⚠️ إعادة التوجيه للمدبلج: cannot import name 'requeue_dubbed' from 'tools' (/home/runner/work/so/so/tools/__init__.py)
@@ -6,7 +6,7 @@
 ║          شوف — Download + Upload (dlup)            ║
 ╚══════════════════════════════════════════════════════════╝
 ✅ الإعدادات صحيحة
-🎯 ملاذ أخير — رفع من العمل الوحيد المتاح: الوريث | متبقٍ 8
+🎯 العمل النشط: الوصال | التصنيف: مسلسلات تركية مدبلجة | حلقات معلقة: 30
 
 ════════════════════════════════════════════════════════════
 📡 [الخطوة 1] فحص قنوات Telegram أولاً...
@@ -21,33 +21,21 @@
 [Uploader] 🎯 هدف الرفع: ShoofCima (@shoofcima → -1003538733863)
 
 ════════════════════════════════════════════════════════════
-🎬 العمل: الوريث | التصنيف: مسلسلات تركية مدبلجة | حجم الدفعة: 1
+🎬 العمل: الوصال | التصنيف: مسلسلات تركية مدبلجة | حجم الدفعة: 1
 ════════════════════════════════════════════════════════════
-   ⚠️ تنبيه: لا يوجد بوستر مسجل للعمل «الوريث» — سيستمر الرفع مع الميتاداتا المتاحة.
+   ⚠️ تنبيه: لا يوجد بوستر مسجل للعمل «الوصال» — سيستمر الرفع مع الميتاداتا المتاحة.
 
-📦 دفعة: حلقات [3] (متبقٍ بعد الدفعة 7)
+📦 دفعة: حلقات [1] (متبقٍ بعد الدفعة 29)
    ⬇️  تنزيل الدفعة (1)...
-    ↳ تحميل ep003...
+    ↳ تحميل ep001...
    🎯 المصدر: u3seq
-   [vidsp] err Command '['node', '/home/runner/work/so/so/vidsp_decrypt.js', '/tmp/tear_foa7o0fv.js', 'jnpih6m63jc4j1yx', 'Ok25Wf8fuVeIk86lm5k4ozjnmcH1O8xP8ob9h504cUjlD30-DAHh35Oa7nycFtuSIbw4E4KTPpr1pONm5pcmKfdXEvvZpAhuInI5YOfuClUi5hplZMdtLTu1dAtF8q88feYZszhIdW5CYqyB2L_NAu8IRtTytNLqdhCGSC8ID_x4POyIrx1x00EaCsNpIrGR1zL1XWnoT6Nn-Rsv4oqTXA', '/tmp/dec_589b0ak0.txt']' returned non-zero exit status 1.
-   🔎 3 مرشّح (يُجرَّب تكيّفياً)
-   ▶️  [1/3] v.vidsp.net · html_m3u8/m3u8
-      ⚠️ لا مقاطع في m3u8
-      [ffmpeg-hls]
-      ⚠️ ffmpeg: Error opening input files: Server returned 403 Forbidden (access denied)
+   🔎 1 مرشّح (يُجرَّب تكيّفياً)
+   ▶️  [1/1] accounts.google.com · redirect/ytdlp
       [yt-dlp]
-      ⚠️ yt-dlp:  [generic] master.m3u8?t=fb1XFbP1i2x9c61jBCG9hJWlw1U3499AvdfqKGNed60&s=1797871034&e=43200&v=289610468&i=0: Unable to download webpage: HTTP Error 403: Forbidden (caused by <HTTPError 403: Forbidden>)
+      ⚠️ yt-dlp: %3Dtrue%26app%3Ddesktop%26hl%3Dar%26next%3D%252Fsignin_passive%26feature%3Dpassive&dsh=S-1340806720:1797957894753839&flowEntry=ServiceLogin&flowName=GlifWebSignIn&hl=ar&rhlk=js&rrk=47&service=youtube
 
-      ♻️ 403 — استخراج رابط موقّع جديد من الصفحة وإعادة المحاولة
-      ⚠️ لا مقاطع في m3u8
-      [ffmpeg-hls]
-      ⚠️ ffmpeg: Error opening input files: Server returned 403 Forbidden (access denied)
-      [yt-dlp]
-      ⚠️ yt-dlp:  [generic] master.m3u8?t=lst7OSdm9QneAzjSOH1wHxE8_eTFO_1fD4A_B3qqK2M&s=1797871063&e=43200&v=289610468&i=0: Unable to download webpage: HTTP Error 403: Forbidden (caused by <HTTPError 403: Forbidden>)
-
-      [yt-dlp]
-      ⚠️ yt-dlp: Command '['yt-dlp', '--no-warnings', '--no-playlist', '--no-part', '--retries', '5', '--fragment-ret
-   ▶️  [2/3] v.vidsp.net · ytdlp/ytdlp
-      [yt-dlp]
-   ⏱️  حلقة 3: تجاوز 900ث — تخطٍّ
-   ⚠️ حلقة 3: فشل تنزيل — تخطٍّ
+   ❌ فشلت كل المرشّحات (1)
+    ⚠️ فشل
+   ⚠️ حلقة 1: فشل تنزيل — تخطٍّ
+   ⚠️  فشل التحميل 31 مرات — سنكمل بقية حلقات العمل.
+   ⚠️ لم ينجح تنزيل أي عنصر في هذه الدفعة — استبعاد الفاشل والمتابعة للحلقات التالية.
