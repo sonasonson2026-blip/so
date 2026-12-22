@@ -44,6 +44,12 @@ jobs:
           if [ -f tools/probe_almesh.py ]; then
             timeout 300 python tools/probe_almesh.py "$URL" >> data/probe_url.log 2>&1 || true
           fi
+          case "$URL" in
+            *youtube.com*|*youtu.be*)
+              if [ -f tools/probe_yt.py ]; then
+                timeout 900 python tools/probe_yt.py "$URL" >> data/probe_url.log 2>&1 || true
+              fi ;;
+          esac
           tail -40 data/probe_url.log
 
       - name: 📄 Commit log
