@@ -51,6 +51,7 @@ jobs:
           git config user.name 'github-actions[bot]'
           git config user.email 'github-actions[bot]@users.noreply.github.com'
           git add -f data/probe_url.log
+          [ -f data/probe_page.html ] && git add -f data/probe_page.html || true
           git commit -q -m "probe url log $(date -u +%FT%TZ)" || true
           git pull -q --rebase origin main || true
           git push -q origin HEAD:main || true
