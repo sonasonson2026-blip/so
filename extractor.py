@@ -378,6 +378,15 @@ def servers_almeshkah(url: str):
         for u in _iframe_srcs(m.group(1) or m.group(2) or ''):
             if u not in embeds:
                 embeds.append(u)
+    # ★ السيرفر الأساسي يظهر كـ <link itemprop="embedUrl" href="...">
+    for m in re.finditer(r'itemprop=["\']embedUrl["\'][^>]*?href=["\']([^"\']+)', r.text, re.I):
+        u = _clean(m.group(1))
+        if u.startswith("http") and u not in embeds:
+            embeds.append(u)
+    for m in re.finditer(r'href=["\']([^"\']+)["\'][^>]*?itemprop=["\']embedUrl["\']', r.text, re.I):
+        u = _clean(m.group(1))
+        if u.startswith("http") and u not in embeds:
+            embeds.append(u)
     for u in _iframe_srcs(r.text):
         if u not in embeds:
             embeds.append(u)
