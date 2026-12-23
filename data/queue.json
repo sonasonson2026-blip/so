@@ -14,7 +14,7 @@
       "added_at": "2026-12-23T07:53:57.565664+00:00",
       "num_verified": true,
       "error": "download_failed",
-      "last_try": "2026-12-23T15:51:08.216768+00:00"
+      "last_try": "2026-12-23T15:54:03.252378+00:00"
     },
     {
       "name": "الوصال",
@@ -30,7 +30,7 @@
       "added_at": "2026-12-23T07:53:57.565723+00:00",
       "num_verified": true,
       "error": "download_failed",
-      "last_try": "2026-12-23T15:51:08.216775+00:00"
+      "last_try": "2026-12-23T15:54:03.252385+00:00"
     },
     {
       "name": "الوصال",
@@ -42,10 +42,12 @@
       "poster": "",
       "category": "مسلسلات تركية مدبلجة",
       "source": "almeshkah-dubbed",
-      "status": "pending",
+      "status": "failed",
       "added_at": "2026-12-23T07:53:57.565776+00:00",
-      "num_verified": true
+      "num_verified": true,
+      "error": "download_failed",
+      "last_try": "2026-12-23T15:54:03.252388+00:00"
     }
   ],
-  "updated_at": "2026-12-23T15:51:08.216780+00:00"
+  "updated_at": "2026-12-23T15:54:03.252390+00:00"
 }
