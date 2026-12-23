@@ -15134,6 +15134,11 @@
       "episode": 1,
       "reason": "download_failed",
       "at": "2026-12-23T04:52:45.550296+00:00"
+    },
+    {
+      "episode": 2,
+      "reason": "download_failed",
+      "at": "2026-12-23T04:53:45.319560+00:00"
     }
   ]
 }
