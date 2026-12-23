@@ -8,7 +8,11 @@
     "مسلسلات كورية مدبلجة",
     "مسلسلات هندية مدبلجة"
   ],
-  "active_work": null,
+  "active_work": {
+    "name": "الوصال",
+    "category": "مسلسلات تركية مدبلجة",
+    "key": "مسلسلات تركية مدبلجة||الوصال"
+  },
   "work_status": {
     "مسلسلات تركية مدبلجة||مسلسل فاطمة الموسم الاول": {
       "status": "active",
@@ -1098,7 +1102,7 @@
         },
         "2": {
           "status": "failed",
-          "at": "2026-12-23T15:48:13+00:00",
+          "at": "2026-12-23T21:08:37+00:00",
           "err": "download_failed"
         },
         "3": {
@@ -1423,13 +1427,13 @@
         }
       },
       "created_at": "2026-12-21T15:10:48+00:00",
-      "updated_at": "2026-12-23T15:54:03+00:00",
-      "download_fail_count": 3,
-      "last_download_fail_at": "2026-12-23T15:54:03.250804+00:00",
+      "updated_at": "2026-12-23T21:08:37+00:00",
+      "download_fail_count": 1,
+      "last_download_fail_at": "2026-12-23T21:08:37.659514+00:00",
       "upload_fail_count": 0
     }
   },
   "batch_size": 1,
   "paused_manual": false,
-  "updated_at": "2026-12-23T15:54:04+00:00"
+  "updated_at": "2026-12-23T21:08:37+00:00"
 }

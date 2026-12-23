@@ -1,4 +1,4 @@
-# steplog dlup — pid 3929
+# steplog dlup — pid 3718
 📝 السجل: data/dlup.log
 ⚠️ فشل تطبيق قائمة المنع: ModuleNotFoundError No module named 'fix_numbering'
    ⚠️ إعادة التوجيه للمدبلج: cannot import name 'requeue_dubbed' from 'tools' (/home/runner/work/so/so/tools/__init__.py)
@@ -6,17 +6,17 @@
 ║          شوف — Download + Upload (dlup)            ║
 ╚══════════════════════════════════════════════════════════╝
 ✅ الإعدادات صحيحة
-🎯 ملاذ أخير — رفع من العمل الوحيد المتاح: الوصال | متبقٍ 4
+🎯 ملاذ أخير — رفع من العمل الوحيد المتاح: الوصال | متبقٍ 3
 
 ════════════════════════════════════════════════════════════
 📡 [الخطوة 1] فحص قنوات Telegram أولاً...
 ════════════════════════════════════════════════════════════
 
 📡 فحص القنوات: shoofcima, shoofFilm
-   ✅ @shoofcima: 2004 حلقة
+   ✅ @shoofcima: 2005 حلقة
    ✅ @shoofFilm: 752 حلقة
-   📊 الإجمالي: 2756 حلقة في 125 مسلسل
-   📊 Telegram: 125 مسلسل | 2511 حلقة
+   📊 الإجمالي: 2757 حلقة في 126 مسلسل
+   📊 Telegram: 126 مسلسل | 2512 حلقة
 [Uploader] ✅ Sona
 [Uploader] 🎯 هدف الرفع: ShoofCima (@shoofcima → -1003538733863)
 
@@ -24,51 +24,6 @@
 🎬 العمل: الوصال | التصنيف: مسلسلات تركية مدبلجة | حجم الدفعة: 1
 ════════════════════════════════════════════════════════════
    ⚠️ تنبيه: لا يوجد بوستر مسجل للعمل «الوصال» — سيستمر الرفع مع الميتاداتا المتاحة.
-
-📦 دفعة: حلقات [1] (متبقٍ بعد الدفعة 3)
-   ⬇️  تنزيل الدفعة (1)...
-    ↳ تحميل ep001...
-   🎯 المصدر: almeshkah
-   🔎 2 مرشّح (يُجرَّب تكيّفياً)
-   ▶️  [1/2] vidara.to · api_stream/m3u8
-      🍪 كوكيز الموقع: 117 حرف
-      🎞️  4 variants: 240p@120kbps, 360p@200kbps, 480p@280kbps, 720p@436kbps
-      🎯 اخترنا: 240p@120kbps
-      📋 271 مقطع — فحص أول مقطع...
-      ✅ السيرفر يسمح بالتنزيل
-         ↻ إعادة 89 مقطع ناقص (جولة 1/3)
-         ↻ إعادة 58 مقطع ناقص (جولة 2/3)
-         ↻ إعادة 29 مقطع ناقص (جولة 3/3)
-         ↳ 68266KB 26s (2619 KB/s) [128/271 seg]
-         ↻ إعادة 83 مقطع ناقص (جولة 1/3)
-         ↻ إعادة 41 مقطع ناقص (جولة 2/3)
-         ↻ إعادة 17 مقطع ناقص (جولة 3/3)
-         ↳ 137495KB 52s (2645 KB/s) [256/271 seg]
-         ↳ 144469KB 57s (2546 KB/s) [271/271 seg]
-      🔗 دمج 271 مقطع (binary)...
-         ↳ 100/271
-         ↳ 200/271
-      ✅ دمج ثنائي: 141.1MB في 0.0s
-      📼 تحويل TS → MP4...
-      ✅ remux: 129.2MB في 0.9s
-      ✅ تنزيل: 129.2MB
-    📦 129.2MB
-   ⏱️  المدة: 45 دقيقة | الحجم: 129.2MB | الحد: 100MB
-   🎯 بتريت الفيديو المستهدف: 246 kbps (لضمان ≤ 100MB)
-   🎬 240p CRF=28 (ultrafast, threads=4)
-   🗜️  [1/2] 240p CRF=28 maxrate=246k (129.2MB → ?)
-   ✅ 129.2→88.5MB في 44s
-    ✅ ep001.mp4 (88.5MB)
-   ⬆️  رفع الدفعة (1 ملف جاهز)...
-   ✔️  [1/1] حلقة 1: جاهزة للرفع (88.5MB)
-   🔍 فحص الفيديو قبل الرفع...
-   ✅ صالح: h264+aac, 428x240, 2708s
-   📤 «الوصال الحلقة 1» | 88.5MB | 428x240 | 2708s
-   ✅ msg_id=4807
-   ✅ [1/1] حلقة 1 رُفعت — 88.5MB msg=4807
-   🧹 تنظيف كاش الوصال — ep001
-   🚀 تم دفع الموقع إلى GitHub
-   🚀 تم دفع الموقع إلى GitHub
 
 📦 دفعة: حلقات [2] (متبقٍ بعد الدفعة 2)
    ⬇️  تنزيل الدفعة (1)...
@@ -81,14 +36,14 @@
       🎯 اخترنا: 240p@120kbps
       📋 508 مقطع — فحص أول مقطع...
       ✅ السيرفر يسمح بالتنزيل
-         ↻ إعادة 44 مقطع ناقص (جولة 1/3)
-         ↳ 136734KB 9s (15075 KB/s) [128/508 seg]
-         ↻ إعادة 48 مقطع ناقص (جولة 1/3)
-         ↳ 288379KB 18s (15946 KB/s) [256/508 seg]
          ↻ إعادة 49 مقطع ناقص (جولة 1/3)
-         ↳ 445821KB 28s (15736 KB/s) [384/508 seg]
-         ↻ إعادة 48 مقطع ناقص (جولة 1/3)
-         ↳ 587179KB 38s (15545 KB/s) [508/508 seg]
+         ↳ 136734KB 13s (10512 KB/s) [128/508 seg]
+         ↻ إعادة 54 مقطع ناقص (جولة 1/3)
+         ↳ 288379KB 28s (10390 KB/s) [256/508 seg]
+         ↻ إعادة 52 مقطع ناقص (جولة 1/3)
+         ↳ 445821KB 42s (10575 KB/s) [384/508 seg]
+         ↻ إعادة 45 مقطع ناقص (جولة 1/3)
+         ↳ 587179KB 55s (10728 KB/s) [508/508 seg]
       🔗 دمج 508 مقطع (binary)...
          ↳ 100/508
          ↳ 200/508
@@ -105,125 +60,16 @@
    🎯 بتريت الفيديو المستهدف: 265 kbps (لضمان ≤ 100MB)
    🎬 240p CRF=28 (ultrafast, threads=4)
    🗜️  [1/2] 240p CRF=28 maxrate=265k (573.4MB → ?)
-      ⚠️ compress_once rc=234: [af#0:1 @ 0x55bf754fcec0] Terminating thread with return code -22 (Invalid argument)
+      ⚠️ compress_once rc=234: [aist#0:1/aac @ 0x562f9bbab300] [dec:aac @ 0x562f9bac5180] Error submitting packet to decoder: Invalid data found when p
    ❌ فشل الترميز — المحاولة التالية
    🗜️  [2/2] 240p CRF=34 maxrate=217k (573.4MB → ?)
-      ⚠️ compress_once rc=234: [af#0:1 @ 0x55c035ff3ec0] Terminating thread with return code -22 (Invalid argument)
+      ⚠️ compress_once rc=234: [af#0:1 @ 0x55b6e3575ec0] Terminating thread with return code -22 (Invalid argument)
    ❌ فشل الترميز — المحاولة التالية
    ❌ فشلت كل محاولات الضغط (2 محاولة)
     ❌ فشل الضغط — حفظ عيّنة تشخيص (لن تُرفع)
       🩺 [compress-fail] ep002_raw.mp4 size=573.42MB head=47474011110042f0490001c10000ff01ff0001fc80384836010646466d706567
       🩺 head-as-text: 'GG@\x11\x11\x00BðI\x00\x01Á\x00\x00ÿ\x01ÿ\x00\x01ü\x808H6\x01\x06FFmpeg-\x15Ø§Ù\x84Ù\x88ØµØ§Ù\x84 | Ø§Ù\x84Ø\xadÙ\x84Ù\x82Ø© Ø§'
-      🩺 ffprobe rc=0 out='0\nh264\nH.264 / AVC / MPEG-4 AVC / MPEG-4 part 10\nHigh\nvideo\n[27][0][0][0]\n0x001b\n1920\n1080\n1920\n1080\n1\n1:1\n16:9\nyuv420p\n40\ntv\nbt709\nbt709\nbt709\nleft\nprogressive\n1\nfalse\n0\n1\n188\n0x100\n25/1\n25/1\n1/90000\n669600\n7.440000\n228398400\n2537.760000\nN/A\nN/A\n8\nN/A\nN/A\nN/A\n41\n0\n0\n0\n0\n0\n0\n0\n0\n0\n0\n0\n0\n0\n0\n0\n0\n0\n0\n0\n1\naac\nAAC (Advanced Audio Coding)\nMain\naudio\n[15][0][0][0]\n0x000f\nfltp\n0\n3\n3.0\n0\n0\n1\n188\n0x101\n0/0' err='[aac @ 0x55f68b4b1340] channel element 3.3 is not allocated\n[aac @ 0x55f68b4b1340] Reserved bit set.\n[aac @ 0x55f68b4b1340] Number of bands (8) exceeds limit (7).\n[aac @ 0x55f68b4b1340] channel elemen'
-      🩺 حُفظت عيّنة تشخيص (4MB): compress-fail_1798040893_ep002_raw.mp4
+      🩺 ffprobe rc=0 out='0\nh264\nH.264 / AVC / MPEG-4 AVC / MPEG-4 part 10\nHigh\nvideo\n[27][0][0][0]\n0x001b\n1920\n1080\n1920\n1080\n1\n1:1\n16:9\nyuv420p\n40\ntv\nbt709\nbt709\nbt709\nleft\nprogressive\n1\nfalse\n0\n1\n188\n0x100\n25/1\n25/1\n1/90000\n669600\n7.440000\n228398400\n2537.760000\nN/A\nN/A\n8\nN/A\nN/A\nN/A\n41\n0\n0\n0\n0\n0\n0\n0\n0\n0\n0\n0\n0\n0\n0\n0\n0\n0\n0\n0\n1\naac\nAAC (Advanced Audio Coding)\nMain\naudio\n[15][0][0][0]\n0x000f\nfltp\n0\n3\n3.0\n0\n0\n1\n188\n0x101\n0/0' err='[aac @ 0x55b86d307340] channel element 3.3 is not allocated\n[aac @ 0x55b86d307340] Reserved bit set.\n[aac @ 0x55b86d307340] Number of bands (8) exceeds limit (7).\n[aac @ 0x55b86d307340] channel elemen'
+      🩺 حُفظت عيّنة تشخيص (4MB): compress-fail_1798060117_ep002_raw.mp4
    ⚠️ حلقة 2: فشل تنزيل — تخطٍّ
    ⚠️ لم ينجح تنزيل أي عنصر في هذه الدفعة — استبعاد الفاشل والمتابعة للحلقات التالية.
-   🚀 تم دفع الموقع إلى GitHub
-
-📦 دفعة: حلقات [3] (متبقٍ بعد الدفعة 1)
-   ⬇️  تنزيل الدفعة (1)...
-    ↳ تحميل ep003...
-   🎯 المصدر: almeshkah
-   🔎 2 مرشّح (يُجرَّب تكيّفياً)
-   ▶️  [1/2] vidaraa.cc · api_stream/m3u8
-      🍪 كوكيز الموقع: 18 حرف
-      🎞️  5 variants: 240p@120kbps, 360p@200kbps, 480p@280kbps, 720p@483kbps, 1080p@1087kbps
-      🎯 اخترنا: 240p@120kbps
-      📋 508 مقطع — فحص أول مقطع...
-      ⚡ (cache) السيرفر s9-s1001604.97bf1.com مسموح — تخطّي الفحص
-      ✅ السيرفر يسمح بالتنزيل
-         ↻ إعادة 50 مقطع ناقص (جولة 1/3)
-         ↳ 136734KB 10s (13716 KB/s) [128/508 seg]
-         ↻ إعادة 44 مقطع ناقص (جولة 1/3)
-         ↳ 288379KB 19s (15211 KB/s) [256/508 seg]
-         ↻ إعادة 50 مقطع ناقص (جولة 1/3)
-         ↳ 445821KB 29s (15350 KB/s) [384/508 seg]
-         ↻ إعادة 39 مقطع ناقص (جولة 1/3)
-         ↳ 587179KB 38s (15488 KB/s) [508/508 seg]
-      🔗 دمج 508 مقطع (binary)...
-         ↳ 100/508
-         ↳ 200/508
-         ↳ 300/508
-         ↳ 400/508
-         ↳ 500/508
-      ✅ دمج ثنائي: 573.4MB في 0.2s
-      📼 تحويل TS → MP4...
-      🔄 fallback: استخدام TS مباشرة
-      ✅ TS مباشر: 573.4MB
-      ✅ تنزيل: 573.4MB
-    📦 573.4MB
-   ⏱️  المدة: 42 دقيقة | الحجم: 573.4MB | الحد: 100MB
-   🎯 بتريت الفيديو المستهدف: 265 kbps (لضمان ≤ 100MB)
-   🎬 240p CRF=28 (ultrafast, threads=4)
-   🗜️  [1/2] 240p CRF=28 maxrate=265k (573.4MB → ?)
-      ⚠️ compress_once rc=234: [af#0:1 @ 0x561e8424bec0] Terminating thread with return code -22 (Invalid argument)
-   ❌ فشل الترميز — المحاولة التالية
-   🗜️  [2/2] 240p CRF=34 maxrate=217k (573.4MB → ?)
-      ⚠️ compress_once rc=234: [af#0:1 @ 0x55b505092ec0] Terminating thread with return code -22 (Invalid argument)
-   ❌ فشل الترميز — المحاولة التالية
-   ❌ فشلت كل محاولات الضغط (2 محاولة)
-    ❌ فشل الضغط — حفظ عيّنة تشخيص (لن تُرفع)
-      🩺 [compress-fail] ep003_raw.mp4 size=573.42MB head=47474011110042f0490001c10000ff01ff0001fc80384836010646466d706567
-      🩺 head-as-text: 'GG@\x11\x11\x00BðI\x00\x01Á\x00\x00ÿ\x01ÿ\x00\x01ü\x808H6\x01\x06FFmpeg-\x15Ø§Ù\x84Ù\x88ØµØ§Ù\x84 | Ø§Ù\x84Ø\xadÙ\x84Ù\x82Ø© Ø§'
-      🩺 ffprobe rc=0 out='0\nh264\nH.264 / AVC / MPEG-4 AVC / MPEG-4 part 10\nHigh\nvideo\n[27][0][0][0]\n0x001b\n1920\n1080\n1920\n1080\n1\n1:1\n16:9\nyuv420p\n40\ntv\nbt709\nbt709\nbt709\nleft\nprogressive\n1\nfalse\n0\n1\n188\n0x100\n25/1\n25/1\n1/90000\n669600\n7.440000\n228398400\n2537.760000\nN/A\nN/A\n8\nN/A\nN/A\nN/A\n41\n0\n0\n0\n0\n0\n0\n0\n0\n0\n0\n0\n0\n0\n0\n0\n0\n0\n0\n0\n1\naac\nAAC (Advanced Audio Coding)\nMain\naudio\n[15][0][0][0]\n0x000f\nfltp\n0\n3\n3.0\n0\n0\n1\n188\n0x101\n0/0' err='[aac @ 0x5576d6ff9340] channel element 3.3 is not allocated\n[aac @ 0x5576d6ff9340] Reserved bit set.\n[aac @ 0x5576d6ff9340] Number of bands (8) exceeds limit (7).\n[aac @ 0x5576d6ff9340] channel elemen'
-      🩺 حُفظت عيّنة تشخيص (4MB): compress-fail_1798041068_ep003_raw.mp4
-   ⚠️ حلقة 3: فشل تنزيل — تخطٍّ
-   ⚠️  فشل التحميل 2 مرات — سنكمل بقية حلقات العمل.
-   ⚠️ لم ينجح تنزيل أي عنصر في هذه الدفعة — استبعاد الفاشل والمتابعة للحلقات التالية.
-   🚀 تم دفع الموقع إلى GitHub
-
-📦 دفعة: حلقات [4] (متبقٍ بعد الدفعة 0)
-   ⬇️  تنزيل الدفعة (1)...
-    ↳ تحميل ep004...
-   🎯 المصدر: almeshkah
-   🔎 2 مرشّح (يُجرَّب تكيّفياً)
-   ▶️  [1/2] vidaraa.cc · api_stream/m3u8
-      🍪 كوكيز الموقع: 18 حرف
-      🎞️  5 variants: 240p@120kbps, 360p@200kbps, 480p@280kbps, 720p@483kbps, 1080p@1087kbps
-      🎯 اخترنا: 240p@120kbps
-      📋 508 مقطع — فحص أول مقطع...
-      ⚡ (cache) السيرفر s9-s1001604.97bf1.com مسموح — تخطّي الفحص
-      ✅ السيرفر يسمح بالتنزيل
-         ↻ إعادة 50 مقطع ناقص (جولة 1/3)
-         ↳ 136734KB 10s (13819 KB/s) [128/508 seg]
-         ↻ إعادة 50 مقطع ناقص (جولة 1/3)
-         ↳ 288379KB 19s (15274 KB/s) [256/508 seg]
-         ↻ إعادة 45 مقطع ناقص (جولة 1/3)
-         ↳ 445821KB 28s (15934 KB/s) [384/508 seg]
-         ↻ إعادة 44 مقطع ناقص (جولة 1/3)
-         ↳ 587179KB 37s (15935 KB/s) [508/508 seg]
-      🔗 دمج 508 مقطع (binary)...
-         ↳ 100/508
-         ↳ 200/508
-         ↳ 300/508
-         ↳ 400/508
-         ↳ 500/508
-      ✅ دمج ثنائي: 573.4MB في 0.2s
-      📼 تحويل TS → MP4...
-      🔄 fallback: استخدام TS مباشرة
-      ✅ TS مباشر: 573.4MB
-      ✅ تنزيل: 573.4MB
-    📦 573.4MB
-   ⏱️  المدة: 42 دقيقة | الحجم: 573.4MB | الحد: 100MB
-   🎯 بتريت الفيديو المستهدف: 265 kbps (لضمان ≤ 100MB)
-   🎬 240p CRF=28 (ultrafast, threads=4)
-   🗜️  [1/2] 240p CRF=28 maxrate=265k (573.4MB → ?)
-      ⚠️ compress_once rc=234: [af#0:1 @ 0x5601f7b59ec0] Terminating thread with return code -22 (Invalid argument)
-   ❌ فشل الترميز — المحاولة التالية
-   🗜️  [2/2] 240p CRF=34 maxrate=217k (573.4MB → ?)
-      ⚠️ compress_once rc=234: [af#0:1 @ 0x55c3d9167ec0] Terminating thread with return code -22 (Invalid argument)
-   ❌ فشل الترميز — المحاولة التالية
-   ❌ فشلت كل محاولات الضغط (2 محاولة)
-    ❌ فشل الضغط — حفظ عيّنة تشخيص (لن تُرفع)
-      🩺 [compress-fail] ep004_raw.mp4 size=573.42MB head=47474011110042f0490001c10000ff01ff0001fc80384836010646466d706567
-      🩺 head-as-text: 'GG@\x11\x11\x00BðI\x00\x01Á\x00\x00ÿ\x01ÿ\x00\x01ü\x808H6\x01\x06FFmpeg-\x15Ø§Ù\x84Ù\x88ØµØ§Ù\x84 | Ø§Ù\x84Ø\xadÙ\x84Ù\x82Ø© Ø§'
-      🩺 ffprobe rc=0 out='0\nh264\nH.264 / AVC / MPEG-4 AVC / MPEG-4 part 10\nHigh\nvideo\n[27][0][0][0]\n0x001b\n1920\n1080\n1920\n1080\n1\n1:1\n16:9\nyuv420p\n40\ntv\nbt709\nbt709\nbt709\nleft\nprogressive\n1\nfalse\n0\n1\n188\n0x100\n25/1\n25/1\n1/90000\n669600\n7.440000\n228398400\n2537.760000\nN/A\nN/A\n8\nN/A\nN/A\nN/A\n41\n0\n0\n0\n0\n0\n0\n0\n0\n0\n0\n0\n0\n0\n0\n0\n0\n0\n0\n0\n1\naac\nAAC (Advanced Audio Coding)\nMain\naudio\n[15][0][0][0]\n0x000f\nfltp\n0\n3\n3.0\n0\n0\n1\n188\n0x101\n0/0' err='[aac @ 0x5570afa43340] channel element 3.3 is not allocated\n[aac @ 0x5570afa43340] Reserved bit set.\n[aac @ 0x5570afa43340] Number of bands (8) exceeds limit (7).\n[aac @ 0x5570afa43340] channel elemen'
-      🩺 حُفظت عيّنة تشخيص (4MB): compress-fail_1798041243_ep004_raw.mp4
-   ⚠️ حلقة 4: فشل تنزيل — تخطٍّ
-   ⚠️  فشل التحميل 3 مرات — سنكمل بقية حلقات العمل.
-   ⚠️ لم ينجح تنزيل أي عنصر في هذه الدفعة — استبعاد الفاشل والمتابعة للحلقات التالية.
-   🚀 تم دفع الموقع إلى GitHub
-⏸️  توقّف مؤقت في «الوصال»: 3 حلقة فشلت في هذه الدورة — ستعاد في دورة لاحقة
-   🚀 تم دفع الموقع إلى GitHub
-
-⏱️  انتهى في 11.1د | ✅ 1 حلقة مرفوعة | ❌ 3 فشل | متبقٍّ 3
