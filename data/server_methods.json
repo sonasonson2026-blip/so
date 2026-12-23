@@ -1052,6 +1052,22 @@
     "s.pemsrv.com": {
       "impersonation": "safari17_0"
     },
+    "s1-s501740.97bf1.com": {
+      "download": [
+        "curl_segments"
+      ],
+      "impersonation": "safari17_0",
+      "kind": "m3u8",
+      "last_ok": "2026-12-23T15:44:09Z",
+      "stats": {
+        "curl_segments": {
+          "avg_sec": 59.61,
+          "fail": 0,
+          "last_ok": "2026-12-23T15:44:09Z",
+          "ok": 1
+        }
+      }
+    },
     "s12u2yvcvdfgtrgtngyjyzswa.1vid.online": {
       "download": [
         "curl_segments",
@@ -2267,6 +2283,18 @@
         }
       }
     },
+    "vidara.to": {
+      "extract": [
+        "api_stream"
+      ],
+      "extract_updated": "2026-12-23T15:43:04Z",
+      "impersonation": "safari17_0",
+      "last_ok": "2026-12-23T15:44:09Z",
+      "result": {
+        "fail": 0,
+        "ok": 1
+      }
+    },
     "vidaraa.cc": {
       "extract": [
         "api_stream"
@@ -3173,6 +3201,6 @@
       }
     }
   },
-  "updated": "2026-12-23T05:05:15Z",
+  "updated": "2026-12-23T15:44:09Z",
   "version": 1
 }
