@@ -10,9 +10,11 @@
       "poster": "",
       "category": "مسلسلات تركية مدبلجة",
       "source": "almeshkah-dubbed",
-      "status": "pending",
+      "status": "failed",
       "added_at": "2026-12-23T07:53:57.565664+00:00",
-      "num_verified": true
+      "num_verified": true,
+      "error": "download_failed",
+      "last_try": "2026-12-23T15:48:13.972752+00:00"
     },
     {
       "name": "الوصال",
@@ -43,5 +45,5 @@
       "num_verified": true
     }
   ],
-  "updated_at": "2026-12-23T15:45:16.504545+00:00"
+  "updated_at": "2026-12-23T15:48:13.972763+00:00"
 }

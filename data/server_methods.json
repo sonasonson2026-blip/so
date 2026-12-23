@@ -1365,6 +1365,22 @@
         }
       }
     },
+    "s9-s1001604.97bf1.com": {
+      "download": [
+        "curl_segments"
+      ],
+      "impersonation": "safari17_0",
+      "kind": "m3u8",
+      "last_ok": "2026-12-23T15:46:05Z",
+      "stats": {
+        "curl_segments": {
+          "avg_sec": 44.17,
+          "fail": 0,
+          "last_ok": "2026-12-23T15:46:05Z",
+          "ok": 1
+        }
+      }
+    },
     "savefiles.com": {
       "download": [],
       "impersonation": "safari17_0",
@@ -2299,8 +2315,13 @@
       "extract": [
         "api_stream"
       ],
-      "extract_updated": "2026-12-20T09:37:42Z",
-      "impersonation": "safari17_0"
+      "extract_updated": "2026-12-23T15:45:19Z",
+      "impersonation": "safari17_0",
+      "last_ok": "2026-12-23T15:46:05Z",
+      "result": {
+        "fail": 0,
+        "ok": 1
+      }
     },
     "vidhideplus.com": {
       "download": [],
@@ -3201,6 +3222,6 @@
       }
     }
   },
-  "updated": "2026-12-23T15:44:09Z",
+  "updated": "2026-12-23T15:46:05Z",
   "version": 1
 }
