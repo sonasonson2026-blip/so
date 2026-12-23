@@ -59,18 +59,18 @@
       "extract": [
         "redirect"
       ],
-      "extract_updated": "2026-12-23T04:53:47Z",
+      "extract_updated": "2026-12-23T04:54:50Z",
       "impersonation": "safari17_0",
       "kind": "ytdlp",
       "last_ok": "",
       "result": {
-        "fail": 225,
+        "fail": 226,
         "ok": 0
       },
       "stats": {
         "ytdlp": {
           "avg_sec": 0.0,
-          "fail": 225,
+          "fail": 226,
           "ok": 0
         }
       }
@@ -3161,18 +3161,18 @@
       "kind": "ytdlp",
       "last_ok": "",
       "result": {
-        "fail": 7,
+        "fail": 8,
         "ok": 0
       },
       "stats": {
         "ytdlp": {
           "avg_sec": 0.0,
-          "fail": 7,
+          "fail": 8,
           "ok": 0
         }
       }
     }
   },
-  "updated": "2026-12-23T04:54:47Z",
+  "updated": "2026-12-23T04:55:48Z",
   "version": 1
 }
