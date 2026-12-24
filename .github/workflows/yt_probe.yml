@@ -1,0 +1,40 @@
+name: YT Methods Probe (تشخيص طرق يوتيوب)
+
+on:
+  workflow_dispatch:
+    inputs:
+      video_id:
+        description: 'YouTube video id'
+        required: false
+        default: 'fHLatXIpETM'
+
+concurrency:
+  group: shoof-yt-probe
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install deps + Tor
+        run: |
+          python -m pip install -q -U pip
+          pip install -q -U 'yt-dlp[default]' curl_cffi
+          sudo apt-get update -qq || true
+          sudo apt-get install -y -qq tor || true
+          sudo bash -c 'printf "\nSocksPort 9050\n" >> /etc/tor/torrc'
+          sudo service tor start 2>/dev/null || sudo tor --RunAsDaemon 1 2>/dev/null || true
+          for i in $(seq 1 20); do
+            if (echo > /dev/tcp/127.0.0.1/9050) 2>/dev/null; then echo "tor up"; break; fi
+            sleep 2
+          done
+      - name: Probe
+        run: python tools/yt_methods_probe.py "${{ inputs.video_id }}"
