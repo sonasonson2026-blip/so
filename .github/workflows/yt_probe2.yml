@@ -1,0 +1,34 @@
+name: YT Methods Probe 2 (WARP + APIs)
+
+on:
+  workflow_dispatch:
+    inputs:
+      video_id:
+        description: 'YouTube video id'
+        required: false
+        default: 'fHLatXIpETM'
+
+concurrency:
+  group: shoof-yt-probe2
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install deps
+        run: |
+          python -m pip install -q -U pip
+          pip install -q -U 'yt-dlp[default]' curl_cffi
+          sudo apt-get update -qq || true
+          sudo apt-get install -y -qq ffmpeg curl || true
+      - name: Probe
+        run: python tools/yt_methods_probe2.py "${{ inputs.video_id }}"
