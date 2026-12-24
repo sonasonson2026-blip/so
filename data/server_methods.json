@@ -2315,7 +2315,7 @@
       "extract": [
         "api_stream"
       ],
-      "extract_updated": "2026-12-24T05:03:31Z",
+      "extract_updated": "2026-12-24T15:27:52Z",
       "impersonation": "safari17_0",
       "last_ok": "2026-12-24T05:04:10Z",
       "result": {
@@ -3222,6 +3222,6 @@
       }
     }
   },
-  "updated": "2026-12-24T05:04:10Z",
+  "updated": "2026-12-24T15:27:52Z",
   "version": 1
 }
