@@ -15510,6 +15510,12 @@
       "reason": "download_failed",
       "at": "2026-12-24T15:42:50.545593+00:00",
       "err": "timeout>900s"
+    },
+    {
+      "episode": 3,
+      "reason": "download_failed",
+      "at": "2026-12-24T15:57:53.241443+00:00",
+      "err": "timeout>900s"
     }
   ]
 }
