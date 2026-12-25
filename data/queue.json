@@ -1,20 +1,6 @@
 {
   "items": [
     {
-      "name": "الصيف الأخير",
-      "num": 6,
-      "url": "https://yam.ahwaktv.net/watch.php?vid=e110a2240",
-      "urls": [
-        "https://yam.ahwaktv.net/watch.php?vid=e110a2240"
-      ],
-      "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/tr-alsayf-alakhir-yam.jpg",
-      "category": "مسلسلات تركية مدبلجة",
-      "source": "yam-dubbed",
-      "status": "downloading",
-      "added_at": "2026-12-25T21:12:38+00:00",
-      "num_verified": true
-    },
-    {
       "name": "امرأة الموسم الثالث",
       "num": 1,
       "url": "https://yam.ahwaktv.net/watch.php?vid=4d63c35be",
@@ -177,5 +163,5 @@
       "requeued_at": "2026-12-25T21:16:14.519746+00:00"
     }
   ],
-  "updated_at": "2026-12-25T22:01:40.926361+00:00"
+  "updated_at": "2026-12-25T22:02:01.856880+00:00"
 }
