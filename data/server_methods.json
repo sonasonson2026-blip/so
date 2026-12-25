@@ -3143,17 +3143,17 @@
       ],
       "impersonation": "safari17_0",
       "kind": "ytdlp",
-      "last_ok": "2026-12-25T06:59:47Z",
+      "last_ok": "2026-12-25T07:02:22Z",
       "result": {
         "fail": 30,
-        "ok": 25
+        "ok": 27
       },
       "stats": {
         "ytdlp": {
-          "avg_sec": 11.78,
+          "avg_sec": 11.52,
           "fail": 30,
-          "last_ok": "2026-12-25T06:59:47Z",
-          "ok": 25
+          "last_ok": "2026-12-25T07:02:22Z",
+          "ok": 27
         }
       }
     },
@@ -3239,6 +3239,6 @@
       }
     }
   },
-  "updated": "2026-12-25T06:59:47Z",
+  "updated": "2026-12-25T07:02:22Z",
   "version": 1
 }
