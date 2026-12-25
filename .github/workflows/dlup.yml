@@ -105,12 +105,12 @@ jobs:
             echo "SOURCE_BASE_URL=${SOURCE_BASE_URL:-https://u.3seq.cam}"
             echo "SOURCE_CATEGORY=${SOURCE_CATEGORY:-0}"
             echo "CHECK_CHANNELS=${CHECK_CHANNELS:-shoofcima,shoofFilm}"
-            # ★ الضغط السريع
+            # ★ ضغط مقتصِد البيانات: 240p وسقف 60MB لحلقة ~45د (~190kbps)
             echo "COMPRESS_PRESET=ultrafast"
             echo "COMPRESS_CRF=28"
             echo "COMPRESS_SCALE=240"
             echo "COMPRESS_THREADS=0"
-            echo "COMPRESS_MAX_SIZE_MB=100"
+            echo "COMPRESS_MAX_SIZE_MB=60"
             # ★ تشغيل متوازن (حلقتان في كل مرة لضمان التقدم اليومي)
             echo "SERIES_CONCURRENCY=2"
             # ★ تأخير بين الحلقات بعد الرفع لتقليل FloodWait من تيليجرام
@@ -119,7 +119,7 @@ jobs:
             # ★ الحد الزمني الناعم (165 دقيقة = 2س45د) — يوقف بدء عناصر جديدة بأمان
             echo "DLUP_MAX_RUNTIME=9900"
             echo "DLUP_PUSH_INTERVAL=600"
-            # ★ مهلة الحلقة 40 دقيقة، أقصى ساعة مع 여유
+            # ★ مهلة الحلقة الداخلية 2400ث والقصوى الخارجية 3600ث
             echo "EPISODE_TIMEOUT=2400"
             echo "DL_TIMEOUT_S=3600"
             # ★ يوتيوب: WARP فقط + دقة ≤240p
@@ -142,7 +142,7 @@ jobs:
           ulimit -n 65535 || true
           python dlup.py
 
-      - name: 📱 نشر حلقات الكتالوج إلى تطبيق shof
+      - name: 📱 نشر الكتالوج إلى تطبيق شوف
         if: always()
         env:
           APP_REPO_PAT: ${{ secrets.APP_REPO_PAT }}
