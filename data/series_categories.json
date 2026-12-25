@@ -1,0 +1,781 @@
+{
+  "_note": "سجل تصنيفات شوف المرجعي: يُطبَّق بقوة عند كل مزامنة، ويمنع إضافة أي عمل جديد قبل تسجيل تصنيفه هنا.",
+  "version": 1,
+  "updated_at": "2026-12-25T20:25:20Z",
+  "categories": [
+    "مسلسلات عربية",
+    "مسلسلات تركية مدبلجة",
+    "مسلسلات تركية مترجمة",
+    "أفلام عربية",
+    "أفلام مدبلجة",
+    "مسلسلات هندية مدبلجة"
+  ],
+  "locked": {
+    "فاطمه الموسم الاول": {
+      "name": "فاطمة الموسم الاول",
+      "category": "مسلسلات تركية مدبلجة",
+      "is_movie": false,
+      "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/fix-fatma-s1.jpg"
+    },
+    "احتمال حب": {
+      "name": "احتمال حب",
+      "category": "مسلسلات تركية مدبلجة",
+      "is_movie": false,
+      "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/tr-%D8%A7%D8%AD%D8%AA%D9%85%D8%A7%D9%84-%D8%AD%D8%A8.jpg"
+    },
+    "ورود وذنوب": {
+      "name": "ورود وذنوب",
+      "category": "مسلسلات تركية مدبلجة",
+      "is_movie": false,
+      "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/fin-%D9%88%D8%B1%D9%88%D8%AF-%D9%88%D8%B0%D9%86%D9%88%D8%A8.jpg"
+    },
+    "مازلت في 17": {
+      "name": "مازلت في 17",
+      "category": "مسلسلات تركية مدبلجة",
+      "is_movie": false,
+      "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/pin-%D9%85%D8%B3%D9%84%D8%B3%D9%84-%D9%85%D8%A7-%D8%B2%D9%84%D8%AA-%D9%81%D9%8A-17-45d36468.jpg"
+    },
+    "الحب ورطه": {
+      "name": "الحب ورطة",
+      "category": "مسلسلات تركية مدبلجة",
+      "is_movie": false,
+      "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/tr-%D8%A7%D9%84%D8%AD%D8%A8-%D9%88%D8%B1%D8%B7%D8%A9.jpg"
+    },
+    "انت من احببت 2 الموسم الثاني": {
+      "name": "انت من احببت 2 الموسم الثاني",
+      "category": "مسلسلات تركية مدبلجة",
+      "is_movie": false,
+      "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/fin-%D8%A7%D9%86%D8%AA-%D9%85%D9%86-%D8%A7%D8%AD%D8%A8%D8%A8%D8%AA-%D8%A7%D9%84%D9%85%D9%88%D8%B3%D9%85-2.jpg"
+    },
+    "المشردون 2 الموسم الثاني": {
+      "name": "المشردون 2 الموسم الثاني",
+      "category": "مسلسلات تركية مدبلجة",
+      "is_movie": false,
+      "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/fix-sahipsizler-s2.jpg"
+    },
+    "القلعه المنظمه": {
+      "name": "القلعة المنظمة",
+      "category": "مسلسلات تركية مدبلجة",
+      "is_movie": false,
+      "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/tr-%D8%A7%D9%84%D9%82%D9%84%D8%B9%D8%A9-%D8%A7%D9%84%D9%85%D9%86%D8%B8%D9%85%D8%A9.jpg"
+    },
+    "العشق المر": {
+      "name": "العشق المر",
+      "category": "مسلسلات تركية مدبلجة",
+      "is_movie": false,
+      "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/tr2-%D8%A7%D9%84%D8%B9%D8%B4%D9%82-%D8%A7%D9%84%D9%85%D8%B1.jpg"
+    },
+    "الخفقان": {
+      "name": "الخفقان",
+      "category": "مسلسلات تركية مدبلجة",
+      "is_movie": false,
+      "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/tr-%D8%A7%D9%84%D8%AE%D9%81%D9%82%D8%A7%D9%86.jpg"
+    },
+    "الحقيقه والخيال": {
+      "name": "الحقيقة والخيال",
+      "category": "مسلسلات تركية مدبلجة",
+      "is_movie": false,
+      "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/fix-hayaller-ve-hayatlar.jpg"
+    },
+    "ابن سينا العبقري": {
+      "name": "ابن سينا العبقري",
+      "category": "مسلسلات تركية مترجمة",
+      "is_movie": false,
+      "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/tr-%D8%A7%D8%A8%D9%86-%D8%B3%D9%8A%D9%86%D8%A7-%D8%A7%D9%84%D8%B9%D8%A8%D9%82%D8%B1%D9%8A-%D8%A7%D9%84%D8%B5%D8%BA%D9%8A%D8%B1.jpg"
+    },
+    "جودا اكبر": {
+      "name": "جودا أكبر",
+      "category": "مسلسلات هندية مدبلجة",
+      "is_movie": false,
+      "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/imdb-%D8%AC%D9%88%D8%AF%D8%A7-%D8%A3%D9%83%D8%A8%D8%B1.jpg"
+    },
+    "حياتي الرائعه": {
+      "name": "حياتي الرائعة",
+      "category": "مسلسلات تركية مدبلجة",
+      "is_movie": false,
+      "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/fin-%D8%AD%D9%8A%D8%A7%D8%AA%D9%8A-%D8%A7%D9%84%D8%B1%D8%A7%D8%A6%D8%B9%D8%A9.jpg"
+    },
+    "فتاه النافذه": {
+      "name": "فتاة النافذة",
+      "category": "مسلسلات تركية مدبلجة",
+      "is_movie": false,
+      "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/im-%D9%81%D8%AA%D8%A7%D8%A9-%D8%A7%D9%84%D9%86%D8%A7%D9%81%D8%B0%D8%A9.jpg"
+    },
+    "النص الموسم 2": {
+      "name": "النص - الموسم 2",
+      "category": "مسلسلات عربية",
+      "is_movie": false,
+      "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/orig-%D8%A7%D9%84%D9%86%D8%B5-1207.jpg"
+    },
+    "الست موناليزا": {
+      "name": "الست موناليزا",
+      "category": "مسلسلات عربية",
+      "is_movie": false,
+      "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/orig-%D8%A7%D9%84%D8%B3%D8%AA-%D9%85%D9%88%D9%86%D8%A7%D9%84%D9%8A%D8%B2%D8%A7-924.jpg"
+    },
+    "لعبه حب": {
+      "name": "لعبة حب",
+      "category": "مسلسلات عربية",
+      "is_movie": false,
+      "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/orig-%D9%84%D8%B9%D8%A8%D8%A9-%D8%AD%D8%A8-838.jpg"
+    },
+    "التفاح الحرام": {
+      "name": "التفاح الحرام",
+      "category": "مسلسلات تركية مدبلجة",
+      "is_movie": false,
+      "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/im-%D8%A7%D9%84%D8%AA%D9%81%D8%A7%D8%AD-%D8%A7%D9%84%D8%AD%D8%B1%D8%A7%D9%85.jpg"
+    },
+    "التفاح الحرام الموسم 5": {
+      "name": "التفاح الحرام - الموسم 5",
+      "category": "مسلسلات تركية مدبلجة",
+      "is_movie": false,
+      "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/im-%D8%A7%D9%84%D8%AA%D9%81%D8%A7%D8%AD-%D8%A7%D9%84%D8%AD%D8%B1%D8%A7%D9%85.jpg"
+    },
+    "التفاح الحرام الموسم 4": {
+      "name": "التفاح الحرام - الموسم 4",
+      "category": "مسلسلات تركية مدبلجة",
+      "is_movie": false,
+      "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/im-%D8%A7%D9%84%D8%AA%D9%81%D8%A7%D8%AD-%D8%A7%D9%84%D8%AD%D8%B1%D8%A7%D9%85.jpg"
+    },
+    "التفاح الحرام الموسم 3": {
+      "name": "التفاح الحرام - الموسم 3",
+      "category": "مسلسلات تركية مدبلجة",
+      "is_movie": false,
+      "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/im-%D8%A7%D9%84%D8%AA%D9%81%D8%A7%D8%AD-%D8%A7%D9%84%D8%AD%D8%B1%D8%A7%D9%85.jpg"
+    },
+    "لعبه الحظ": {
+      "name": "لعبة الحظ",
+      "category": "مسلسلات تركية مدبلجة",
+      "is_movie": false,
+      "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/fix-baht-oyunu.jpg"
+    },
+    "كذبتي الحلوه": {
+      "name": "كذبتي الحلوه",
+      "category": "مسلسلات تركية مدبلجة",
+      "is_movie": false,
+      "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/real-%D9%83%D8%B0%D8%A8%D8%AA%D9%8A-%D8%A7%D9%84%D8%AD%D9%84%D9%88%D8%A9.jpg"
+    },
+    "حب للايجار الموسم 2": {
+      "name": "حب للايجار - الموسم 2",
+      "category": "مسلسلات تركية مدبلجة",
+      "is_movie": false,
+      "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/tr-%D8%AD%D8%A8-%D9%84%D9%84%D8%A7%D9%8A%D8%AC%D8%A7%D8%B1.jpg"
+    },
+    "حب للايجار الموسم 1": {
+      "name": "حب للايجار - الموسم 1",
+      "category": "مسلسلات تركية مدبلجة",
+      "is_movie": false,
+      "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/tr-%D8%AD%D8%A8-%D9%84%D9%84%D8%A7%D9%8A%D8%AC%D8%A7%D8%B1.jpg"
+    },
+    "شماريخ": {
+      "name": "شماريخ",
+      "category": "أفلام عربية",
+      "is_movie": true,
+      "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/orig-%D9%81%D9%8A%D9%84%D9%85-%D8%B4%D9%85%D8%A7%D8%B1%D9%8A%D8%AE-37.jpg"
+    },
+    "اهل الكهف": {
+      "name": "اهل الكهف",
+      "category": "أفلام عربية",
+      "is_movie": true,
+      "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/orig-%D9%81%D9%8A%D9%84%D9%85-%D8%A7%D9%87%D9%84-%D8%A7%D9%84%D9%83%D9%87%D9%81-35.jpg"
+    },
+    "ال هارون": {
+      "name": "ال هارون",
+      "category": "أفلام عربية",
+      "is_movie": true,
+      "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/orig-%D9%81%D9%8A%D9%84%D9%85-%D8%A7%D9%84-%D9%87%D8%A7%D8%B1%D9%88%D9%86-34.jpg"
+    },
+    "العنكبوت": {
+      "name": "العنكبوت",
+      "category": "أفلام عربية",
+      "is_movie": true,
+      "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/orig-%D9%81%D9%8A%D9%84%D9%85-%D8%A7%D9%84%D8%B9%D9%86%D9%83%D8%A8%D9%88%D8%AA-31.jpg"
+    },
+    "اكس مراتي": {
+      "name": "اكس مراتي",
+      "category": "أفلام عربية",
+      "is_movie": true,
+      "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/ar8-%D9%81%D9%8A%D9%84%D9%85-%D8%A7%D9%83%D8%B3-%D9%85%D8%B1%D8%A7%D8%AA%D9%8A.jpg"
+    },
+    "فيلينتا الموسم 1": {
+      "name": "فيلينتا - الموسم 1",
+      "category": "مسلسلات تركية مدبلجة",
+      "is_movie": false,
+      "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/imdb-%D9%81%D9%8A%D9%84%D9%8A%D9%86%D8%AA%D8%A7.jpg"
+    },
+    "الخياط الموسم 3": {
+      "name": "الخياط - الموسم 3",
+      "category": "مسلسلات تركية مدبلجة",
+      "is_movie": false,
+      "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/im-%D8%A7%D9%84%D8%AE%D9%8A%D8%A7%D8%B7.jpg"
+    },
+    "الخياط الموسم 2": {
+      "name": "الخياط - الموسم 2",
+      "category": "مسلسلات تركية مدبلجة",
+      "is_movie": false,
+      "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/im-%D8%A7%D9%84%D8%AE%D9%8A%D8%A7%D8%B7.jpg"
+    },
+    "المحافظ الموسم 4": {
+      "name": "المحافظ - الموسم 4",
+      "category": "مسلسلات تركية مدبلجة",
+      "is_movie": false,
+      "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/fin-%D8%A7%D9%84%D9%85%D8%AD%D8%A7%D9%81%D8%B8.jpg"
+    },
+    "المحافظ الموسم 3": {
+      "name": "المحافظ - الموسم 3",
+      "category": "مسلسلات تركية مدبلجة",
+      "is_movie": false,
+      "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/fin-%D8%A7%D9%84%D9%85%D8%AD%D8%A7%D9%81%D8%B8.jpg"
+    },
+    "المحافظ الموسم 2": {
+      "name": "المحافظ - الموسم 2",
+      "category": "مسلسلات تركية مدبلجة",
+      "is_movie": false,
+      "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/fin-%D8%A7%D9%84%D9%85%D8%AD%D8%A7%D9%81%D8%B8.jpg"
+    },
+    "الخياط الموسم 1": {
+      "name": "الخياط - الموسم 1",
+      "category": "مسلسلات تركية مدبلجة",
+      "is_movie": false,
+      "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/im-%D8%A7%D9%84%D8%AE%D9%8A%D8%A7%D8%B7.jpg"
+    },
+    "اوراق النسيان": {
+      "name": "اوراق النسيان",
+      "category": "مسلسلات تركية مدبلجة",
+      "is_movie": false,
+      "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/orig-%D8%A7%D9%88%D8%B1%D8%A7%D9%82-%D8%A7%D9%84%D9%86%D8%B3%D9%8A%D8%A7%D9%86-1372.jpg"
+    },
+    "المحافظ الموسم 1": {
+      "name": "المحافظ - الموسم 1",
+      "category": "مسلسلات تركية مدبلجة",
+      "is_movie": false,
+      "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/fin-%D8%A7%D9%84%D9%85%D8%AD%D8%A7%D9%81%D8%B8.jpg"
+    },
+    "ولد وبنت وشايب": {
+      "name": "ولد وبنت وشايب",
+      "category": "مسلسلات عربية",
+      "is_movie": false,
+      "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/pin-%D9%88%D9%84%D8%AF-%D9%88%D8%A8%D9%86%D8%AA-%D9%88%D8%B4%D8%A7%D9%8A%D8%A8.jpg"
+    },
+    "حالات نادره": {
+      "name": "حالات نادرة",
+      "category": "مسلسلات عربية",
+      "is_movie": false,
+      "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/orig-%D8%AD%D8%A7%D9%84%D8%A7%D8%AA-%D9%86%D8%A7%D8%AF%D8%B1%D8%A9-1334.jpg"
+    },
+    "قهوه المحطه": {
+      "name": "قهوة المحطة",
+      "category": "مسلسلات عربية",
+      "is_movie": false,
+      "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/l-%D9%82%D9%87%D9%88%D8%A9-%D8%A7%D9%84%D9%85%D8%AD%D8%B7%D8%A9.jpg"
+    },
+    "خالد نور وولده نور خالد": {
+      "name": "خالد نور وولده نور خالد",
+      "category": "مسلسلات عربية",
+      "is_movie": false,
+      "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/orig-%D8%AE%D8%A7%D9%84%D8%AF-%D9%86%D9%88%D8%B1-%D9%88%D9%88%D9%84%D8%AF%D9%87-%D9%86%D9%88%D8%B1-%D8%AE%D8%A7%D9%84%D8%AF-1304.jpg"
+    },
+    "برغم القانون": {
+      "name": "برغم القانون",
+      "category": "مسلسلات عربية",
+      "is_movie": false,
+      "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/orig-%D8%A8%D8%B1%D8%BA%D9%85-%D8%A7%D9%84%D9%82%D8%A7%D9%86%D9%88%D9%86-1290.jpg"
+    },
+    "ما تراه ليس كما يبدو الوكيل": {
+      "name": "ما تراه ليس كما يبدو - الوكيل",
+      "category": "مسلسلات عربية",
+      "is_movie": false,
+      "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/web-%D9%85%D8%A7-%D8%AA%D8%B1%D8%A7%D9%87-%D9%84%D9%8A%D8%B3-%D9%83%D9%85%D8%A7-%D9%8A%D8%A8%D8%AF%D9%88---%D8%A7%D9%84%D9%88%D9%83%D9%8A%D9%84.jpg"
+    },
+    "ما تراه ليس كما يبدو نور مكسور": {
+      "name": "ما تراه ليس كما يبدو - نور مكسور",
+      "category": "مسلسلات عربية",
+      "is_movie": false,
+      "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/web-%D9%85%D8%A7-%D8%AA%D8%B1%D8%A7%D9%87-%D9%84%D9%8A%D8%B3-%D9%83%D9%85%D8%A7-%D9%8A%D8%A8%D8%AF%D9%88---%D9%86%D9%88%D8%B1-%D9%85%D9%83%D8%B3%D9%88%D8%B1.jpg"
+    },
+    "ما تراه ليس كما يبدو ديجافو": {
+      "name": "ما تراه ليس كما يبدو - ديجافو",
+      "category": "مسلسلات عربية",
+      "is_movie": false,
+      "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/web-%D9%85%D8%A7-%D8%AA%D8%B1%D8%A7%D9%87-%D9%84%D9%8A%D8%B3-%D9%83%D9%85%D8%A7-%D9%8A%D8%A8%D8%AF%D9%88---%D8%AF%D9%8A%D8%AC%D8%A7%D9%81%D9%88.jpg"
+    },
+    "ما تراه ليس كما يبدو بتوقيت 2028": {
+      "name": "ما تراه ليس كما يبدو - بتوقيت 2028",
+      "category": "مسلسلات عربية",
+      "is_movie": false,
+      "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/pin-%D9%85%D8%A7-%D8%AA%D8%B1%D8%A7%D9%87-%D9%84%D9%8A%D8%B3-%D9%83%D9%85%D8%A7-%D9%8A%D8%A8%D8%AF%D9%88-%D8%A8%D8%AA%D9%88%D9%82%D9%8A%D8%AA-2028.jpg"
+    },
+    "ما تراه ليس كما يبدو فلاش باك": {
+      "name": "ما تراه ليس كما يبدو - فلاش باك",
+      "category": "مسلسلات عربية",
+      "is_movie": false,
+      "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/fix-flashback.jpg"
+    },
+    "عهد انيس": {
+      "name": "عهد انيس",
+      "category": "مسلسلات عربية",
+      "is_movie": false,
+      "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/orig-%D8%B9%D9%87%D8%AF-%D8%A7%D9%86%D9%8A%D8%B3-1224.jpg"
+    },
+    "كارثه طبيعيه": {
+      "name": "كارثة طبيعية",
+      "category": "مسلسلات عربية",
+      "is_movie": false,
+      "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/orig-%D9%83%D8%A7%D8%B1%D8%AB%D8%A9-%D8%B7%D8%A8%D9%8A%D8%B9%D9%8A%D8%A9-1217.jpg"
+    },
+    "النص الموسم 1": {
+      "name": "النص - الموسم 1",
+      "category": "مسلسلات عربية",
+      "is_movie": false,
+      "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/orig-%D8%A7%D9%84%D9%86%D8%B5-1207.jpg"
+    },
+    "اسود باهت": {
+      "name": "اسود باهت",
+      "category": "مسلسلات عربية",
+      "is_movie": false,
+      "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/ar7-%D8%A7%D8%B3%D9%88%D8%AF-%D8%A8%D8%A7%D9%87%D8%AA.jpg"
+    },
+    "قابيل": {
+      "name": "قابيل",
+      "category": "مسلسلات عربية",
+      "is_movie": false,
+      "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/orig-%D9%82%D8%A7%D8%A8%D9%8A%D9%84-1154.jpg"
+    },
+    "افاتار مدبلج": {
+      "name": "أفاتار (مدبلج)",
+      "category": "أفلام مدبلجة",
+      "is_movie": true,
+      "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/%D8%A7%D9%81%D8%A7%D8%AA%D8%A7%D8%B1-%D8%A7%D9%84%D8%AC%D8%B2%D8%A1-2-2cde4645.jpg"
+    },
+    "ساعته وتاريخه": {
+      "name": "ساعته وتاريخه",
+      "category": "مسلسلات عربية",
+      "is_movie": false,
+      "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/orig-%D8%B3%D8%A7%D8%B9%D8%AA%D9%87-%D9%88%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%D9%87-1146.jpg"
+    },
+    "مملكه الحرير": {
+      "name": "مملكة الحرير",
+      "category": "مسلسلات عربية",
+      "is_movie": false,
+      "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/orig-%D9%85%D9%85%D9%84%D9%83%D8%A9-%D8%A7%D9%84%D8%AD%D8%B1%D9%8A%D8%B1-1119.jpg"
+    },
+    "موعد مع الماضي": {
+      "name": "موعد مع الماضي",
+      "category": "مسلسلات عربية",
+      "is_movie": false,
+      "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/orig-%D9%85%D9%88%D8%B9%D8%AF-%D9%85%D8%B9-%D8%A7%D9%84%D9%85%D8%A7%D8%B6%D9%8A-1109.jpg"
+    },
+    "ب 100 وش": {
+      "name": "بـ 100 وش",
+      "category": "مسلسلات عربية",
+      "is_movie": false,
+      "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/fix-100-wesh.jpg"
+    },
+    "في كل اسبوع يوم جمعه": {
+      "name": "فى كل اسبوع يوم جمعة",
+      "category": "مسلسلات عربية",
+      "is_movie": false,
+      "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/ar4-%D9%81%D9%89-%D9%83%D9%84-%D8%A7%D8%B3%D8%A8%D9%88%D8%B9-%D9%8A%D9%88%D9%85-%D8%AC%D9%85%D8%B9%D8%A9.jpg"
+    },
+    "لعبه نيوتن": {
+      "name": "لعبة نيوتن",
+      "category": "مسلسلات عربية",
+      "is_movie": false,
+      "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/orig-%D9%84%D8%B9%D8%A8%D8%A9-%D9%86%D9%8A%D9%88%D8%AA%D9%86-1061.jpg"
+    },
+    "منوره باهلها": {
+      "name": "منورة باهلها",
+      "category": "مسلسلات عربية",
+      "is_movie": false,
+      "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/fix-menawara.jpg"
+    },
+    "الصندوق الاسود": {
+      "name": "الصندوق الاسود",
+      "category": "أفلام عربية",
+      "is_movie": true,
+      "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/pin-%D8%A7%D9%84%D8%B5%D9%86%D8%AF%D9%88%D9%82-%D8%A7%D9%84%D8%A7%D8%B3%D9%88%D8%AF.jpg"
+    },
+    "الليله الكبيره": {
+      "name": "الليله الكبيره",
+      "category": "أفلام عربية",
+      "is_movie": true,
+      "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/pin-%D8%A7%D9%84%D9%84%D9%8A%D9%84%D9%87-%D8%A7%D9%84%D9%83%D8%A8%D9%8A%D8%B1%D9%87.jpg"
+    },
+    "تراب الماس": {
+      "name": "تراب الماس",
+      "category": "أفلام عربية",
+      "is_movie": true,
+      "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/ar6-%D8%AA%D8%B1%D8%A7%D8%A8-%D8%A7%D9%84%D9%85%D8%A7%D8%B3.jpg"
+    },
+    "الفيل الازرق": {
+      "name": "الفيل الازرق",
+      "category": "أفلام عربية",
+      "is_movie": true,
+      "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/imdb-%D9%81%D9%8A%D9%84%D9%85-%D8%A7%D9%84%D9%81%D9%8A%D9%84-%D8%A7%D9%84%D8%A7%D8%B2%D8%B1%D9%82.jpg"
+    },
+    "ضربه معلم": {
+      "name": "ضربة معلم",
+      "category": "مسلسلات عربية",
+      "is_movie": false,
+      "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/orig-%D8%B6%D8%B1%D8%A8%D8%A9-%D9%85%D8%B9%D9%84%D9%85-1014.jpg"
+    },
+    "فن الحرب": {
+      "name": "فن الحرب",
+      "category": "مسلسلات عربية",
+      "is_movie": false,
+      "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/orig-%D9%81%D9%86-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-1006.jpg"
+    },
+    "الاخ الكبير": {
+      "name": "الاخ الكبير",
+      "category": "مسلسلات عربية",
+      "is_movie": false,
+      "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/fix-akh-kabir.jpg"
+    },
+    "صحاب الارض": {
+      "name": "صحاب الارض",
+      "category": "مسلسلات عربية",
+      "is_movie": false,
+      "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/orig-%D8%B5%D8%AD%D8%A7%D8%A8-%D8%A7%D9%84%D8%A7%D8%B1%D8%B6-969.jpg"
+    },
+    "حد اقصي": {
+      "name": "حد اقصى",
+      "category": "مسلسلات عربية",
+      "is_movie": false,
+      "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/orig-%D8%AD%D8%AF-%D8%A7%D9%82%D8%B5%D9%89-957.jpg"
+    },
+    "المداح": {
+      "name": "المداح",
+      "category": "مسلسلات عربية",
+      "is_movie": false,
+      "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/orig-%D8%A7%D9%84%D9%85%D8%AF%D8%A7%D8%AD-942.jpg"
+    },
+    "المصيده": {
+      "name": "المصيدة",
+      "category": "مسلسلات عربية",
+      "is_movie": false,
+      "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/ar3-%D8%A7%D9%84%D9%85%D8%B5%D9%8A%D8%AF%D8%A9.jpg"
+    },
+    "عين سحريه": {
+      "name": "عين سحرية",
+      "category": "مسلسلات عربية",
+      "is_movie": false,
+      "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/orig-%D8%B9%D9%8A%D9%86-%D8%B3%D8%AD%D8%B1%D9%8A%D8%A9-932.jpg"
+    },
+    "المشروع اكس": {
+      "name": "المشروع اكس",
+      "category": "أفلام عربية",
+      "is_movie": true,
+      "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/fix-project-x.jpg"
+    },
+    "شقو": {
+      "name": "شقو",
+      "category": "أفلام عربية",
+      "is_movie": true,
+      "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/pin-%D9%81%D9%8A%D9%84%D9%85-%D8%B4%D9%82%D9%88.jpg"
+    },
+    "الدشاش": {
+      "name": "الدشاش",
+      "category": "أفلام عربية",
+      "is_movie": true,
+      "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/pin-%D9%81%D9%8A%D9%84%D9%85-%D8%A7%D9%84%D8%AF%D8%B4%D8%A7%D8%B4.jpg"
+    },
+    "الهنا اللي انا فيه": {
+      "name": "الهنا اللي انا فيه",
+      "category": "أفلام عربية",
+      "is_movie": true,
+      "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/orig-%D9%81%D9%8A%D9%84%D9%85-%D8%A7%D9%84%D9%87%D9%86%D8%A7-%D8%A7%D9%84%D9%84%D9%8A-%D8%A7%D9%86%D8%A7-%D9%81%D9%8A%D9%87-138942e7.jpg"
+    },
+    "ريستارت": {
+      "name": "ريستارت",
+      "category": "أفلام عربية",
+      "is_movie": true,
+      "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/orig-%D9%81%D9%8A%D9%84%D9%85-%D8%B1%D9%8A%D8%B3%D8%AA%D8%A7%D8%B1%D8%AA-c67c9168.jpg"
+    },
+    "مناعه": {
+      "name": "مناعة",
+      "category": "مسلسلات عربية",
+      "is_movie": false,
+      "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/orig-%D9%85%D9%86%D8%A7%D8%B9%D8%A9-909.jpg"
+    },
+    "عايشه الدور": {
+      "name": "عايشة الدور",
+      "category": "مسلسلات عربية",
+      "is_movie": true,
+      "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/fix-aysha-dor.jpg"
+    },
+    "اتنين غيرنا": {
+      "name": "اتنين غيرنا",
+      "category": "مسلسلات عربية",
+      "is_movie": false,
+      "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/orig-%D8%A7%D8%AA%D9%86%D9%8A%D9%86-%D8%BA%D9%8A%D8%B1%D9%86%D8%A7-894.jpg"
+    },
+    "قلبي ومفتاحه": {
+      "name": "قلبي ومفتاحه",
+      "category": "مسلسلات عربية",
+      "is_movie": true,
+      "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/fix-qalbi.jpg"
+    },
+    "حكيم باشا": {
+      "name": "حكيم باشا",
+      "category": "مسلسلات عربية",
+      "is_movie": true,
+      "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/fix-hakim.jpg"
+    },
+    "جرح قديم": {
+      "name": "جرح قديم",
+      "category": "مسلسلات عربية",
+      "is_movie": true,
+      "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/fix-jarh-qadeem.jpg"
+    },
+    "المداح اسطوره النهايه": {
+      "name": "المداح أسطورة النهاية",
+      "category": "مسلسلات عربية",
+      "is_movie": false,
+      "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/ar7-%D8%A7%D9%84%D9%85%D8%AF%D8%A7%D8%AD-%D8%A3%D8%B3%D8%B7%D9%88%D8%B1%D8%A9-%D8%A7%D9%84%D9%86%D9%87%D8%A7%D9%8A%D8%A9.jpg"
+    },
+    "منتهي الصلاحيه": {
+      "name": "مسلسل منتهي الصلاحيه",
+      "category": "مسلسلات عربية",
+      "is_movie": false,
+      "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/orig-%D9%85%D9%86%D8%AA%D9%87%D9%8A-%D8%A7%D9%84%D8%B5%D9%84%D8%A7%D8%AD%D9%8A%D8%A9-848.jpg"
+    },
+    "لام شمسيه": {
+      "name": "مسلسل لام شمسيه",
+      "category": "مسلسلات عربية",
+      "is_movie": true,
+      "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/orig-%D9%84%D8%A7%D9%85-%D8%B4%D9%85%D8%B3%D9%8A%D8%A9-833.jpg"
+    },
+    "الحلانجي": {
+      "name": "مسلسل الحلانجي",
+      "category": "مسلسلات عربية",
+      "is_movie": true,
+      "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/orig-%D8%A7%D9%84%D8%AD%D9%84%D8%A7%D9%86%D8%AC%D9%8A-823.jpg"
+    },
+    "سيد الناس": {
+      "name": "مسلسل سيد الناس",
+      "category": "مسلسلات عربية",
+      "is_movie": true,
+      "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/orig-%D8%B3%D9%8A%D8%AF-%D8%A7%D9%84%D9%86%D8%A7%D8%B3-792.jpg"
+    },
+    "جوما": {
+      "name": "جوما",
+      "category": "مسلسلات عربية",
+      "is_movie": true,
+      "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/fix-joma.jpg"
+    },
+    "اش اش": {
+      "name": "اش اش",
+      "category": "مسلسلات عربية",
+      "is_movie": true,
+      "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/fix-esh-esh.jpg"
+    },
+    "الف ليله وليله جودر": {
+      "name": "الف ليلة وليلة: جودر",
+      "category": "مسلسلات عربية",
+      "is_movie": false,
+      "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/pin-%D8%A7%D9%84%D9%81-%D9%84%D9%8A%D9%84%D9%87-%D9%88%D9%84%D9%8A%D9%84%D9%87-%D8%AC%D9%88%D8%AF%D8%B1.jpg"
+    },
+    "الف ليله وليله حلقه": {
+      "name": "الف ليله وليله حلقة",
+      "category": "مسلسلات عربية",
+      "is_movie": false,
+      "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/ar3-%D8%A7%D9%84%D9%81-%D9%84%D9%8A%D9%84%D8%A9-%D9%88%D9%84%D9%8A%D9%84%D8%A9.jpg"
+    },
+    "بدون سابق انذار": {
+      "name": "بدون سابق انذار",
+      "category": "مسلسلات عربية",
+      "is_movie": false,
+      "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/orig-%D8%A8%D8%AF%D9%88%D9%86-%D8%B3%D8%A7%D8%A8%D9%82-%D8%A7%D9%86%D8%B0%D8%A7%D8%B1-564.jpg"
+    },
+    "انا لحبيبي": {
+      "name": "انا لحبيبي",
+      "category": "أفلام عربية",
+      "is_movie": true,
+      "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/orig-%D8%A7%D9%86%D8%A7-%D9%84%D8%AD%D8%A8%D9%8A%D8%A8%D9%8A-545.jpg"
+    },
+    "اخي فوق الشجره": {
+      "name": "اخي فوق الشجره",
+      "category": "أفلام عربية",
+      "is_movie": true,
+      "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/orig-%D8%A7%D8%AE%D9%8A-%D9%81%D9%88%D9%82-%D8%A7%D9%84%D8%B4%D8%AC%D8%B1%D9%87-544.jpg"
+    },
+    "وش في وش": {
+      "name": "وش في وش",
+      "category": "أفلام عربية",
+      "is_movie": true,
+      "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/orig-%D9%88%D8%B4-%D9%81%D9%8A-%D9%88%D8%B4-542.jpg"
+    },
+    "مقسوم": {
+      "name": "مقسوم",
+      "category": "أفلام عربية",
+      "is_movie": true,
+      "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/orig-%D9%85%D9%82%D8%B3%D9%88%D9%85-540.jpg"
+    },
+    "ابو نسب": {
+      "name": "ابو نسب",
+      "category": "أفلام عربية",
+      "is_movie": true,
+      "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/orig-%D8%A7%D8%A8%D9%88-%D9%86%D8%B3%D8%A8-537.jpg"
+    },
+    "السرب": {
+      "name": "السرب",
+      "category": "أفلام عربية",
+      "is_movie": true,
+      "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/orig-%D8%A7%D9%84%D8%B3%D8%B1%D8%A8-536.jpg"
+    },
+    "عالماشي": {
+      "name": "عالماشي",
+      "category": "أفلام عربية",
+      "is_movie": true,
+      "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/orig-%D8%B9%D8%A7%D9%84%D9%85%D8%A7%D8%B4%D9%8A-535.jpg"
+    },
+    "البيت بيتي": {
+      "name": "البيت بيتي",
+      "category": "مسلسلات عربية",
+      "is_movie": false,
+      "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/v2-%D8%A7%D9%84%D8%A8%D9%8A%D8%AA-%D8%A8%D9%8A%D8%AA%D9%83-2.jpg"
+    },
+    "الاصليين": {
+      "name": "الأصليين",
+      "category": "أفلام عربية",
+      "is_movie": true,
+      "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/orig-%D9%81%D9%8A%D9%84%D9%85-%D8%A7%D9%84%D8%A7%D8%B5%D9%84%D9%8A%D9%8A%D9%86-169.jpg"
+    },
+    "التفاح الحرام الموسم 2": {
+      "name": "التفاح الحرام - الموسم 2",
+      "category": "مسلسلات تركية مدبلجة",
+      "is_movie": false,
+      "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/im-%D8%A7%D9%84%D8%AA%D9%81%D8%A7%D8%AD-%D8%A7%D9%84%D8%AD%D8%B1%D8%A7%D9%85-%D8%A7%D9%84%D9%85%D9%88%D8%B3%D9%85-2.jpg"
+    },
+    "ليله العيد": {
+      "name": "ليلة العيد",
+      "category": "أفلام عربية",
+      "is_movie": true,
+      "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/orig-%D9%81%D9%8A%D9%84%D9%85-%D9%84%D9%8A%D9%84%D9%87-%D8%B9%D9%8A%D8%AF-a654594a.jpg"
+    },
+    "يوم 13": {
+      "name": "يوم 13",
+      "category": "أفلام عربية",
+      "is_movie": true,
+      "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/real-%D9%81%D9%8A%D9%84%D9%85-%D9%8A%D9%88%D9%85-13.jpg"
+    },
+    "انت من احببت الموسم الثاني": {
+      "name": "انت من احببت الموسم الثاني",
+      "category": "مسلسلات تركية مدبلجة",
+      "is_movie": false,
+      "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/fin-%D8%A7%D9%86%D8%AA-%D9%85%D9%86-%D8%A7%D8%AD%D8%A8%D8%A8%D8%AA-%D8%A7%D9%84%D9%85%D9%88%D8%B3%D9%85-2.jpg"
+    },
+    "الوريث ولي العهد": {
+      "name": "الوريث ولي العهد",
+      "category": "مسلسلات تركية مدبلجة",
+      "is_movie": false,
+      "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/tr-%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D8%AB---%D9%88%D9%84%D9%8A-%D8%A7%D9%84%D8%B9%D9%87%D8%AF.jpg"
+    },
+    "ابواب القدر": {
+      "name": "ابواب القدر",
+      "category": "مسلسلات تركية مدبلجة",
+      "is_movie": false,
+      "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/tr-%D8%A7%D8%A8%D9%88%D8%A7%D8%A8-%D8%A7%D9%84%D9%82%D8%AF%D8%B1-%D8%A7%D9%84%D9%85%D9%88%D8%B3%D9%85-2.jpg"
+    },
+    "الصندوق": {
+      "name": "الصندوق",
+      "category": "أفلام عربية",
+      "is_movie": true,
+      "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/pin-%D8%A7%D9%84%D8%B5%D9%86%D8%AF%D9%88%D9%82-%D8%A7%D9%84%D8%A7%D8%B3%D9%88%D8%AF.jpg"
+    },
+    "عائشه": {
+      "name": "عائشة",
+      "category": "مسلسلات عربية",
+      "is_movie": false,
+      "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/aysha-c1039949.png"
+    },
+    "مملكه الحرير ايجي بست": {
+      "name": "مملكة الحرير ايجي بست",
+      "category": "مسلسلات عربية",
+      "is_movie": false,
+      "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/orig-%D9%85%D9%85%D9%84%D9%83%D8%A9-%D8%A7%D9%84%D8%AD%D8%B1%D9%8A%D8%B1-1119.jpg"
+    },
+    "جودا اكبر الجزء الرابع": {
+      "name": "جودا أكبر الجزء الرابع",
+      "category": "مسلسلات هندية مدبلجة",
+      "is_movie": false,
+      "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/imdb-%D8%AC%D9%88%D8%AF%D8%A7-%D8%A3%D9%83%D8%A8%D8%B1.jpg"
+    },
+    "العبقري": {
+      "name": "العبقري",
+      "category": "مسلسلات تركية مدبلجة",
+      "is_movie": false,
+      "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/orig-%D8%A7%D9%84%D8%B9%D8%A8%D9%82%D8%B1%D9%8A-%D9%85%D8%AF%D8%A8%D9%84%D8%AC.jpg"
+    },
+    "الوصال": {
+      "name": "الوصال",
+      "category": "مسلسلات تركية مدبلجة",
+      "is_movie": false,
+      "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/wasal-s1.jpg"
+    }
+  },
+  "renames": {
+    "ابن سينا العبقري الصغير": "ابن سينا العبقري",
+    "العبقري مدبلج": "العبقري",
+    "ابواب القدر مدبلج": "ابواب القدر",
+    "الوريث": "الوريث ولي العهد",
+    "البيت بيتي الموسم 2": "البيت بيتي",
+    "الاصليين": "الأصليين"
+  },
+  "aliases": {
+    "ابن سينا العبقري الصغير": "ابن سينا العبقري",
+    "العبقري مدبلج": "العبقري",
+    "الوريث ولي العهد مدبلج": "الوريث ولي العهد",
+    "الوريث": "الوريث ولي العهد",
+    "ابواب القدر مدبلج": "ابواب القدر",
+    "ابواب القدر 2 الموسم الثاني": "ابواب القدر",
+    "ابواب القدر الموسم الثاني": "ابواب القدر",
+    "البيت بيتي الموسم 2": "البيت بيتي",
+    "البيت بيتي الموسم الثاني": "البيت بيتي",
+    "الحب ورطه مدبلج": "الحب ورطة",
+    "حياتي الرائعه مدبلج": "حياتي الرائعة",
+    "فاطمه مدبلج": "فاطمة الموسم الاول",
+    "ما هو ذنب فاطمه جول": "فاطمة الموسم الاول",
+    "ما زلت في 17": "مازلت في 17",
+    "حب للايجار مدبلج": "حب للايجار - الموسم 1",
+    "حب للايجار مدبلج الموسم 1": "حب للايجار - الموسم 1",
+    "حب للايجار مدبلج الموسم 2": "حب للايجار - الموسم 2",
+    "المشردون مدبلج": "المشردون 2 الموسم الثاني",
+    "المشردون": "المشردون 2 الموسم الثاني",
+    "انت من احببت": "انت من احببت الموسم الثاني",
+    "انت من احببت 2": "انت من احببت 2 الموسم الثاني",
+    "النص": "النص - الموسم 1",
+    "المنظمه": "القلعة المنظمة",
+    "لعبه الحظ مدبلج": "لعبة الحظ",
+    "الخياط مدبلج": "الخياط - الموسم 1",
+    "الخياط": "الخياط - الموسم 1",
+    "الخياط terzi الموسم الثاني": "الخياط - الموسم 2",
+    "جودا اكبر مدبلج": "جودا أكبر",
+    "الحقيقه والخيال مدبلج": "الحقيقة والخيال",
+    "خفقان": "الخفقان",
+    "ورود وذنوب الموسم 2": "ورود وذنوب"
+  },
+  "known_new_works": {},
+  "blocked_patterns": [
+    "مترجم",
+    "ترجمة",
+    "subtitled",
+    "trt drama arabic"
+  ],
+  "user_overrides": [
+    "مسلسل الوصال تركي مدبلج",
+    "مسلسل ابن سينا العبقري تركي مترجم (الاستثناء الوحيد)",
+    "مسلسل العبقري تركي مدبلج",
+    "مسلسل عائشة عربي",
+    "مسلسل ابواب القدر تركي مدبلج — الحلقة 10 فقط (الموسم 1 والموسم 2 نفس الحلقة)",
+    "مسلسل الوريث ولي العهد تركي مدبلج",
+    "فيلم يوم 13 عربي",
+    "فيلم ليلة العيد عربي",
+    "فيلم الأصليين عربي",
+    "فيلم عالماشي عربي",
+    "مسلسل البيت بيتي عربي"
+  ],
+  "drop_series": [
+    "ابواب القدر 2 الموسم الثاني"
+  ]
+}
