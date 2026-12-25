@@ -1330,8 +1330,8 @@
       "status": "active",
       "episodes": {
         "2": {
-          "status": "downloaded",
-          "at": "2026-12-25T21:56:36+00:00"
+          "status": "uploaded",
+          "at": "2026-12-25T21:57:36+00:00"
         },
         "1": {
           "status": "uploaded",
@@ -1339,11 +1339,12 @@
         }
       },
       "created_at": "2026-12-25T21:56:36+00:00",
-      "updated_at": "2026-12-25T21:57:16+00:00",
-      "download_fail_count": 0
+      "updated_at": "2026-12-25T21:57:36+00:00",
+      "download_fail_count": 0,
+      "upload_fail_count": 0
     }
   },
   "batch_size": 2,
   "paused_manual": false,
-  "updated_at": "2026-12-25T21:57:16+00:00"
+  "updated_at": "2026-12-25T21:57:36+00:00"
 }
