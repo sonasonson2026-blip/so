@@ -2,20 +2,6 @@
   "items": [
     {
       "name": "امرأة الموسم الثالث",
-      "num": 3,
-      "url": "https://yam.ahwaktv.net/watch.php?vid=0335d8ea6",
-      "urls": [
-        "https://yam.ahwaktv.net/watch.php?vid=0335d8ea6"
-      ],
-      "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/tr-amraa-mawsam-3-yam.jpg",
-      "category": "مسلسلات تركية مدبلجة",
-      "source": "yam-dubbed",
-      "status": "pending",
-      "added_at": "2026-12-25T21:12:38+00:00",
-      "num_verified": true
-    },
-    {
-      "name": "امرأة الموسم الثالث",
       "num": 4,
       "url": "https://yam.ahwaktv.net/watch.php?vid=179309da5",
       "urls": [
@@ -24,7 +10,7 @@
       "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/tr-amraa-mawsam-3-yam.jpg",
       "category": "مسلسلات تركية مدبلجة",
       "source": "yam-dubbed",
-      "status": "pending",
+      "status": "downloading",
       "added_at": "2026-12-25T21:12:38+00:00",
       "num_verified": true
     },
@@ -135,5 +121,5 @@
       "requeued_at": "2026-12-25T21:16:14.519746+00:00"
     }
   ],
-  "updated_at": "2026-12-25T22:03:52.472742+00:00"
+  "updated_at": "2026-12-25T22:05:15.719827+00:00"
 }
