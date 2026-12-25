@@ -2,22 +2,6 @@
   "items": [
     {
       "name": "لعبة الحياة",
-      "num": 4,
-      "url": "https://u.3seq.com/video/modablaj-hayat-bugun-episode-04-cixy/",
-      "urls": [
-        "https://u.3seq.com/video/modablaj-hayat-bugun-episode-04-cixy/"
-      ],
-      "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/tr-luebat-alhayah-yam.jpg",
-      "category": "مسلسلات تركية مدبلجة",
-      "source": "u3seq-dubbed",
-      "status": "downloading",
-      "added_at": "2026-12-25T21:12:38+00:00",
-      "num_verified": true,
-      "requeued_from": "https://yam.ahwaktv.net/watch.php?vid=c21d8d57e",
-      "requeued_at": "2026-12-25T21:16:02.468168+00:00"
-    },
-    {
-      "name": "لعبة الحياة",
       "num": 5,
       "url": "https://u.3seq.com/video/modablaj-hayat-bugun-episode-05-pm7c/",
       "urls": [
@@ -487,5 +471,5 @@
       "requeued_at": "2026-12-25T21:16:14.519746+00:00"
     }
   ],
-  "updated_at": "2026-12-25T21:20:06.769013+00:00"
+  "updated_at": "2026-12-25T21:20:26.955794+00:00"
 }
