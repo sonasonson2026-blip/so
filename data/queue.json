@@ -2,22 +2,6 @@
   "items": [
     {
       "name": "محكوم",
-      "num": 3,
-      "url": "https://u.3seq.com/video/modablaj-mahkum-episode-s01e03-4f91/",
-      "urls": [
-        "https://u.3seq.com/video/modablaj-mahkum-episode-s01e03-4f91/"
-      ],
-      "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/tr-mahkum-yam.jpg",
-      "category": "مسلسلات تركية مدبلجة",
-      "source": "u3seq-dubbed",
-      "status": "pending",
-      "added_at": "2026-12-25T21:12:38+00:00",
-      "num_verified": true,
-      "requeued_from": "https://yam.ahwaktv.net/watch.php?vid=a0452b73a",
-      "requeued_at": "2026-12-25T21:16:07.324853+00:00"
-    },
-    {
-      "name": "محكوم",
       "num": 4,
       "url": "https://u.3seq.com/video/modablaj-mahkum-episode-s01e04-ncc7/",
       "urls": [
@@ -26,7 +10,7 @@
       "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/tr-mahkum-yam.jpg",
       "category": "مسلسلات تركية مدبلجة",
       "source": "u3seq-dubbed",
-      "status": "pending",
+      "status": "downloading",
       "added_at": "2026-12-25T21:12:38+00:00",
       "num_verified": true,
       "requeued_from": "https://yam.ahwaktv.net/watch.php?vid=18928d64f",
@@ -311,5 +295,5 @@
       "requeued_at": "2026-12-25T21:16:14.519746+00:00"
     }
   ],
-  "updated_at": "2026-12-25T21:50:21.941843+00:00"
+  "updated_at": "2026-12-25T21:52:31.750914+00:00"
 }
