@@ -1,31 +1,38 @@
 # تشغيل خط Shoof على GitHub Actions
 
 ## الملف
-`.github/workflows/dlup.yml` — ينزّل الحلقات من الطابور، يضغطها 240p، يرفعها إلى قناة Telegram، ثم يدفع `data/` إلى هذا المستودع.
+`.github/workflows/dlup.yml` — ينزّل الحلقات من الطابور، يضغطها 240p، يرفعها إلى قناة Telegram، ثم يزامن الكتالوج مع مستودع التطبيق ويدفع `data/` إلى هذا المستودع.
 
 ## الأسرار المطلوبة
 تُضاف من `Settings → Secrets and variables → Actions` (لا تُكتب في أي ملف):
 
-| الاسم | الوصف |
-|---|---|
-| `API_ID` | Telegram API ID |
-| `API_HASH` | Telegram API Hash |
-| `SESSION_STRING` | جلسة Pyrogram |
-| `CHANNEL_ID` | قناة الرفع |
+| الاسم | الوصف | إلزامي؟ |
+|---|---|---|
+| `API_ID` | Telegram API ID | نعم |
+| `API_HASH` | Telegram API Hash | نعم |
+| `SESSION_STRING` | جلسة Pyrogram | نعم |
+| `CHANNEL_ID` | قناة الرفع | نعم |
+| `APP_REPO_PAT` | توكن يملك push على `shoof-apk`/`cima-data` لنشر الكتالوج | لا (تُخطَّى الخطوة إن غاب) |
+| `YT_PROXY` | بروكسي SOCKS5 ليوتيوب (إن توفر خارج WARP) | لا |
+| `YT_COOKIES_B64` | كوكيز يوتيوب base64 (للفيديوهات المقيّدة) | لا |
+| `PROXY_URL` / `PROXY_HOSTS` | بروكسي لمواقع المشغّلات المحجوبة | لا |
 
-اختيارية: `CHECK_CHANNELS`، `SOURCE_BASE_URL`، `SOURCE_CATEGORY`، `PROXY_URL`، `PROXY_HOSTS`.
+## يوتيوب وCloudflare WARP
+- مخارج GitHub محجوبة من يوتيوب (`Sign in to confirm you're not a bot`)، وكذلك Tor.
+- المسار المؤكَّد: **Cloudflare WARP** عبر `tools/warp_up.sh` (wgcf + wireproxy ⇒ SOCKS5 على `127.0.0.1:25344`).
+- إن نجح WARP تُضبط `YT_PROXY` تلقائيًا؛ وإن فشل تُؤجَّل حلقات يوتيوب ببصمة `youtube_route_down` وتُعاد في الدورة القادمة (بلا حرق محاولات ولا ترميز).
+- صيغة التنزيل: تفضيل H.264 + AAC ≤240p وب بتريت صوت منخفض (~40–60MB للحلقة) ⇒ استهلاك بيانات قليل للمشاهد وتفادي إعادة الترميز عند الرافع.
 
 ## التشغيل
-- يدويًا فقط حاليًا: `Actions → Shoof DLUP (تنزيل + رفع) → Run workflow`.
-- تشغيل واحد في كل مرة (concurrency group `shoof-dlup`).
-- سقف زمني: 90 دقيقة للمهمة و`DLUP_MAX_RUNTIME=5400` ثانية للخط الناعم.
-
-## إعدادات آمنة (لتفادي تعليق الحساب)
-- لا جدولة تلقائية مفتوحة: لا تشغيل 24/7.
-- مستودع عام: لا استهلاك لدقائق الفوترة.
-- استخدام مقتصر على أتمتة محتوى المشروع نفسه (تنزيل/رفع حلقاتك إلى قناتك).
-- لا موازاة: تشغيل واحد فقط، مع إلغاء أي تشغيل قديم عالق يدويًا.
-- لا طباعة لأي سرّ في السجلات؛ الـ `.env` يُنشأ داخل بيئة التشغيل فقط.
+- جدولة كل 8 ساعات (3 مرات يوميًا) + تشغيل يدوي: `Actions → Shoof DLUP → Run workflow`.
+- تشغيل واحد فقط (concurrency group `shoof-dlup`).
+- `SERIES_CONCURRENCY=2` ودفعة حلقتين: توازن بين السرعة واستقرار الذاكرة.
+- `EPISODE_TIMEOUT=2400` (داخلية) < `DL_TIMEOUT_S=3600` (خارجية) — لا خيوط يتيمة.
+- `DLUP_MAX_RUNTIME=9900` (سقف ناعم ~2س45د).
 
 ## ملاحظات
-- إن ظهر `HTTP 422: Actions has been disabled for this user` فهذا تعطيل على مستوى الحساب من GitHub وليس إعدادًا في المستودع؛ يلزم مراجعة دعم GitHub.
+- الضغط داخل حلقة الحلول البديلة: فشل المصدر/الضغط يجرّب المصدر التالي بدل حرق الحلقة.
+- لا `pkill` عام — الإيقاف يستهدف عمليات الخيط نفسه فقط.
+- أدوات الاستعادة موجودة في `tools/` (fix_numbering، publish_live، requeue_dubbed، sync_app_catalog …).
+- Kaggle محذوف من المتطلبات ولا يُستخدم.
+- إن ظهر `HTTP 422: Actions has been disabled for this user` فهذا تعطيل حساب من GitHub وليس إعدادًا بالمستودع.

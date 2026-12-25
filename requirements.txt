@@ -37,8 +37,6 @@ imageio-ffmpeg>=0.4.9
 fastapi>=0.115.0
 uvicorn[standard]>=0.32.0
 
-# ── كِرنل Kaggle (حراسة إعادة التشغيل من Railway) ──
-kaggle>=1.6.17
 six
 python-slugify
 python-dateutil
