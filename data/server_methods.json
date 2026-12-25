@@ -1074,13 +1074,13 @@
       ],
       "impersonation": "safari17_0",
       "kind": "m3u8",
-      "last_ok": "2026-12-25T21:32:18Z",
+      "last_ok": "2026-12-25T21:42:52Z",
       "stats": {
         "curl_segments": {
-          "avg_sec": 147.61,
+          "avg_sec": 232.39,
           "fail": 0,
-          "last_ok": "2026-12-25T21:32:18Z",
-          "ok": 2
+          "last_ok": "2026-12-25T21:42:52Z",
+          "ok": 4
         }
       }
     },
@@ -2219,7 +2219,7 @@
         "html_m3u8",
         "vidsp_player"
       ],
-      "extract_updated": "2026-12-25T21:29:28Z",
+      "extract_updated": "2026-12-25T21:36:39Z",
       "impersonation": "safari17_0",
       "kind": "m3u8",
       "last_ok": "2026-12-25T21:20:52Z",
@@ -2347,12 +2347,12 @@
       "extract": [
         "api_stream"
       ],
-      "extract_updated": "2026-12-25T21:29:43Z",
+      "extract_updated": "2026-12-25T21:36:54Z",
       "impersonation": "safari17_0",
-      "last_ok": "2026-12-25T21:32:18Z",
+      "last_ok": "2026-12-25T21:42:52Z",
       "result": {
         "fail": 0,
-        "ok": 21
+        "ok": 23
       }
     },
     "vidhideplus.com": {
@@ -3271,6 +3271,6 @@
       }
     }
   },
-  "updated": "2026-12-25T21:32:18Z",
+  "updated": "2026-12-25T21:42:52Z",
   "version": 1
 }

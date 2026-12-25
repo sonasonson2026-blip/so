@@ -10,7 +10,7 @@
       "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/tr-istanbul-rasa-ala-aqab-yam.jpg",
       "category": "مسلسلات تركية مدبلجة",
       "source": "u3seq-dubbed",
-      "status": "pending",
+      "status": "downloading",
       "added_at": "2026-12-25T21:12:38+00:00",
       "num_verified": true,
       "requeued_from": "https://yam.ahwaktv.net/watch.php?vid=82222f189",
@@ -26,7 +26,7 @@
       "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/tr-istanbul-rasa-ala-aqab-yam.jpg",
       "category": "مسلسلات تركية مدبلجة",
       "source": "u3seq-dubbed",
-      "status": "pending",
+      "status": "downloading",
       "added_at": "2026-12-25T21:12:38+00:00",
       "num_verified": true,
       "requeued_from": "https://yam.ahwaktv.net/watch.php?vid=b1b0bcf0f",
@@ -375,5 +375,5 @@
       "requeued_at": "2026-12-25T21:16:14.519746+00:00"
     }
   ],
-  "updated_at": "2026-12-25T21:36:31.855422+00:00"
+  "updated_at": "2026-12-25T21:46:52.768270+00:00"
 }
