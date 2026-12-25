@@ -1,22 +1,6 @@
 {
   "items": [
     {
-      "name": "محكوم",
-      "num": 6,
-      "url": "https://u.3seq.com/video/modablaj-mahkum-episode-s01e6-j19y/",
-      "urls": [
-        "https://u.3seq.com/video/modablaj-mahkum-episode-s01e6-j19y/"
-      ],
-      "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/tr-mahkum-yam.jpg",
-      "category": "مسلسلات تركية مدبلجة",
-      "source": "u3seq-dubbed",
-      "status": "downloading",
-      "added_at": "2026-12-25T21:12:38+00:00",
-      "num_verified": true,
-      "requeued_from": "https://yam.ahwaktv.net/watch.php?vid=ae7dfb53f",
-      "requeued_at": "2026-12-25T21:16:07.324894+00:00"
-    },
-    {
       "name": "الصيف الأخير",
       "num": 1,
       "url": "https://yam.ahwaktv.net/watch.php?vid=c471613c6",
@@ -263,5 +247,5 @@
       "requeued_at": "2026-12-25T21:16:14.519746+00:00"
     }
   ],
-  "updated_at": "2026-12-25T21:55:13.358554+00:00"
+  "updated_at": "2026-12-25T21:55:31.261762+00:00"
 }
