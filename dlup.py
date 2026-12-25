@@ -46,12 +46,14 @@ except Exception:
 # ★ الحلقات الطويلة (146 دقيقة) كانت تُقتل بحد 15 دقيقة أثناء الضغط
 #   فيُسجَّل timeout>900s وتُتخطّى للأبد. السقف الآن 45 دقيقة على الأقل،
 #   ولا نسمح لقيمة بيئة قديمة (900) بإرجاعه للخلف.
-_FLOOR_S = 900
+_FLOOR_S = 1800
 try:
     DL_TIMEOUT_S = max(float(_FLOOR_S),
                        float(os.environ.get("DL_TIMEOUT_S", _FLOOR_S) or _FLOOR_S))
 except ValueError:
     DL_TIMEOUT_S = float(_FLOOR_S)
+# ★ مهلة الحلقة الداخلية (EPISODE_TIMEOUT=2400) يجب أن تسبق المهلة الخارجية
+#   (DL_TIMEOUT_S=2700 في dlup.yml) حتى لا تُترك خيوط/عمليات يتيمة.
 
 CONCURRENCY = max(1, int(os.environ.get("SERIES_CONCURRENCY", "1") or "1"))  # 1 = ترتيب الحلقات مضمون
 MAX_RUNTIME = max(60, int(os.environ.get("DLUP_MAX_RUNTIME", "9000") or "9000"))
@@ -211,6 +213,11 @@ def _enrich_urls(todo):
         source_health = None
     enriched = 0
     for it in todo:
+        # ★ مصادر يوتيوب الموثّقة (tabii) لا تُثراء بروابط مصدر أخرى:
+        #   روابط almeshkah القديمة للوصال كانت تشير لمحتوى حلقة خاطئة،
+        #   فإضافتها كبديل قد ترفع حلقة برقم حلقة أخرى.
+        if str(it.get("source") or "").startswith("youtube"):
+            continue
         nkey = R._alias_key(it.get("name", "")) or R._base_norm(it.get("name", ""))
         try:
             num = int(it.get("num"))
@@ -661,12 +668,17 @@ async def amain():
                 return None
         except Exception:
             pass
-        _real = epnums.number_from_url(it.get("url"))
-        if _real is None:
-            try:
-                _real = epnums.resolve(it.get("url"))
-            except Exception:
-                _real = None
+        # ★ يوتيوب: أرقام الطابور من قائمة القناة الرسمية (موثّقة) — لا نجلب
+        #   صفحة المصدر (محجوبة من Runner) ولا نعيد الترقيم.
+        if str(it.get("source") or "").startswith("youtube"):
+            _real = None
+        else:
+            _real = epnums.number_from_url(it.get("url"))
+            if _real is None:
+                try:
+                    _real = epnums.resolve(it.get("url"))
+                except Exception:
+                    _real = None
         if _real is not None:
             try:
                 if int(it.get("num")) != _real:

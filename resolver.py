@@ -389,6 +389,12 @@ def resolve(url):
     """
     methods.ensure_files()
 
+    # ★ يوتيوب: لا نستخرج m3u8 من صفحته (يتطلب جلسة/توقيع) — yt-dlp هو المسار
+    #   الوحيد المؤكَّد (عبر WARP). نتجاوز سلسلة الاستخراج العامة مباشرةً.
+    _u = url or ""
+    if "youtube.com/watch" in _u or "youtu.be/" in _u:
+        return [_ytdlp_cand(_u)], _u
+
     try:
         embeds, referer = EX.get_servers(url)
     except Exception:

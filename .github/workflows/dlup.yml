@@ -39,6 +39,11 @@ jobs:
           ffmpeg -version | head -1
           nproc
 
+      - name: 🌐 تشغيل Cloudflare WARP (بروكسي يوتيوب فقط)
+        run: |
+          bash tools/warp_up.sh
+          cat /tmp/warp/warp_ok 2>/dev/null || true
+
       - name: 🧅 Install & start Tor (تجاوز الحجب الجغرافي للمشغّل)
         run: |
           sudo apt-get update -qq || true
@@ -72,11 +77,25 @@ jobs:
           SOURCE_CATEGORY: ${{ secrets.SOURCE_CATEGORY }}
           PROXY_URL: ${{ secrets.PROXY_URL || 'socks5h://127.0.0.1:9050' }}
           PROXY_HOSTS: ${{ secrets.PROXY_HOSTS || 'okhd.site,vidspeeds.com,vidspeed.cyou,vidspeed.org,mp4plus.space,mp4plus.cyou,anafast.cyou,cdnplus.sbs' }}
+          YT_PROXY: ${{ secrets.YT_PROXY || '' }}
+          YT_COOKIES_B64: ${{ secrets.YT_COOKIES_B64 || '' }}
         run: |
           if [ "${PROXY_URL}" = "socks5h://127.0.0.1:9050" ] && \
              ! (echo > /dev/tcp/127.0.0.1/9050) 2>/dev/null; then
             echo "⚠️ Tor غير متاح — سيُعطّل البروكسي"
             PROXY_URL=""
+          fi
+          # ★ يوتيوب: WARP المحلي إن نجح، أو سرّ YT_PROXY إن وُجد
+          if [ -z "${YT_PROXY}" ] && [ -f /tmp/warp/warp_ok ] && \
+             grep -q 'warp_ok=1' /tmp/warp/warp_ok; then
+            YT_PROXY="socks5h://127.0.0.1:25344"
+          fi
+          # ★ كوكيز يوتيوب اختيارية (سر base64) — تُفكّ في ملف مؤقت بلا طباعة
+          YT_COOKIES_FILE=""
+          if [ -n "${YT_COOKIES_B64}" ]; then
+            mkdir -p /tmp/ytcookies
+            printf '%s' "${YT_COOKIES_B64}" | base64 -d > /tmp/ytcookies/cookies.txt 2>/dev/null && \
+              YT_COOKIES_FILE="/tmp/ytcookies/cookies.txt"
           fi
           {
             echo "API_ID=${API_ID}"
@@ -92,7 +111,7 @@ jobs:
             echo "COMPRESS_SCALE=240"
             echo "COMPRESS_THREADS=0"
             echo "COMPRESS_MAX_SIZE_MB=100"
-            # ★ توازٍ بين التنزيل والضغط
+            # ★ تشغيل متوازن (حلقتان في كل مرة لضمان التقدم اليومي)
             echo "SERIES_CONCURRENCY=2"
             # ★ تأخير بين الحلقات بعد الرفع لتقليل FloodWait من تيليجرام
             echo "UPLOAD_DELAY=6"
@@ -100,7 +119,13 @@ jobs:
             # ★ الحد الزمني الناعم (165 دقيقة = 2س45د) — يوقف بدء عناصر جديدة بأمان
             echo "DLUP_MAX_RUNTIME=9900"
             echo "DLUP_PUSH_INTERVAL=600"
+            # ★ مهلة الحلقة 40 دقيقة، أقصى ساعة مع 여유
             echo "EPISODE_TIMEOUT=2400"
+            echo "DL_TIMEOUT_S=3600"
+            # ★ يوتيوب: WARP فقط + دقة ≤240p
+            echo "YT_PROXY=${YT_PROXY}"
+            echo "YT_MAX_HEIGHT=240"
+            [ -n "${YT_COOKIES_FILE}" ] && echo "YT_COOKIES_FILE=${YT_COOKIES_FILE}"
             # ★ تنزيل متوازٍ: اتصال واحد لكل مقطع كامل (أسرع من التجزئة على هذا CDN)
             echo "SEG_WORKERS=128"
             echo "SEG_CHUNK=0"
@@ -110,13 +135,12 @@ jobs:
             echo "PROXY_URL=${PROXY_URL}"
             echo "PROXY_HOSTS=${PROXY_HOSTS}"
           } > .env
-          grep -v -E "API_HASH|SESSION_STRING|API_ID|PROXY_URL" .env
+          grep -v -E "API_HASH|SESSION_STRING|API_ID|PROXY_URL|YT_PROXY|YT_COOKIES" .env
 
       - name: ⬇️ Run download + upload
         run: |
           ulimit -n 65535 || true
           python dlup.py
-        continue-on-error: true
 
       - name: 🩺 Upload diagnostics (عيّنات فشل الوسائط)
         if: always()

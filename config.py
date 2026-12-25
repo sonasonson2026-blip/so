@@ -147,6 +147,14 @@ class Config:
                    os.environ.get("PROXY_HOSTS", "").replace(" ", "").split(",")
                    if h.strip()]
 
+    # ★ بروكسي يوتيوب فقط (Cloudflare WARP محليًا): socks5h://127.0.0.1:25344
+    #   لا نستخدم Tor مع يوتيوب (يُحجب)، ولا نمرّر بروكسي المصادر الأخرى إليه.
+    YT_PROXY = os.environ.get("YT_PROXY", "").strip()
+    # ملف كوكيز يوتيوب (اختياري) للفيديوهات المقيّدة/الخاصة
+    YT_COOKIES_FILE = os.environ.get("YT_COOKIES_FILE", "").strip()
+    # حد أقصى لدقة فيديو يوتيوب (المصدر ≤ 240p لتقليل الحجم وزمن التنزيل)
+    YT_MAX_HEIGHT = int(os.environ.get("YT_MAX_HEIGHT", "240") or "240")
+
     # ★ النظام التكيّفي: تعلّم أفضل/أسرع طريقة جلب وتحميل لكل سيرفر
     ADAPTIVE_SERVERS = os.environ.get("ADAPTIVE_SERVERS", "true").lower() == "true"
 

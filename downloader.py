@@ -22,6 +22,7 @@ import os
 import re
 import json
 import shutil
+import signal
 import subprocess
 import tempfile
 import threading
@@ -53,6 +54,54 @@ _PROXIES = config.proxy_map()
 
 # ★ مجلد عيّنات التشخيص (تُرفع كـ artifact عند فشل تحقق الوسائط)
 DIAG_DIR = MEDIA_DIR / "_diag"
+
+# ★ سجل العمليات الجارية لكل خيط: نوقف فقط عمليات الحلقة المتأخرة (yt-dlp/ffmpeg)
+#   بدل pkill العام الذي كان يقتل عمليات الحلقات الأخرى أثناء التوازي.
+_PROC_LOCK = threading.Lock()
+_ACTIVE_PROCS = {}
+
+
+def _kill_proc(p):
+    try:
+        os.killpg(os.getpgid(p.pid), signal.SIGKILL)
+    except Exception:
+        try:
+            p.kill()
+        except Exception:
+            pass
+
+
+def _run_cmd(cmd, timeout):
+    """بديل subprocess.run: يسجّل العملية بخيطها ويعيد (rc, stdout, stderr)."""
+    try:
+        p = subprocess.Popen(cmd, stdout=subprocess.PIPE, stderr=subprocess.PIPE,
+                             text=True, errors="replace", start_new_session=True)
+    except Exception as e:
+        return -1, "", str(e)
+    tid = threading.get_ident()
+    with _PROC_LOCK:
+        _ACTIVE_PROCS.setdefault(tid, set()).add(p)
+    try:
+        out, err = p.communicate(timeout=timeout)
+        return p.returncode, out or "", err or ""
+    except subprocess.TimeoutExpired:
+        _kill_proc(p)
+        try:
+            out, err = p.communicate(timeout=10)
+        except Exception:
+            out, err = "", "TIMEOUT"
+        return -9, out or "", (err or "") + "\nTIMEOUT"
+    finally:
+        with _PROC_LOCK:
+            _ACTIVE_PROCS.get(tid, set()).discard(p)
+
+
+def _kill_thread_procs(tid):
+    """يوقف عمليات الخيط المحدّد فقط (تُستدعى عند انتهاء مهلة الحلقة)."""
+    with _PROC_LOCK:
+        procs = list(_ACTIVE_PROCS.get(tid) or ())
+    for p in procs:
+        _kill_proc(p)
 
 
 def _cffi_get(url, **kw):
@@ -931,6 +980,17 @@ def _attempt_candidate(c, out_path, sess, referer):
 # ══════════════════════════════════════════════════════════════════════════════
 def _ytdlp_simple(url, out_path, referer, cookies=""):
     print(f"      [yt-dlp]", flush=True)
+    try:
+        os.remove(out_path)
+    except Exception:
+        pass
+    for _ext in (".part", ".ytdl", ".temp.mp4", ".temp.m4a", ".temp.webm"):
+        try:
+            os.remove(out_path + _ext)
+        except Exception:
+            pass
+
+    _is_yt = ('youtube.com' in url or 'youtu.be/' in url)
     base = [
         "yt-dlp",
         "--no-warnings", "--no-playlist", "--no-part",
@@ -942,51 +1002,74 @@ def _ytdlp_simple(url, out_path, referer, cookies=""):
     ]
     if cookies:
         base += ["--add-header", f"Cookie:{cookies}"]
-    if referer:
+    if referer and not _is_yt:
         base += ["--referer", referer]
         # Origin فقط عند تطابق النطاق (بعض الـCDN يردّ 403 على Origin المقطوع)
         if _same_host(referer, url):
             base += ["--add-header", f"Origin:{_origin(referer)}"]
-    # ★ يوتيوب يحجب مخارج Tor بقوة أكبر من عناوين مراكز البيانات:
-    #   نتجاوز البروكسي ليوتيوب فقط، ونبقيه لبقية المواقع.
-    _is_yt = ('youtube.com' in url or 'youtu.be/' in url)
-    if config.PROXY_URL and not _is_yt:
-        base += ["--proxy", config.PROXY_URL]
 
-    # ★ نجرّب عدة تشكيلات: (impersonate + generic + allow-unplayable) — أي مصدر بأي طريقة
-    #   (مهلة أقصر للبدائل حتى لا نستهلك ميزانية الحلقة)
-    variants = [
-        (["--impersonate", "chrome"], 300),
-        (["--impersonate", "chrome", "--allow-unplayable-formats"], 180),
-        (["--impersonate", "chrome", "--extractor-args",
-          "generic:impersonate"], 180),
-        # ★ يوتيوب من مراكز البيانات يطلب تسجيل دخول أحيانًا: جرّب عملاء
-        #   embedded/tv التي لا تتطلب حسابًا (تُتجاهل على بقية المواقع).
-        (["--impersonate", "chrome", "--extractor-args",
-          "youtube:player_client=tv_embedded,web_embedded,android_vr"], 240),
-        ([], 120),  # بدون impersonate (بعض المواقع ترفض البصمة)
-        (["--impersonate", "chrome", "--force-generic-extractor"], 150),
-    ]
+    # ★ يوتيوب: لا يعمل من مراكز البيانات أو Tor. المسار المؤكَّد = WARP عبر YT_PROXY
+    #   (SOCKS5 محلي يشغّله tools/warp_up.sh). المحاولات المباشرة تفشل في Actions
+    #   برسالة Sign in to confirm you're not a bot.
+    if _is_yt:
+        yt_proxy = (getattr(config, "YT_PROXY", "") or "").strip()
+        if yt_proxy:
+            base += ["--proxy", yt_proxy]
+        _ck = (getattr(config, "YT_COOKIES_FILE", "") or "").strip()
+        if _ck and os.path.exists(_ck):
+            base += ["--cookies", _ck]
+        # دقة منخفضة (≤240p) + mp4/m4a لتقليل الحجم
+        _h = int(getattr(config, "YT_MAX_HEIGHT", 240) or 240)
+        base += [
+            "-f", (f"bv*[height<={_h}][ext=mp4]+ba[ext=m4a]/"
+                   f"bv*[height<={_h}]+ba/b[height<={_h}][ext=mp4]/"
+                   f"b[height<={_h}]/bv*[height<=480]+ba/b"),
+            "--merge-output-format", "mp4",
+        ]
+        variants = [
+            # الافتراضي + android_vr + tv_embedded (نجحت عبر WARP في التشخيص)
+            (["--extractor-args",
+              "youtube:player_client=default,android_vr,tv_embedded"], 1500),
+            (["--extractor-args",
+              "youtube:player_client=web_embedded,tv_embedded,android_vr"], 900),
+            (["--impersonate", "chrome", "--extractor-args",
+              "youtube:player_client=default,web_safari"], 900),
+        ]
+    else:
+        if config.PROXY_URL:
+            base += ["--proxy", config.PROXY_URL]
+        # ★ نجرّب عدة تشكيلات: (impersonate + generic + allow-unplayable) — أي مصدر بأي طريقة
+        #   (مهلة أقصر للبدائل حتى لا تستهلك ميزانية الحلقة)
+        variants = [
+            (["--impersonate", "chrome"], 300),
+            (["--impersonate", "chrome", "--allow-unplayable-formats"], 180),
+            (["--impersonate", "chrome", "--extractor-args",
+              "generic:impersonate"], 180),
+            ([], 120),  # بدون impersonate (بعض المواقع ترفض البصمة)
+            (["--impersonate", "chrome", "--force-generic-extractor"], 150),
+        ]
+
     last_err = ""
     for extra, to in variants:
-        cmd = base + extra + ["-o", out_path, url]
         try:
-            r = subprocess.run(cmd, capture_output=True, text=True, timeout=to)
-            if os.path.exists(out_path) and os.path.getsize(out_path) > MIN_SIZE:
-                if _ok_media(out_path):
-                    print(f"      ✅ yt-dlp: {os.path.getsize(out_path)/1048576:.1f}MB",
-                          flush=True)
-                    return True
-                print("      ⚠️ yt-dlp: الملف غير قابل للقراءة (ffprobe فشل) — تخطٍّ",
+            os.remove(out_path)
+        except Exception:
+            pass
+        cmd = base + extra + ["-o", out_path, url]
+        rc, out, err = _run_cmd(cmd, timeout=to)
+        if os.path.exists(out_path) and os.path.getsize(out_path) > MIN_SIZE:
+            if _ok_media(out_path):
+                print(f"      ✅ yt-dlp: {os.path.getsize(out_path)/1048576:.1f}MB",
                       flush=True)
-                try:
-                    os.remove(out_path)
-                except Exception:
-                    pass
-                return False
-            last_err = (r.stderr or "")[-200:]
-        except Exception as e:
-            last_err = str(e)[:100]
+                return True
+            print("      ⚠️ yt-dlp: الملف غير قابل للقراءة (ffprobe فشل) — تخطٍّ",
+                  flush=True)
+            try:
+                os.remove(out_path)
+            except Exception:
+                pass
+            continue
+        last_err = (err or "").strip()[-260:]
     print(f"      ⚠️ yt-dlp: {last_err}", flush=True)
     return False
 
@@ -1128,11 +1211,6 @@ def _concat_segments(seg_paths, out_path, seg_dir):
             return True
     except subprocess.TimeoutExpired:
         print(f"      ❌ remux timeout (300s)", flush=True)
-        try:
-            subprocess.run(["pkill", "-9", "-f", "ffmpeg"],
-                           capture_output=True, timeout=3)
-        except Exception:
-            pass
     except Exception as e:
         print(f"      ❌ remux: {str(e)[:100]}", flush=True)
 
@@ -1217,9 +1295,24 @@ def _get_duration(path):
              "-of", "csv=p=0", str(path)],
             capture_output=True, text=True, timeout=15,
         )
-        return float((r.stdout or "0").strip())
+        d = float((r.stdout or "0").strip())
+        if d > 0:
+            return d
     except Exception:
-        return 0
+        pass
+    # ★ بيئات بلا ffprobe (مثل imageio-ffmpeg المحلي): نقرأ المدة من ffmpeg -i
+    try:
+        r = subprocess.run(
+            [_ffmpeg(), "-nostdin", "-hide_banner", "-i", str(path)],
+            capture_output=True, text=True, timeout=20,
+        )
+        m = re.search(r"Duration:\s*(\d+):(\d+):(\d+(?:\.\d+)?)",
+                      r.stderr or "")
+        if m:
+            return int(m.group(1)) * 3600 + int(m.group(2)) * 60 + float(m.group(3))
+    except Exception:
+        pass
+    return 0
 
 
 def _resolve_threads():
@@ -1334,10 +1427,12 @@ def _remux_copy(inp, out):
     return 0
 
 
-def _compress_once(inp, out, scale, crf, maxrate_kbps=None, threads=None):
+def _compress_once(inp, out, scale, crf, maxrate_kbps=None, threads=None,
+                   audio_mode="aac"):
     """
     ترميز واحد. maxrate_kbps = سقف VBV (kbps) لضبط الحجم (وضع الجودة المُقيّدة)،
-    أو None للجودة الحرة. ★ preset=ultrafast + threads تلقائي = أسرع بكثير.
+    أو None للجودة الحرة. audio_mode: "aac" (إعادة ترميز) أو "copy" (نسخ الصوت
+    كما هو — احتياطي عندما يفشل فكّ ترميز AAC في المصدر مثل rc=234).
     """
     threads = threads or _resolve_threads()
     try:
@@ -1345,6 +1440,7 @@ def _compress_once(inp, out, scale, crf, maxrate_kbps=None, threads=None):
             _ffmpeg(), "-nostdin", "-hide_banner", "-loglevel", "error",
             "-err_detect", "ignore_err",
             "-i", str(inp),
+            "-map", "0:v:0", "-map", "0:a:0?",
             # ★ لا نكبّر المصدر الصغير: 240p سقف، مع الحفاظ على النسبة الأصلية.
             "-vf", f"scale=-2:'min({int(scale)},ih)'",
             "-c:v", "libx264",
@@ -1359,19 +1455,26 @@ def _compress_once(inp, out, scale, crf, maxrate_kbps=None, threads=None):
                 "-maxrate", f"{int(maxrate_kbps)}k",
                 "-bufsize", f"{int(maxrate_kbps * 2)}k",
             ]
+        if audio_mode == "copy":
+            cmd += ["-c:a", "copy"]
+        else:
+            cmd += [
+                "-c:a", "aac",
+                "-b:a", config.COMPRESS_AUDIO_BITRATE,
+                "-ac", "2", "-ar", "44100",
+            ]
         cmd += [
-            "-c:a", "aac",
-            "-b:a", config.COMPRESS_AUDIO_BITRATE,
-            "-ac", "2", "-ar", "44100",
             "-movflags", "+faststart",
             "-threads", str(threads),
             "-y", str(out),
         ]
-        r = subprocess.run(cmd, capture_output=True, text=True, timeout=3600)
-        if r.returncode == 0 and Path(out).exists():
+        rc, _o, err = _run_cmd(cmd, timeout=3600)
+        if rc == 0 and Path(out).exists():
             return Path(out).stat().st_size / 1048576
-        err = (r.stderr or "").strip().split("\n")[-1] if r.stderr else "?"
-        print(f"      ⚠️ compress_once rc={r.returncode}: {err[:120]}", flush=True)
+        lines = (err or "").strip().split("\n")
+        msg = lines[-1] if lines else "?"
+        print(f"      ⚠️ compress_once[{audio_mode}] rc={rc}: {msg[:140]}",
+              flush=True)
     except Exception as e:
         print(f"      ⚠️ compress_once: {str(e)[:100]}", flush=True)
     return 0
@@ -1464,6 +1567,20 @@ def _compress(inp, out):
         t0 = time.time()
         om = _compress_once(inp, out, scale, crf, maxrate_kbps=mr, threads=threads)
         elapsed = time.time() - t0
+        if om <= 0:
+            # ★ احتياطي AAC: بعض المصادر تفشل في فكّ ترميز الصوت (rc=234) —
+            #   نعيد المحاولة بنسخ الصوت كما هو بدل إعادة ترميزه.
+            print("      🔁 إعادة محاولة الضغط مع نسخ الصوت (تجاوز فشل AAC)...",
+                  flush=True)
+            try:
+                if Path(out).exists():
+                    Path(out).unlink()
+            except Exception:
+                pass
+            t0 = time.time()
+            om = _compress_once(inp, out, scale, crf, maxrate_kbps=mr,
+                                threads=threads, audio_mode="copy")
+            elapsed = time.time() - t0
 
         if om > 0:
             # ★ لا نقبل ملفًا غير قابل للقراءة: ffprobe كان يفشل لاحقًا عند الرفع
@@ -1582,14 +1699,16 @@ def download_episode(series_name, episode_num, url,
     # ★ صفّر إشارة الحجب الجغرافي لهذه الحلقة (في خيط التنزيل الحالي)
     _clear_geblock()
 
-    episode_timeout = max(config.EPISODE_TIMEOUT, 2400)
+    episode_timeout = max(int(config.EPISODE_TIMEOUT or 2400), 600)
+    deadline = time.time() + episode_timeout
     got = False
-    def _attempt(u):
+
+    def _attempt(u, budget):
         """محاولة تنزيل واحدة (خيط منفصل + سقف زمني). True عند النجاح."""
         result = [None]
         exc = [None]
 
-        def _worker(u=u):
+        def _worker():
             try:
                 result[0] = _run_pipeline(u, raw)
             except Exception as e:
@@ -1597,16 +1716,12 @@ def download_episode(series_name, episode_num, url,
 
         t = threading.Thread(target=_worker, daemon=True)
         t.start()
-        t.join(timeout=episode_timeout)
+        t.join(timeout=max(5.0, float(budget)))
 
         if t.is_alive():
-            print(f"    ⏰ تجاوز {episode_timeout}s — إيقاف", flush=True)
-            for p in ["yt-dlp", "ffmpeg"]:
-                try:
-                    subprocess.run(["pkill", "-9", "-f", p],
-                                   capture_output=True, timeout=3)
-                except Exception:
-                    pass
+            print(f"    ⏰ تجاوز {int(budget)}s — إيقاف عمليات هذه الحلقة فقط",
+                  flush=True)
+            _kill_thread_procs(t.ident)
 
         if exc[0]:
             print(f"    ⚠️ {str(exc[0])[:150]}", flush=True)
@@ -1622,7 +1737,45 @@ def download_episode(series_name, episode_num, url,
             pass
         return False
 
+    def _finalize():
+        """يتحقق من جودة الخام ثم يضغطه إلى الملف النهائي."""
+        if not raw.exists():
+            return False
+        if config.SKIP_COMPRESS:
+            try:
+                shutil.move(str(raw), str(final))
+            except Exception as e:
+                print(f"    ⚠️ نقل الملف: {str(e)[:100]}", flush=True)
+                return False
+            return final.exists() and final.stat().st_size > MIN_SIZE
+        # ★ قفل: ترميز واحد في كل مرة (آمن عند معالجة عدة مسلسلات بالتوازي)
+        with _COMPRESS_LOCK:
+            ok = _compress(raw, final)
+        if not ok:
+            print("    ❌ فشل الضغط — حفظ عيّنة تشخيص (لن تُرفع)", flush=True)
+            try:
+                if raw.exists():
+                    _diag_dump(raw, "compress-fail")
+            except Exception:
+                pass
+            for _p in (raw, final):
+                try:
+                    if _p.exists():
+                        _p.unlink()
+                except Exception:
+                    pass
+            return False
+        try:
+            if raw.exists():
+                raw.unlink()
+        except Exception:
+            pass
+        return final.exists() and final.stat().st_size > MIN_SIZE
+
     for i, cand in enumerate(candidates):
+        if time.time() >= deadline - 20:
+            print("    ⏰ نفدت مهلة الحلقة قبل تجربة المصدر التالي", flush=True)
+            break
         if not _is_valid_url(cand):
             print(f"    ⏭️  رابط غير مدعوم ({i + 1}/{len(candidates)})", flush=True)
             continue
@@ -1634,54 +1787,37 @@ def download_episode(series_name, episode_num, url,
             print(f"    ↻ مصدر بديل {i + 1}/{len(candidates)}...", flush=True)
         print(f"    ↳ تحميل {prefix}...", flush=True)
 
-        if _attempt(cand):
-            got = True
-            break
+        budget = deadline - time.time()
+        if _attempt(cand, budget):
+            # ★ الضغط داخل حلقة الحلول البديلة: فشل الضغط لا يحرق الحلقة
+            #   بل يجرّب المصدر التالي (failover حقيقي).
+            if _finalize():
+                got = True
+                break
+            print("    ↻ فشل إخراج المصدر الحالي — تجربة المصدر التالي إن وُجد",
+                  flush=True)
 
     # ★ توكن CDN منتهٍ (403): جدّد الرابط من صفحة الـembed وحاول مرة إضافية
-    if not got:
+    if not got and time.time() < deadline - 20:
         fresh = _refresh_m3u8(([url] if url else []) + list(urls or []),
                               set(candidates))
         if fresh:
             _clear_geblock()
             print(f"    ↳ تحميل {prefix} (توكن مُجدَّد)...", flush=True)
-            if _attempt(fresh):
+            if _attempt(fresh, deadline - time.time()) and _finalize():
                 got = True
 
-    if not got or not raw.exists():
+    if not got:
+        for _p in (raw, final):
+            try:
+                if _p.exists():
+                    _p.unlink()
+            except Exception:
+                pass
         if geoblock_flag is not None and geblock_raised():
             geoblock_flag.append(True)
         return None
 
-    print(f"    📦 {raw.stat().st_size/1048576:.1f}MB", flush=True)
-
-    if config.SKIP_COMPRESS:
-        shutil.move(str(raw), str(final))
-    else:
-        # ★ قفل: ترميز واحد في كل مرة (آمن عند معالجة عدة مسلسلات بالتوازي)
-        with _COMPRESS_LOCK:
-            ok = _compress(raw, final)
-        if not ok:
-            print("    ❌ فشل الضغط — حفظ عيّنة تشخيص (لن تُرفع)", flush=True)
-            try:
-                if raw.exists():
-                    _diag_dump(raw, "compress-fail")
-            except Exception:
-                pass
-            try:
-                if raw.exists():
-                    raw.unlink()
-            except Exception:
-                pass
-            try:
-                if final.exists():
-                    final.unlink()
-            except Exception:
-                pass
-            return None
-
-    if raw.exists():
-        raw.unlink()
     if not final.exists():
         return None
 

@@ -1,0 +1,400 @@
+{
+ "_note": "مصادر يوتيوب المجلوبة للوصال (ديسمبر 2026). tabii عربي = المدبلج العربي الرسمي (تم التحقق من الصوت العربي بـ whisper: ar). TRT Drama Arabic مستبعد لأن صوته تركي (ASR: tr).",
+ "generated_at": "2026-12-24T19:22:55+00:00",
+ "series": "الوصال",
+ "category": "مسلسلات تركية مدبلجة",
+ "sources": {
+  "tabii_ar": {
+   "channel": "tabii عربي",
+   "channel_handle": "@tabii.arabic",
+   "channel_id": "UC_wwPjzi7cVCZ7aI6yeBoow",
+   "playlist_id": "PLZhY-MJA-pw8Vs0m6c7stWMiYjQOEqpX6",
+   "playlist_url": "https://www.youtube.com/playlist?list=PLZhY-MJA-pw8Vs0m6c7stWMiYjQOEqpX6",
+   "audio_language": "ar",
+   "dubbed_arabic_verified": true,
+   "public_episodes": 30,
+   "episodes": [
+    {
+     "episode": 1,
+     "id": "RT33eHsT5SI",
+     "title": "الوصال",
+     "duration_s": null,
+     "url": "https://www.youtube.com/watch?v=RT33eHsT5SI",
+     "status": "public"
+    },
+    {
+     "episode": 2,
+     "id": "fHLatXIpETM",
+     "title": "الوصال",
+     "duration_s": null,
+     "url": "https://www.youtube.com/watch?v=fHLatXIpETM",
+     "status": "public"
+    },
+    {
+     "episode": 3,
+     "id": "GGluWeso3Ho",
+     "title": "الوصال",
+     "duration_s": null,
+     "url": "https://www.youtube.com/watch?v=GGluWeso3Ho",
+     "status": "public"
+    },
+    {
+     "episode": 4,
+     "id": "a8f_9JNmlII",
+     "title": "الوصال",
+     "duration_s": null,
+     "url": "https://www.youtube.com/watch?v=a8f_9JNmlII",
+     "status": "public"
+    },
+    {
+     "episode": 5,
+     "id": "70wWIXkQWoQ",
+     "title": "الوصال",
+     "duration_s": null,
+     "url": "https://www.youtube.com/watch?v=70wWIXkQWoQ",
+     "status": "public"
+    },
+    {
+     "episode": 6,
+     "id": "kMamutn69Ps",
+     "title": "الوصال",
+     "duration_s": null,
+     "url": "https://www.youtube.com/watch?v=kMamutn69Ps",
+     "status": "public"
+    },
+    {
+     "episode": 7,
+     "id": "-d02KJiXJNs",
+     "title": "الوصال",
+     "duration_s": null,
+     "url": "https://www.youtube.com/watch?v=-d02KJiXJNs",
+     "status": "public"
+    },
+    {
+     "episode": 8,
+     "id": "mfr69pd5Zss",
+     "title": "الوصال",
+     "duration_s": null,
+     "url": "https://www.youtube.com/watch?v=mfr69pd5Zss",
+     "status": "public"
+    },
+    {
+     "episode": 9,
+     "id": "hwdgG7nqJUM",
+     "title": "الوصال",
+     "duration_s": null,
+     "url": "https://www.youtube.com/watch?v=hwdgG7nqJUM",
+     "status": "public"
+    },
+    {
+     "episode": 10,
+     "id": "wsRac-QMLhI",
+     "title": "الوصال",
+     "duration_s": null,
+     "url": "https://www.youtube.com/watch?v=wsRac-QMLhI",
+     "status": "public"
+    },
+    {
+     "episode": 11,
+     "id": "ZIKK-cHgAfU",
+     "title": "الوصال",
+     "duration_s": null,
+     "url": "https://www.youtube.com/watch?v=ZIKK-cHgAfU",
+     "status": "public"
+    },
+    {
+     "episode": 12,
+     "id": "7yqSs0llXc4",
+     "title": "الوصال",
+     "duration_s": null,
+     "url": "https://www.youtube.com/watch?v=7yqSs0llXc4",
+     "status": "public"
+    },
+    {
+     "episode": 13,
+     "id": "D_FwW74zE_8",
+     "title": "الوصال",
+     "duration_s": null,
+     "url": "https://www.youtube.com/watch?v=D_FwW74zE_8",
+     "status": "public"
+    },
+    {
+     "episode": 14,
+     "id": "5M-ukbXhADw",
+     "title": "الوصال",
+     "duration_s": null,
+     "url": "https://www.youtube.com/watch?v=5M-ukbXhADw",
+     "status": "public"
+    },
+    {
+     "episode": 15,
+     "id": "jPstdAJTmsk",
+     "title": "الوصال",
+     "duration_s": null,
+     "url": "https://www.youtube.com/watch?v=jPstdAJTmsk",
+     "status": "public"
+    },
+    {
+     "episode": 16,
+     "id": "W_s3PmwFjT8",
+     "title": "الوصال",
+     "duration_s": null,
+     "url": "https://www.youtube.com/watch?v=W_s3PmwFjT8",
+     "status": "public"
+    },
+    {
+     "episode": 17,
+     "id": "lDAb7w43Khs",
+     "title": "الوصال",
+     "duration_s": null,
+     "url": "https://www.youtube.com/watch?v=lDAb7w43Khs",
+     "status": "public"
+    },
+    {
+     "episode": 18,
+     "id": "wC9H1a9zVW8",
+     "title": "الوصال",
+     "duration_s": null,
+     "url": "https://www.youtube.com/watch?v=wC9H1a9zVW8",
+     "status": "public"
+    },
+    {
+     "episode": 19,
+     "id": "rYZVqakuI_8",
+     "title": "الوصال",
+     "duration_s": null,
+     "url": "https://www.youtube.com/watch?v=rYZVqakuI_8",
+     "status": "public"
+    },
+    {
+     "episode": 20,
+     "id": "5pf29lb5ehw",
+     "title": "الوصال",
+     "duration_s": null,
+     "url": "https://www.youtube.com/watch?v=5pf29lb5ehw",
+     "status": "public"
+    },
+    {
+     "episode": 21,
+     "id": "w_YuBSzJ7D8",
+     "title": "الوصال",
+     "duration_s": null,
+     "url": "https://www.youtube.com/watch?v=w_YuBSzJ7D8",
+     "status": "public"
+    },
+    {
+     "episode": 22,
+     "id": "xEkx8k_Dq1g",
+     "title": "الوصال",
+     "duration_s": null,
+     "url": "https://www.youtube.com/watch?v=xEkx8k_Dq1g",
+     "status": "public"
+    },
+    {
+     "episode": 23,
+     "id": "efU48PlNhAU",
+     "title": "الوصال",
+     "duration_s": null,
+     "url": "https://www.youtube.com/watch?v=efU48PlNhAU",
+     "status": "public"
+    },
+    {
+     "episode": 24,
+     "id": "t6WZiYModNo",
+     "title": "الوصال",
+     "duration_s": null,
+     "url": "https://www.youtube.com/watch?v=t6WZiYModNo",
+     "status": "public"
+    },
+    {
+     "episode": 25,
+     "id": "G8wRgWuuqnM",
+     "title": "الوصال",
+     "duration_s": null,
+     "url": "https://www.youtube.com/watch?v=G8wRgWuuqnM",
+     "status": "public"
+    },
+    {
+     "episode": 26,
+     "id": "ATOgE5s9tws",
+     "title": "الوصال",
+     "duration_s": null,
+     "url": "https://www.youtube.com/watch?v=ATOgE5s9tws",
+     "status": "public"
+    },
+    {
+     "episode": 27,
+     "id": "xYgMtdRN6xw",
+     "title": "الوصال",
+     "duration_s": null,
+     "url": "https://www.youtube.com/watch?v=xYgMtdRN6xw",
+     "status": "public"
+    },
+    {
+     "episode": 28,
+     "id": "aEZySaGY504",
+     "title": "الوصال",
+     "duration_s": null,
+     "url": "https://www.youtube.com/watch?v=aEZySaGY504",
+     "status": "public"
+    },
+    {
+     "episode": 29,
+     "id": "caqmLoCzrJM",
+     "title": "الوصال",
+     "duration_s": null,
+     "url": "https://www.youtube.com/watch?v=caqmLoCzrJM",
+     "status": "public"
+    },
+    {
+     "episode": 30,
+     "id": "zq6nxZrKbIs",
+     "title": "الوصال",
+     "duration_s": null,
+     "url": "https://www.youtube.com/watch?v=zq6nxZrKbIs",
+     "status": "public"
+    },
+    {
+     "episode": 31,
+     "id": "f2UERzdXVj0",
+     "title": null,
+     "duration_s": null,
+     "url": "https://www.youtube.com/watch?v=f2UERzdXVj0",
+     "status": "private"
+    },
+    {
+     "episode": 32,
+     "id": "tk9EjYbi9HQ",
+     "title": null,
+     "duration_s": null,
+     "url": "https://www.youtube.com/watch?v=tk9EjYbi9HQ",
+     "status": "private"
+    },
+    {
+     "episode": 33,
+     "id": "PZcF1mIMT5k",
+     "title": null,
+     "duration_s": null,
+     "url": "https://www.youtube.com/watch?v=PZcF1mIMT5k",
+     "status": "private"
+    },
+    {
+     "episode": 34,
+     "id": "oia7VFbQPEc",
+     "title": null,
+     "duration_s": null,
+     "url": "https://www.youtube.com/watch?v=oia7VFbQPEc",
+     "status": "private"
+    },
+    {
+     "episode": 35,
+     "id": "a6GB6sRZTzo",
+     "title": null,
+     "duration_s": null,
+     "url": "https://www.youtube.com/watch?v=a6GB6sRZTzo",
+     "status": "private"
+    },
+    {
+     "episode": 36,
+     "id": "Ctmj4TruXqY",
+     "title": null,
+     "duration_s": null,
+     "url": "https://www.youtube.com/watch?v=Ctmj4TruXqY",
+     "status": "private"
+    },
+    {
+     "episode": 37,
+     "id": "0P9WR6_i0Lg",
+     "title": null,
+     "duration_s": null,
+     "url": "https://www.youtube.com/watch?v=0P9WR6_i0Lg",
+     "status": "private"
+    },
+    {
+     "episode": 38,
+     "id": "CoGHNPNgAvc",
+     "title": null,
+     "duration_s": null,
+     "url": "https://www.youtube.com/watch?v=CoGHNPNgAvc",
+     "status": "private"
+    },
+    {
+     "episode": 39,
+     "id": "ynSR3rn2j6M",
+     "title": null,
+     "duration_s": null,
+     "url": "https://www.youtube.com/watch?v=ynSR3rn2j6M",
+     "status": "private"
+    },
+    {
+     "episode": 40,
+     "id": "batujsJp0Js",
+     "title": null,
+     "duration_s": null,
+     "url": "https://www.youtube.com/watch?v=batujsJp0Js",
+     "status": "private"
+    },
+    {
+     "episode": 41,
+     "id": "ho1AMYbivRI",
+     "title": null,
+     "duration_s": null,
+     "url": "https://www.youtube.com/watch?v=ho1AMYbivRI",
+     "status": "private"
+    },
+    {
+     "episode": 42,
+     "id": "W1S-fyTKDts",
+     "title": null,
+     "duration_s": null,
+     "url": "https://www.youtube.com/watch?v=W1S-fyTKDts",
+     "status": "private"
+    },
+    {
+     "episode": 43,
+     "id": "8leVKbtKNxc",
+     "title": null,
+     "duration_s": null,
+     "url": "https://www.youtube.com/watch?v=8leVKbtKNxc",
+     "status": "private"
+    },
+    {
+     "episode": 44,
+     "id": "uuZ-fGJ-D78",
+     "title": null,
+     "duration_s": null,
+     "url": "https://www.youtube.com/watch?v=uuZ-fGJ-D78",
+     "status": "private"
+    },
+    {
+     "episode": 45,
+     "id": "XlxRu7SvTM8",
+     "title": null,
+     "duration_s": null,
+     "url": "https://www.youtube.com/watch?v=XlxRu7SvTM8",
+     "status": "private"
+    }
+   ]
+  },
+  "trt_drama_ar": {
+   "channel": "TRT Drama Arabic",
+   "channel_handle": "@trtdrama_ar",
+   "channel_id": "UCiLjmA70t_77XFGj9UVOq_Q",
+   "playlists": {
+    "season1": "PLhQ-0joa8ZrpRSgTgqOCLe6F7aL7ZoeBl",
+    "part2": "PLhQ-0joa8ZroFMh0jr-GaJwW58Jfq4mvr"
+   },
+   "audio_language_detected": "tr",
+   "dubbed_arabic_verified": false,
+   "rejected_reason": "الصوت تركي والأسماء/الوسوم عربية فقط (ASR: tr, prob 0.34؛ لا توجد ترجمة عربية أصلية) — غير مطابق لشرط المدبلج العربي."
+  }
+ },
+ "download_method": {
+  "tool": "yt-dlp + ffmpeg",
+  "egress": "Cloudflare WARP (wgcf + wireproxy) عبر SOCKS5 محلي 127.0.0.1:25344",
+  "why": "YouTube يحجب مخارج GitHub Actions وTor برسالة Sign in to confirm you are not a bot؛ WARP نجح لكل من default/android_vr/tv_embedded مع روابط وسائط 206.",
+  "yt_proxy_env": "YT_PROXY=socks5h://127.0.0.1:25344",
+  "setup_script": "tools/warp_up.sh",
+  "format": "bv*[height<=240][ext=mp4]+ba[ext=m4a] / b[height<=240] / b[height<=360]"
+ }
+}

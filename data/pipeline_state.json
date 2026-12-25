@@ -1,1435 +1,1109 @@
 {
-  "category_cursor": 4,
-  "category_order": [
-    "مسلسلات تركية مدبلجة",
-    "مسلسلات عربية",
-    "أفلام عربية",
-    "أفلام أجنبية مدبلجة",
-    "مسلسلات كورية مدبلجة",
-    "مسلسلات هندية مدبلجة"
-  ],
-  "active_work": null,
-  "work_status": {
-    "مسلسلات تركية مدبلجة||مسلسل فاطمة الموسم الاول": {
-      "status": "active",
-      "episodes": {
-        "75": {
-          "status": "failed",
-          "at": "2026-11-25T16:46:48+00:00",
-          "err": "timeout>900s",
-          "attempts": 3
-        }
-      },
-      "created_at": "2026-11-21T15:32:11+00:00",
-      "updated_at": "2026-11-25T16:46:48+00:00",
-      "download_fail_count": 1,
-      "last_download_fail_reason": "timeout>900s (repeated)",
-      "last_download_fail_at": "2026-11-25T16:46:50.234111+00:00",
-      "upload_fail_count": 0,
-      "cooldown_reset_at": "2026-11-25T15:18:38+00:00"
-    },
-    "مسلسلات تركية مترجمة||مسلسل ابواب القدر": {
-      "status": "active",
-      "episodes": {
-        "3": {
-          "status": "uploaded",
-          "at": "2026-11-23T11:44:09+00:00"
-        },
-        "2": {
-          "status": "uploaded",
-          "at": "2026-11-23T11:28:22+00:00"
-        }
-      },
-      "created_at": "2026-11-23T11:20:50+00:00",
-      "updated_at": "2026-11-23T11:44:09+00:00"
-    },
-    "مسلسلات تركية مدبلجة||احتمال حب": {
-      "status": "completed",
-      "episodes": {
-        "111": {
-          "status": "uploaded",
-          "at": "2026-11-23T13:10:09+00:00"
-        },
-        "110": {
-          "status": "uploaded",
-          "at": "2026-11-23T13:00:40+00:00"
-        },
-        "107": {
-          "status": "uploaded",
-          "at": "2026-11-23T12:17:26+00:00"
-        },
-        "108": {
-          "status": "uploaded",
-          "at": "2026-11-23T12:26:46+00:00"
-        },
-        "109": {
-          "status": "uploaded",
-          "at": "2026-11-23T12:51:43+00:00"
-        },
-        "115": {
-          "status": "uploaded",
-          "at": "2026-11-30T17:09:40+00:00"
-        },
-        "113": {
-          "status": "uploaded",
-          "at": "2026-11-30T16:33:12+00:00"
-        },
-        "112": {
-          "status": "uploaded",
-          "at": "2026-11-30T16:32:36+00:00"
-        },
-        "114": {
-          "status": "uploaded",
-          "at": "2026-11-30T16:44:14+00:00"
-        },
-        "116": {
-          "status": "uploaded",
-          "at": "2026-12-11T10:43:42+00:00"
-        },
-        "117": {
-          "status": "uploaded",
-          "at": "2026-12-11T15:29:50+00:00"
-        },
-        "118": {
-          "status": "uploaded",
-          "at": "2026-12-11T19:25:11+00:00"
-        },
-        "119": {
-          "status": "uploaded",
-          "at": "2026-12-11T22:13:36+00:00"
-        },
-        "120": {
-          "status": "uploaded",
-          "at": "2026-12-11T22:17:22+00:00"
-        },
-        "121": {
-          "status": "uploaded",
-          "at": "2026-12-12T01:02:04+00:00"
-        },
-        "122": {
-          "status": "uploaded",
-          "at": "2026-12-20T08:57:53+00:00"
-        },
-        "123": {
-          "status": "uploaded",
-          "at": "2026-12-20T09:02:03+00:00"
-        },
-        "124": {
-          "status": "uploaded",
-          "at": "2026-12-20T09:06:08+00:00"
-        },
-        "125": {
-          "status": "uploaded",
-          "at": "2026-12-20T09:22:07+00:00"
-        },
-        "126": {
-          "status": "uploaded",
-          "at": "2026-12-20T09:41:05+00:00"
-        }
-      },
-      "created_at": "2026-11-23T12:09:50+00:00",
-      "updated_at": "2026-12-20T09:41:05+00:00",
-      "download_fail_count": 0,
-      "last_download_fail_at": "2026-11-30T18:33:04.400720+00:00",
-      "last_download_fail_reason": "dns:laroza-tv.xyz (ep116)",
-      "upload_fail_count": 0,
-      "completed_at": "2026-12-20T09:41:36.740398+00:00"
-    },
-    "مسلسلات تركية مدبلجة||مسلسل ابن سينا العبقري الصغير": {
-      "status": "active",
-      "episodes": {
-        "11": {
-          "status": "uploaded",
-          "at": "2026-11-23T13:23:02+00:00"
-        }
-      },
-      "created_at": "2026-11-23T13:22:52+00:00",
-      "updated_at": "2026-11-23T13:23:02+00:00"
-    },
-    "مسلسلات هندية||جودا أكبر الجزء الرابع": {
-      "status": "active",
-      "episodes": {
-        "22": {
-          "status": "uploaded",
-          "at": "2026-11-23T15:10:35+00:00"
-        },
-        "20": {
-          "status": "uploaded",
-          "at": "2026-11-23T14:25:16+00:00"
-        },
-        "8": {
-          "status": "uploaded",
-          "at": "2026-11-23T14:02:10+00:00"
-        },
-        "21": {
-          "status": "uploaded",
-          "at": "2026-11-23T14:47:41+00:00"
-        },
-        "2": {
-          "status": "uploaded",
-          "at": "2026-11-23T13:42:10+00:00"
-        },
-        "23": {
-          "status": "downloaded",
-          "at": "2026-11-23T15:26:35+00:00"
-        },
-        "24": {
-          "status": "downloaded",
-          "at": "2026-11-23T15:29:14+00:00"
-        },
-        "25": {
-          "status": "downloaded",
-          "at": "2026-11-23T15:24:00+00:00"
-        },
-        "26": {
-          "status": "failed",
-          "at": "2026-11-23T15:33:10+00:00",
-          "err": "timeout>900s"
-        },
-        "27": {
-          "status": "downloaded",
-          "at": "2026-11-23T15:21:23+00:00"
-        },
-        "42": {
-          "status": "failed",
-          "at": "2026-11-27T22:41:56+00:00",
-          "err": "timeout>900s"
-        },
-        "34": {
-          "status": "uploaded",
-          "at": "2026-11-25T21:29:00+00:00"
-        },
-        "32": {
-          "status": "uploaded",
-          "at": "2026-11-25T21:09:34+00:00"
-        },
-        "45": {
-          "status": "downloaded",
-          "at": "2026-11-27T22:33:05+00:00"
-        },
-        "36": {
-          "status": "failed",
-          "at": "2026-11-27T22:41:56+00:00",
-          "err": "timeout>900s"
-        },
-        "46": {
-          "status": "downloaded",
-          "at": "2026-11-27T22:39:35+00:00"
-        },
-        "47": {
-          "status": "downloaded",
-          "at": "2026-11-27T22:36:22+00:00"
-        }
-      },
-      "created_at": "2026-11-23T13:34:55+00:00",
-      "updated_at": "2026-12-12T01:15:34+00:00",
-      "download_fail_count": 0,
-      "last_download_fail_at": "2026-11-27T22:42:00.737676+00:00",
-      "upload_fail_count": 0,
-      "cooldown_reset_at": "2026-12-12T01:15:34+00:00"
-    },
-    "مسلسلات تركية مترجمة||مسلسل ابواب القدر الموسم الثاني": {
-      "status": "active",
-      "episodes": {
-        "5": {
-          "status": "uploaded",
-          "at": "2026-11-23T16:16:51+00:00"
-        },
-        "1": {
-          "status": "uploaded",
-          "at": "2026-11-23T16:02:12+00:00"
-        }
-      },
-      "created_at": "2026-11-23T15:56:29+00:00",
-      "updated_at": "2026-11-23T16:16:51+00:00"
-    },
-    "مسلسلات عربية||المنظمة": {
-      "status": "active",
-      "episodes": {
-        "126": {
-          "status": "failed",
-          "at": "2026-11-23T16:41:07+00:00",
-          "err": "timeout>900s"
-        },
-        "127": {
-          "status": "failed",
-          "at": "2026-11-23T16:41:07+00:00",
-          "err": "timeout>900s"
-        },
-        "128": {
-          "status": "failed",
-          "at": "2026-11-23T16:41:07+00:00",
-          "err": "timeout>900s"
-        },
-        "130": {
-          "status": "failed",
-          "at": "2026-11-23T16:41:07+00:00",
-          "err": "timeout>900s"
-        },
-        "131": {
-          "status": "failed",
-          "at": "2026-11-23T16:41:07+00:00",
-          "err": "timeout>900s"
-        },
-        "113": {
-          "status": "uploaded",
-          "at": "2026-12-19T14:52:38+00:00"
-        },
-        "187": {
-          "status": "uploaded",
-          "at": "2026-12-19T17:01:05+00:00"
-        },
-        "193": {
-          "status": "uploaded",
-          "at": "2026-12-19T23:45:44+00:00"
-        },
-        "194": {
-          "status": "uploaded",
-          "at": "2026-12-20T00:03:17+00:00"
-        },
-        "195": {
-          "status": "uploaded",
-          "at": "2026-12-20T00:22:30+00:00"
-        },
-        "196": {
-          "status": "uploaded",
-          "at": "2026-12-20T02:38:59+00:00"
-        },
-        "197": {
-          "status": "uploaded",
-          "at": "2026-12-20T04:12:30+00:00"
-        },
-        "198": {
-          "status": "uploaded",
-          "at": "2026-12-20T08:48:12+00:00"
-        }
-      },
-      "created_at": "2026-11-23T16:41:07+00:00",
-      "updated_at": "2026-12-20T08:48:12+00:00",
-      "download_fail_count": 0,
-      "last_download_fail_at": "2026-12-20T07:27:45.632231+00:00",
-      "upload_fail_count": 0
-    },
-    "مسلسلات تركية مدبلجة||مازلت في 17": {
-      "status": "active",
-      "episodes": {
-        "126": {
-          "status": "downloaded",
-          "at": "2026-11-23T18:36:11+00:00"
-        },
-        "123": {
-          "status": "failed",
-          "at": "2026-11-23T18:39:44+00:00",
-          "err": "timeout>900s"
-        },
-        "124": {
-          "status": "failed",
-          "at": "2026-11-23T18:39:44+00:00",
-          "err": "timeout>900s"
-        },
-        "122": {
-          "status": "uploaded",
-          "at": "2026-11-23T18:16:55+00:00"
-        },
-        "125": {
-          "status": "downloaded",
-          "at": "2026-11-23T18:39:13+00:00"
-        }
-      },
-      "created_at": "2026-11-23T18:05:46+00:00",
-      "updated_at": "2026-12-12T01:15:34+00:00",
-      "download_fail_count": 0,
-      "last_download_fail_at": "2026-11-23T18:39:48.152913+00:00",
-      "upload_fail_count": 0,
-      "cooldown_reset_at": "2026-12-12T01:15:34+00:00"
-    },
-    "مسلسلات تركية مترجمة||مسلسل عائشة": {
-      "status": "active",
-      "episodes": {
-        "2": {
-          "status": "uploaded",
-          "at": "2026-11-23T23:49:29+00:00"
-        },
-        "6": {
-          "status": "downloaded",
-          "at": "2026-11-28T23:11:06+00:00"
-        },
-        "5": {
-          "status": "uploaded",
-          "at": "2026-11-25T18:36:36+00:00"
-        },
-        "3": {
-          "status": "downloaded",
-          "at": "2026-11-30T10:48:54+00:00"
-        },
-        "4": {
-          "status": "exists",
-          "at": "2026-11-25T18:21:20+00:00"
-        },
-        "7": {
-          "status": "downloaded",
-          "at": "2026-11-28T23:07:39+00:00"
-        },
-        "8": {
-          "status": "downloaded",
-          "at": "2026-11-28T23:14:25+00:00"
-        },
-        "9": {
-          "status": "downloaded",
-          "at": "2026-11-30T10:51:57+00:00"
-        }
-      },
-      "created_at": "2026-11-23T23:39:29+00:00",
-      "updated_at": "2026-11-30T10:51:57+00:00",
-      "download_fail_count": 0,
-      "last_download_fail_at": "2026-11-28T23:14:54.850266+00:00",
-      "upload_fail_count": 0
-    },
-    "مسلسلات عربية||مسلسل صحاب الارض": {
-      "status": "active",
-      "episodes": {
-        "13": {
-          "status": "uploaded",
-          "at": "2026-11-24T00:37:49+00:00"
-        },
-        "14": {
-          "status": "uploaded",
-          "at": "2026-11-24T00:52:46+00:00"
-        },
-        "15": {
-          "status": "uploaded",
-          "at": "2026-11-24T01:05:58+00:00"
-        }
-      },
-      "created_at": "2026-11-24T00:30:09+00:00",
-      "updated_at": "2026-11-24T01:05:58+00:00"
-    },
-    "مسلسلات تركية مترجمة||مسلسل المنظمة": {
-      "status": "active",
-      "episodes": {
-        "7": {
-          "status": "uploaded",
-          "at": "2026-11-24T01:30:26+00:00"
-        },
-        "17": {
-          "status": "exists",
-          "at": "2026-12-19T10:41:21+00:00"
-        },
-        "21": {
-          "status": "failed",
-          "at": "2026-12-19T10:43:45+00:00",
-          "err": "download_failed"
-        },
-        "19": {
-          "status": "failed",
-          "at": "2026-12-19T10:42:33+00:00",
-          "err": "download_failed"
-        },
-        "23": {
-          "status": "failed",
-          "at": "2026-12-19T10:44:58+00:00",
-          "err": "download_failed"
-        },
-        "28": {
-          "status": "failed",
-          "at": "2026-12-19T10:46:09+00:00",
-          "err": "download_failed"
-        },
-        "29": {
-          "status": "failed",
-          "at": "2026-12-19T10:47:21+00:00",
-          "err": "download_failed"
-        },
-        "31": {
-          "status": "failed",
-          "at": "2026-12-19T10:48:33+00:00",
-          "err": "download_failed"
-        },
-        "32": {
-          "status": "failed",
-          "at": "2026-12-19T10:49:47+00:00",
-          "err": "download_failed"
-        }
-      },
-      "created_at": "2026-11-24T01:19:28+00:00",
-      "updated_at": "2026-12-19T10:49:47+00:00",
-      "download_fail_count": 7,
-      "last_download_fail_at": "2026-12-19T10:49:47.080638+00:00",
-      "upload_fail_count": 0
-    },
-    "مسلسلات عربية||مسلسل المداح : أسطورة النهاية": {
-      "status": "active",
-      "episodes": {
-        "23": {
-          "status": "uploaded",
-          "at": "2026-11-24T03:25:57+00:00"
-        },
-        "17": {
-          "status": "uploaded",
-          "at": "2026-11-24T02:33:37+00:00"
-        },
-        "21": {
-          "status": "uploaded",
-          "at": "2026-11-24T03:10:50+00:00"
-        },
-        "19": {
-          "status": "uploaded",
-          "at": "2026-11-24T02:53:33+00:00"
-        }
-      },
-      "created_at": "2026-11-24T02:23:23+00:00",
-      "updated_at": "2026-11-24T03:25:57+00:00",
-      "download_fail_count": 1,
-      "last_download_fail_at": "2026-11-24T02:33:32.273865+00:00"
-    },
-    "مسلسلات تركية مدبلجة||الوريث": {
-      "status": "completed",
-      "episodes": {
-        "5": {
-          "status": "uploaded",
-          "at": "2026-12-22T18:28:43+00:00"
-        },
-        "1": {
-          "status": "exists",
-          "at": "2026-12-21T00:44:30+00:00"
-        },
-        "2": {
-          "status": "uploaded",
-          "at": "2026-12-21T00:54:16+00:00"
-        },
-        "3": {
-          "status": "uploaded",
-          "at": "2026-12-22T18:02:25+00:00"
-        },
-        "4": {
-          "status": "uploaded",
-          "at": "2026-12-22T18:23:04+00:00"
-        },
-        "6": {
-          "status": "uploaded",
-          "at": "2026-12-22T18:40:37+00:00"
-        },
-        "7": {
-          "status": "uploaded",
-          "at": "2026-12-22T18:47:13+00:00"
-        },
-        "8": {
-          "status": "uploaded",
-          "at": "2026-12-22T19:00:13+00:00"
-        },
-        "14": {
-          "status": "uploaded",
-          "at": "2026-12-22T19:19:23+00:00"
-        },
-        "15": {
-          "status": "uploaded",
-          "at": "2026-12-22T19:41:55+00:00"
-        }
-      },
-      "created_at": "2026-11-24T04:05:26+00:00",
-      "updated_at": "2026-12-22T19:41:55+00:00",
-      "note": "reset for retry missing eps 1-15 (user request 2026-12-20)",
-      "download_fail_count": 0,
-      "upload_fail_count": 0,
-      "last_download_fail_at": "2026-12-21T18:37:38.801350+00:00",
-      "completed_at": "2026-12-22T19:42:10.525930+00:00"
-    },
-    "مسلسلات تركية مدبلجة||مسلسل الوريث - ولي العهد مدبلج": {
-      "status": "skipped_download_failures",
-      "episodes": {
-        "1": {
-          "status": "failed",
-          "at": "2026-11-24T05:52:40+00:00",
-          "err": "timeout>900s"
-        },
-        "2": {
-          "status": "failed",
-          "at": "2026-11-24T05:52:40+00:00",
-          "err": "timeout>900s"
-        },
-        "3": {
-          "status": "failed",
-          "at": "2026-11-24T05:52:40+00:00",
-          "err": "timeout>900s"
-        },
-        "4": {
-          "status": "failed",
-          "at": "2026-11-24T05:52:40+00:00",
-          "err": "timeout>900s"
-        },
-        "5": {
-          "status": "failed",
-          "at": "2026-11-24T05:52:40+00:00",
-          "err": "timeout>900s"
-        }
-      },
-      "created_at": "2026-11-24T05:52:40+00:00",
-      "updated_at": "2026-11-24T05:52:40+00:00",
-      "download_fail_count": 5,
-      "last_download_fail_at": "2026-11-24T05:52:44.243783+00:00",
-      "skipped_at": "2026-11-24T05:52:44.245618+00:00"
-    },
-    "مسلسلات تركية مدبلجة||مسلسل ما زلت في 17": {
-      "status": "completed",
-      "episodes": {
-        "123": {
-          "status": "uploaded",
-          "at": "2026-11-24T07:24:47+00:00"
-        },
-        "124": {
-          "status": "uploaded",
-          "at": "2026-11-24T07:44:50+00:00"
-        },
-        "125": {
-          "status": "uploaded",
-          "at": "2026-11-24T08:02:24+00:00"
-        }
-      },
-      "created_at": "2026-11-24T07:19:06+00:00",
-      "updated_at": "2026-11-24T08:02:24+00:00",
-      "completed_at": "2026-11-24T08:02:39.467152+00:00"
-    },
-    "مسلسلات تركية مدبلجة||مسلسل العبقري مدبلج": {
-      "status": "active",
-      "episodes": {
-        "9": {
-          "status": "uploaded",
-          "at": "2026-11-25T14:48:13+00:00"
-        },
-        "7": {
-          "status": "uploaded",
-          "at": "2026-11-25T14:33:31+00:00"
-        },
-        "5": {
-          "status": "uploaded",
-          "at": "2026-11-25T14:14:43+00:00"
-        },
-        "3": {
-          "status": "uploaded",
-          "at": "2026-11-24T12:04:09+00:00"
-        },
-        "4": {
-          "status": "uploaded",
-          "at": "2026-11-24T12:24:42+00:00"
-        },
-        "11": {
-          "status": "uploaded",
-          "at": "2026-11-25T15:03:15+00:00"
-        },
-        "12": {
-          "status": "uploaded",
-          "at": "2026-11-30T18:39:15+00:00"
-        },
-        "13": {
-          "status": "uploaded",
-          "at": "2026-11-30T18:39:48+00:00"
-        },
-        "14": {
-          "status": "uploaded",
-          "at": "2026-11-30T18:43:57+00:00"
-        },
-        "15": {
-          "status": "uploaded",
-          "at": "2026-11-30T18:52:21+00:00"
-        },
-        "16": {
-          "status": "uploaded",
-          "at": "2026-11-30T19:06:52+00:00"
-        },
-        "17": {
-          "status": "uploaded",
-          "at": "2026-11-30T19:11:02+00:00"
-        },
-        "18": {
-          "status": "uploaded",
-          "at": "2026-11-30T19:26:42+00:00"
-        },
-        "19": {
-          "status": "uploaded",
-          "at": "2026-11-30T19:41:14+00:00"
-        },
-        "20": {
-          "status": "uploaded",
-          "at": "2026-11-30T20:09:11+00:00"
-        },
-        "21": {
-          "status": "uploaded",
-          "at": "2026-11-30T20:22:51+00:00"
-        },
-        "22": {
-          "status": "uploaded",
-          "at": "2026-11-30T20:35:58+00:00"
-        },
-        "23": {
-          "status": "uploaded",
-          "at": "2026-11-30T20:41:16+00:00"
-        },
-        "24": {
-          "status": "uploaded",
-          "at": "2026-11-30T20:51:01+00:00"
-        },
-        "25": {
-          "status": "uploaded",
-          "at": "2026-11-30T21:05:02+00:00"
-        },
-        "26": {
-          "status": "uploaded",
-          "at": "2026-11-30T21:17:17+00:00"
-        },
-        "27": {
-          "status": "uploaded",
-          "at": "2026-11-30T21:21:39+00:00"
-        },
-        "28": {
-          "status": "uploaded",
-          "at": "2026-11-30T21:30:06+00:00"
-        },
-        "29": {
-          "status": "uploaded",
-          "at": "2026-11-30T21:34:01+00:00"
-        },
-        "30": {
-          "status": "uploaded",
-          "at": "2026-11-30T21:43:14+00:00"
-        },
-        "31": {
-          "status": "uploaded",
-          "at": "2026-11-30T21:47:35+00:00"
-        },
-        "32": {
-          "status": "uploaded",
-          "at": "2026-11-30T22:15:13+00:00"
-        },
-        "33": {
-          "status": "uploaded",
-          "at": "2026-11-30T22:20:22+00:00"
-        },
-        "34": {
-          "status": "uploaded",
-          "at": "2026-11-30T22:28:18+00:00"
-        },
-        "35": {
-          "status": "uploaded",
-          "at": "2026-11-30T23:03:45+00:00"
-        },
-        "36": {
-          "status": "uploaded",
-          "at": "2026-11-30T23:16:35+00:00"
-        },
-        "37": {
-          "status": "uploaded",
-          "at": "2026-11-30T23:20:46+00:00"
-        },
-        "38": {
-          "status": "uploaded",
-          "at": "2026-12-01T00:08:33+00:00"
-        },
-        "39": {
-          "status": "uploaded",
-          "at": "2026-12-01T00:23:53+00:00"
-        },
-        "40": {
-          "status": "uploaded",
-          "at": "2026-12-01T00:35:10+00:00"
-        },
-        "41": {
-          "status": "uploaded",
-          "at": "2026-12-01T00:38:21+00:00"
-        },
-        "42": {
-          "status": "uploaded",
-          "at": "2026-12-01T00:40:21+00:00"
-        },
-        "43": {
-          "status": "uploaded",
-          "at": "2026-12-01T01:07:46+00:00"
-        },
-        "44": {
-          "status": "uploaded",
-          "at": "2026-12-01T01:19:26+00:00"
-        },
-        "45": {
-          "status": "uploaded",
-          "at": "2026-12-01T01:23:57+00:00"
-        },
-        "46": {
-          "status": "uploaded",
-          "at": "2026-12-01T01:45:54+00:00"
-        },
-        "47": {
-          "status": "uploaded",
-          "at": "2026-12-01T01:50:22+00:00"
-        },
-        "48": {
-          "status": "uploaded",
-          "at": "2026-12-02T22:50:29+00:00"
-        },
-        "49": {
-          "status": "uploaded",
-          "at": "2026-12-02T22:54:52+00:00"
-        },
-        "50": {
-          "status": "uploaded",
-          "at": "2026-12-02T23:48:04+00:00"
-        },
-        "51": {
-          "status": "uploaded",
-          "at": "2026-12-03T00:42:58+00:00"
-        },
-        "52": {
-          "status": "uploaded",
-          "at": "2026-12-03T00:47:16+00:00"
-        },
-        "53": {
-          "status": "uploaded",
-          "at": "2026-12-03T02:28:41+00:00"
-        },
-        "54": {
-          "status": "uploaded",
-          "at": "2026-12-03T06:04:52+00:00"
-        },
-        "55": {
-          "status": "uploaded",
-          "at": "2026-12-03T06:09:10+00:00"
-        },
-        "56": {
-          "status": "uploaded",
-          "at": "2026-12-03T15:54:44+00:00"
-        },
-        "57": {
-          "status": "uploaded",
-          "at": "2026-12-03T15:59:24+00:00"
-        },
-        "58": {
-          "status": "uploaded",
-          "at": "2026-12-04T05:06:06+00:00"
-        },
-        "59": {
-          "status": "uploaded",
-          "at": "2026-12-04T05:10:26+00:00"
-        },
-        "60": {
-          "status": "uploaded",
-          "at": "2026-12-05T02:24:11+00:00"
-        },
-        "61": {
-          "status": "uploaded",
-          "at": "2026-12-05T02:28:23+00:00"
-        },
-        "62": {
-          "status": "uploaded",
-          "at": "2026-12-05T05:57:44+00:00"
-        },
-        "63": {
-          "status": "uploaded",
-          "at": "2026-12-05T06:01:05+00:00"
-        },
-        "64": {
-          "status": "uploaded",
-          "at": "2026-12-05T06:04:14+00:00"
-        },
-        "65": {
-          "status": "uploaded",
-          "at": "2026-12-05T10:54:08+00:00"
-        },
-        "66": {
-          "status": "uploaded",
-          "at": "2026-12-05T10:58:03+00:00"
-        },
-        "67": {
-          "status": "uploaded",
-          "at": "2026-12-05T15:59:40+00:00"
-        },
-        "68": {
-          "status": "uploaded",
-          "at": "2026-12-05T16:03:57+00:00"
-        },
-        "69": {
-          "status": "uploaded",
-          "at": "2026-12-05T21:40:10+00:00"
-        },
-        "70": {
-          "status": "uploaded",
-          "at": "2026-12-05T21:44:12+00:00"
-        },
-        "71": {
-          "status": "failed",
-          "at": "2026-12-12T01:03:33+00:00",
-          "err": "download_failed"
-        },
-        "72": {
-          "status": "failed",
-          "at": "2026-12-12T01:04:10+00:00",
-          "err": "download_failed"
-        },
-        "73": {
-          "status": "failed",
-          "at": "2026-12-12T01:04:48+00:00",
-          "err": "download_failed"
-        },
-        "74": {
-          "status": "failed",
-          "at": "2026-12-12T01:05:25+00:00",
-          "err": "download_failed"
-        },
-        "75": {
-          "status": "failed",
-          "at": "2026-12-12T01:06:02+00:00",
-          "err": "download_failed"
-        },
-        "76": {
-          "status": "failed",
-          "at": "2026-12-12T01:06:39+00:00",
-          "err": "download_failed"
-        },
-        "77": {
-          "status": "failed",
-          "at": "2026-12-12T01:07:16+00:00",
-          "err": "download_failed"
-        }
-      },
-      "created_at": "2026-11-24T11:57:04+00:00",
-      "updated_at": "2026-12-19T15:20:26+00:00",
-      "download_fail_count": 1,
-      "last_download_fail_at": "2026-12-19T15:20:38.999466+00:00",
-      "upload_fail_count": 0,
-      "cooldown_reason": "3 download failures 2026-11-24 12:37 UTC; cooldown expired, manual audit reset"
-    },
-    "مسلسلات تركية مترجمة||المنظمة الموسم السادس": {
-      "status": "active",
-      "episodes": {
-        "3": {
-          "status": "failed",
-          "at": "2026-11-25T09:14:55+00:00",
-          "err": "timeout>900s"
-        }
-      },
-      "created_at": "2026-11-24T13:09:54+00:00",
-      "updated_at": "2026-11-25T09:14:55+00:00",
-      "download_fail_count": 2,
-      "last_download_fail_at": "2026-11-25T09:14:58.746147+00:00"
-    },
-    "مسلسلات تركية مدبلجة||مسلسل ورود وذنوب": {
-      "status": "active",
-      "episodes": {
-        "119": {
-          "status": "uploaded",
-          "at": "2026-11-25T17:32:52+00:00"
-        }
-      },
-      "created_at": "2026-11-25T17:32:32+00:00",
-      "updated_at": "2026-11-25T17:32:52+00:00"
-    },
-    "مسلسلات تركية مترجمة||مسلسل ما هو ذنب فاطمة جول": {
-      "status": "active",
-      "episodes": {
-        "8": {
-          "status": "uploaded",
-          "at": "2026-11-25T19:50:34+00:00"
-        },
-        "44": {
-          "status": "uploaded",
-          "at": "2026-11-25T20:13:42+00:00"
-        },
-        "75": {
-          "status": "downloaded",
-          "at": "2026-11-27T21:19:54+00:00"
-        },
-        "31": {
-          "status": "failed",
-          "at": "2026-11-27T21:26:54+00:00",
-          "err": "timeout>900s"
-        }
-      },
-      "created_at": "2026-11-25T19:40:10+00:00",
-      "updated_at": "2026-12-12T01:15:34+00:00",
-      "download_fail_count": 0,
-      "last_download_fail_at": "2026-11-27T21:26:56.710472+00:00",
-      "upload_fail_count": 0,
-      "cooldown_reset_at": "2026-12-12T01:15:34+00:00"
-    },
-    "مسلسلات تركية مدبلجة||مسلسل العبقري": {
-      "status": "active",
-      "episodes": {
-        "121": {
-          "status": "uploaded",
-          "at": "2026-12-20T09:46:47+00:00"
-        },
-        "122": {
-          "status": "uploaded",
-          "at": "2026-12-20T10:01:38+00:00"
-        },
-        "123": {
-          "status": "uploaded",
-          "at": "2026-12-20T10:06:47+00:00"
-        },
-        "124": {
-          "status": "uploaded",
-          "at": "2026-12-20T10:19:10+00:00"
-        },
-        "125": {
-          "status": "uploaded",
-          "at": "2026-12-20T10:23:44+00:00"
-        },
-        "126": {
-          "status": "uploaded",
-          "at": "2026-12-20T10:27:32+00:00"
-        },
-        "127": {
-          "status": "uploaded",
-          "at": "2026-12-20T10:39:40+00:00"
-        },
-        "128": {
-          "status": "uploaded",
-          "at": "2026-12-20T10:44:23+00:00"
-        },
-        "129": {
-          "status": "uploaded",
-          "at": "2026-12-20T10:48:52+00:00"
-        },
-        "130": {
-          "status": "uploaded",
-          "at": "2026-12-21T12:41:42+00:00"
-        },
-        "133": {
-          "status": "uploaded",
-          "at": "2026-12-21T12:46:29+00:00"
-        },
-        "134": {
-          "status": "uploaded",
-          "at": "2026-12-21T12:51:30+00:00"
-        },
-        "135": {
-          "status": "uploaded",
-          "at": "2026-12-21T13:00:59+00:00"
-        },
-        "136": {
-          "status": "uploaded",
-          "at": "2026-12-21T13:04:53+00:00"
-        },
-        "137": {
-          "status": "uploaded",
-          "at": "2026-12-21T13:08:41+00:00"
-        },
-        "138": {
-          "status": "exists",
-          "at": "2026-12-21T13:16:02+00:00"
-        },
-        "139": {
-          "status": "uploaded",
-          "at": "2026-12-21T13:19:48+00:00"
-        },
-        "140": {
-          "status": "uploaded",
-          "at": "2026-12-21T13:24:10+00:00"
-        },
-        "141": {
-          "status": "uploaded",
-          "at": "2026-12-21T13:29:42+00:00"
-        },
-        "142": {
-          "status": "uploaded",
-          "at": "2026-12-21T13:41:49+00:00"
-        },
-        "143": {
-          "status": "uploaded",
-          "at": "2026-12-21T13:47:04+00:00"
-        },
-        "144": {
-          "status": "uploaded",
-          "at": "2026-12-21T14:02:42+00:00"
-        },
-        "145": {
-          "status": "uploaded",
-          "at": "2026-12-21T14:07:01+00:00"
-        },
-        "146": {
-          "status": "uploaded",
-          "at": "2026-12-21T14:11:53+00:00"
-        },
-        "147": {
-          "status": "uploaded",
-          "at": "2026-12-21T14:18:22+00:00"
-        },
-        "148": {
-          "status": "uploaded",
-          "at": "2026-12-21T14:23:13+00:00"
-        },
-        "149": {
-          "status": "uploaded",
-          "at": "2026-12-21T14:28:41+00:00"
-        },
-        "150": {
-          "status": "uploaded",
-          "at": "2026-12-21T14:38:46+00:00"
-        },
-        "151": {
-          "status": "uploaded",
-          "at": "2026-12-21T14:43:35+00:00"
-        },
-        "152": {
-          "status": "uploaded",
-          "at": "2026-12-21T14:47:58+00:00"
-        },
-        "153": {
-          "status": "uploaded",
-          "at": "2026-12-21T14:54:46+00:00"
-        },
-        "154": {
-          "status": "uploaded",
-          "at": "2026-12-21T14:59:34+00:00"
-        },
-        "155": {
-          "status": "uploaded",
-          "at": "2026-12-21T15:04:12+00:00"
-        }
-      },
-      "created_at": "2026-12-20T09:46:38+00:00",
-      "updated_at": "2026-12-21T15:04:12+00:00",
-      "download_fail_count": 0,
-      "upload_fail_count": 0
-    },
-    "مسلسلات تركية مدبلجة||الوصال": {
-      "status": "active",
-      "episodes": {
-        "1": {
-          "status": "uploaded",
-          "at": "2026-12-23T15:45:06+00:00"
-        },
-        "2": {
-          "status": "failed",
-          "at": "2026-12-25T04:47:25+00:00",
-          "err": "download_failed"
-        },
-        "3": {
-          "status": "failed",
-          "at": "2026-12-25T04:51:17+00:00",
-          "err": "download_failed"
-        },
-        "4": {
-          "status": "failed",
-          "at": "2026-12-25T04:55:08+00:00",
-          "err": "download_failed"
-        },
-        "5": {
-          "status": "failed",
-          "at": "2026-12-23T04:55:57+00:00",
-          "err": "download_failed"
-        },
-        "6": {
-          "status": "failed",
-          "at": "2026-12-23T04:56:06+00:00",
-          "err": "download_failed"
-        },
-        "7": {
-          "status": "failed",
-          "at": "2026-12-23T04:56:15+00:00",
-          "err": "download_failed"
-        },
-        "8": {
-          "status": "failed",
-          "at": "2026-12-23T04:56:24+00:00",
-          "err": "download_failed"
-        },
-        "9": {
-          "status": "failed",
-          "at": "2026-12-23T04:56:34+00:00",
-          "err": "download_failed"
-        },
-        "10": {
-          "status": "failed",
-          "at": "2026-12-23T04:56:43+00:00",
-          "err": "download_failed"
-        },
-        "11": {
-          "status": "failed",
-          "at": "2026-12-23T04:56:52+00:00",
-          "err": "download_failed"
-        },
-        "12": {
-          "status": "failed",
-          "at": "2026-12-23T04:57:01+00:00",
-          "err": "download_failed"
-        },
-        "13": {
-          "status": "failed",
-          "at": "2026-12-23T04:57:10+00:00",
-          "err": "download_failed"
-        },
-        "14": {
-          "status": "failed",
-          "at": "2026-12-23T04:57:19+00:00",
-          "err": "download_failed"
-        },
-        "15": {
-          "status": "failed",
-          "at": "2026-12-23T04:57:29+00:00",
-          "err": "download_failed"
-        },
-        "16": {
-          "status": "failed",
-          "at": "2026-12-23T04:57:38+00:00",
-          "err": "download_failed"
-        },
-        "17": {
-          "status": "failed",
-          "at": "2026-12-23T04:57:47+00:00",
-          "err": "download_failed"
-        },
-        "18": {
-          "status": "failed",
-          "at": "2026-12-23T04:57:56+00:00",
-          "err": "download_failed"
-        },
-        "19": {
-          "status": "failed",
-          "at": "2026-12-23T04:58:05+00:00",
-          "err": "download_failed"
-        },
-        "20": {
-          "status": "failed",
-          "at": "2026-12-23T04:58:14+00:00",
-          "err": "download_failed"
-        },
-        "21": {
-          "status": "failed",
-          "at": "2026-12-23T04:58:23+00:00",
-          "err": "download_failed"
-        },
-        "22": {
-          "status": "failed",
-          "at": "2026-12-23T04:58:32+00:00",
-          "err": "download_failed"
-        },
-        "23": {
-          "status": "failed",
-          "at": "2026-12-23T04:58:42+00:00",
-          "err": "download_failed"
-        },
-        "24": {
-          "status": "failed",
-          "at": "2026-12-23T04:58:51+00:00",
-          "err": "download_failed"
-        },
-        "25": {
-          "status": "failed",
-          "at": "2026-12-23T04:59:00+00:00",
-          "err": "download_failed"
-        },
-        "26": {
-          "status": "failed",
-          "at": "2026-12-23T04:59:09+00:00",
-          "err": "download_failed"
-        },
-        "27": {
-          "status": "failed",
-          "at": "2026-12-23T04:59:18+00:00",
-          "err": "download_failed"
-        },
-        "28": {
-          "status": "failed",
-          "at": "2026-12-23T04:59:27+00:00",
-          "err": "download_failed"
-        },
-        "29": {
-          "status": "failed",
-          "at": "2026-12-23T04:59:36+00:00",
-          "err": "download_failed"
-        },
-        "30": {
-          "status": "failed",
-          "at": "2026-12-23T04:59:45+00:00",
-          "err": "download_failed"
-        },
-        "31": {
-          "status": "failed",
-          "at": "2026-12-23T04:59:54+00:00",
-          "err": "download_failed"
-        },
-        "32": {
-          "status": "failed",
-          "at": "2026-12-23T05:00:03+00:00",
-          "err": "download_failed"
-        },
-        "33": {
-          "status": "failed",
-          "at": "2026-12-23T05:00:12+00:00",
-          "err": "download_failed"
-        },
-        "34": {
-          "status": "failed",
-          "at": "2026-12-23T05:00:22+00:00",
-          "err": "download_failed"
-        },
-        "35": {
-          "status": "failed",
-          "at": "2026-12-23T05:00:31+00:00",
-          "err": "download_failed"
-        },
-        "36": {
-          "status": "failed",
-          "at": "2026-12-23T05:00:40+00:00",
-          "err": "download_failed"
-        },
-        "37": {
-          "status": "failed",
-          "at": "2026-12-23T05:00:49+00:00",
-          "err": "download_failed"
-        },
-        "38": {
-          "status": "failed",
-          "at": "2026-12-23T05:00:58+00:00",
-          "err": "download_failed"
-        },
-        "39": {
-          "status": "failed",
-          "at": "2026-12-23T05:01:07+00:00",
-          "err": "download_failed"
-        },
-        "40": {
-          "status": "failed",
-          "at": "2026-12-23T05:01:16+00:00",
-          "err": "download_failed"
-        },
-        "41": {
-          "status": "failed",
-          "at": "2026-12-23T05:01:25+00:00",
-          "err": "download_failed"
-        },
-        "42": {
-          "status": "failed",
-          "at": "2026-12-23T05:01:34+00:00",
-          "err": "download_failed"
-        },
-        "43": {
-          "status": "failed",
-          "at": "2026-12-23T05:01:43+00:00",
-          "err": "download_failed"
-        },
-        "44": {
-          "status": "failed",
-          "at": "2026-12-23T05:01:52+00:00",
-          "err": "download_failed"
-        },
-        "45": {
-          "status": "failed",
-          "at": "2026-12-23T05:02:01+00:00",
-          "err": "download_failed"
-        },
-        "46": {
-          "status": "failed",
-          "at": "2026-12-23T05:02:10+00:00",
-          "err": "download_failed"
-        },
-        "47": {
-          "status": "failed",
-          "at": "2026-12-23T05:02:19+00:00",
-          "err": "download_failed"
-        },
-        "48": {
-          "status": "failed",
-          "at": "2026-12-23T05:02:28+00:00",
-          "err": "download_failed"
-        },
-        "49": {
-          "status": "failed",
-          "at": "2026-12-23T05:02:38+00:00",
-          "err": "download_failed"
-        },
-        "50": {
-          "status": "failed",
-          "at": "2026-12-23T05:02:47+00:00",
-          "err": "download_failed"
-        },
-        "51": {
-          "status": "failed",
-          "at": "2026-12-23T05:02:56+00:00",
-          "err": "download_failed"
-        },
-        "52": {
-          "status": "failed",
-          "at": "2026-12-23T05:03:05+00:00",
-          "err": "download_failed"
-        },
-        "53": {
-          "status": "failed",
-          "at": "2026-12-23T05:03:15+00:00",
-          "err": "download_failed"
-        },
-        "54": {
-          "status": "failed",
-          "at": "2026-12-23T05:03:24+00:00",
-          "err": "download_failed"
-        },
-        "55": {
-          "status": "failed",
-          "at": "2026-12-23T05:03:34+00:00",
-          "err": "download_failed"
-        },
-        "56": {
-          "status": "failed",
-          "at": "2026-12-23T05:03:44+00:00",
-          "err": "download_failed"
-        },
-        "57": {
-          "status": "failed",
-          "at": "2026-12-23T05:03:53+00:00",
-          "err": "download_failed"
-        },
-        "58": {
-          "status": "failed",
-          "at": "2026-12-23T05:04:03+00:00",
-          "err": "download_failed"
-        },
-        "59": {
-          "status": "failed",
-          "at": "2026-12-23T05:04:12+00:00",
-          "err": "download_failed"
-        },
-        "60": {
-          "status": "failed",
-          "at": "2026-12-23T05:04:21+00:00",
-          "err": "download_failed"
-        },
-        "61": {
-          "status": "failed",
-          "at": "2026-12-23T05:04:30+00:00",
-          "err": "download_failed"
-        },
-        "62": {
-          "status": "failed",
-          "at": "2026-12-23T05:04:39+00:00",
-          "err": "download_failed"
-        },
-        "63": {
-          "status": "failed",
-          "at": "2026-12-23T05:04:48+00:00",
-          "err": "download_failed"
-        },
-        "64": {
-          "status": "failed",
-          "at": "2026-12-23T05:04:57+00:00",
-          "err": "download_failed"
-        },
-        "65": {
-          "status": "failed",
-          "at": "2026-12-23T05:05:06+00:00",
-          "err": "download_failed"
-        },
-        "66": {
-          "status": "failed",
-          "at": "2026-12-23T05:05:15+00:00",
-          "err": "download_failed"
-        }
-      },
-      "created_at": "2026-12-21T15:10:48+00:00",
-      "updated_at": "2026-12-25T04:55:08+00:00",
-      "download_fail_count": 3,
-      "last_download_fail_at": "2026-12-25T04:55:08.299936+00:00",
-      "upload_fail_count": 0
+ "category_cursor": 4,
+ "category_order": [
+  "مسلسلات تركية مدبلجة",
+  "مسلسلات عربية",
+  "أفلام عربية",
+  "أفلام أجنبية مدبلجة",
+  "مسلسلات كورية مدبلجة",
+  "مسلسلات هندية مدبلجة"
+ ],
+ "active_work": null,
+ "work_status": {
+  "مسلسلات تركية مدبلجة||مسلسل فاطمة الموسم الاول": {
+   "status": "active",
+   "episodes": {
+    "75": {
+     "status": "failed",
+     "at": "2026-11-25T16:46:48+00:00",
+     "err": "timeout>900s",
+     "attempts": 3
     }
+   },
+   "created_at": "2026-11-21T15:32:11+00:00",
+   "updated_at": "2026-11-25T16:46:48+00:00",
+   "download_fail_count": 1,
+   "last_download_fail_reason": "timeout>900s (repeated)",
+   "last_download_fail_at": "2026-11-25T16:46:50.234111+00:00",
+   "upload_fail_count": 0,
+   "cooldown_reset_at": "2026-11-25T15:18:38+00:00"
   },
-  "batch_size": 1,
-  "paused_manual": false,
-  "updated_at": "2026-12-25T04:55:09+00:00"
+  "مسلسلات تركية مترجمة||مسلسل ابواب القدر": {
+   "status": "active",
+   "episodes": {
+    "3": {
+     "status": "uploaded",
+     "at": "2026-11-23T11:44:09+00:00"
+    },
+    "2": {
+     "status": "uploaded",
+     "at": "2026-11-23T11:28:22+00:00"
+    }
+   },
+   "created_at": "2026-11-23T11:20:50+00:00",
+   "updated_at": "2026-11-23T11:44:09+00:00"
+  },
+  "مسلسلات تركية مدبلجة||احتمال حب": {
+   "status": "completed",
+   "episodes": {
+    "111": {
+     "status": "uploaded",
+     "at": "2026-11-23T13:10:09+00:00"
+    },
+    "110": {
+     "status": "uploaded",
+     "at": "2026-11-23T13:00:40+00:00"
+    },
+    "107": {
+     "status": "uploaded",
+     "at": "2026-11-23T12:17:26+00:00"
+    },
+    "108": {
+     "status": "uploaded",
+     "at": "2026-11-23T12:26:46+00:00"
+    },
+    "109": {
+     "status": "uploaded",
+     "at": "2026-11-23T12:51:43+00:00"
+    },
+    "115": {
+     "status": "uploaded",
+     "at": "2026-11-30T17:09:40+00:00"
+    },
+    "113": {
+     "status": "uploaded",
+     "at": "2026-11-30T16:33:12+00:00"
+    },
+    "112": {
+     "status": "uploaded",
+     "at": "2026-11-30T16:32:36+00:00"
+    },
+    "114": {
+     "status": "uploaded",
+     "at": "2026-11-30T16:44:14+00:00"
+    },
+    "116": {
+     "status": "uploaded",
+     "at": "2026-12-11T10:43:42+00:00"
+    },
+    "117": {
+     "status": "uploaded",
+     "at": "2026-12-11T15:29:50+00:00"
+    },
+    "118": {
+     "status": "uploaded",
+     "at": "2026-12-11T19:25:11+00:00"
+    },
+    "119": {
+     "status": "uploaded",
+     "at": "2026-12-11T22:13:36+00:00"
+    },
+    "120": {
+     "status": "uploaded",
+     "at": "2026-12-11T22:17:22+00:00"
+    },
+    "121": {
+     "status": "uploaded",
+     "at": "2026-12-12T01:02:04+00:00"
+    },
+    "122": {
+     "status": "uploaded",
+     "at": "2026-12-20T08:57:53+00:00"
+    },
+    "123": {
+     "status": "uploaded",
+     "at": "2026-12-20T09:02:03+00:00"
+    },
+    "124": {
+     "status": "uploaded",
+     "at": "2026-12-20T09:06:08+00:00"
+    },
+    "125": {
+     "status": "uploaded",
+     "at": "2026-12-20T09:22:07+00:00"
+    },
+    "126": {
+     "status": "uploaded",
+     "at": "2026-12-20T09:41:05+00:00"
+    }
+   },
+   "created_at": "2026-11-23T12:09:50+00:00",
+   "updated_at": "2026-12-20T09:41:05+00:00",
+   "download_fail_count": 0,
+   "last_download_fail_at": "2026-11-30T18:33:04.400720+00:00",
+   "last_download_fail_reason": "dns:laroza-tv.xyz (ep116)",
+   "upload_fail_count": 0,
+   "completed_at": "2026-12-20T09:41:36.740398+00:00"
+  },
+  "مسلسلات تركية مدبلجة||مسلسل ابن سينا العبقري الصغير": {
+   "status": "active",
+   "episodes": {
+    "11": {
+     "status": "uploaded",
+     "at": "2026-11-23T13:23:02+00:00"
+    }
+   },
+   "created_at": "2026-11-23T13:22:52+00:00",
+   "updated_at": "2026-11-23T13:23:02+00:00"
+  },
+  "مسلسلات هندية||جودا أكبر الجزء الرابع": {
+   "status": "active",
+   "episodes": {
+    "22": {
+     "status": "uploaded",
+     "at": "2026-11-23T15:10:35+00:00"
+    },
+    "20": {
+     "status": "uploaded",
+     "at": "2026-11-23T14:25:16+00:00"
+    },
+    "8": {
+     "status": "uploaded",
+     "at": "2026-11-23T14:02:10+00:00"
+    },
+    "21": {
+     "status": "uploaded",
+     "at": "2026-11-23T14:47:41+00:00"
+    },
+    "2": {
+     "status": "uploaded",
+     "at": "2026-11-23T13:42:10+00:00"
+    },
+    "23": {
+     "status": "downloaded",
+     "at": "2026-11-23T15:26:35+00:00"
+    },
+    "24": {
+     "status": "downloaded",
+     "at": "2026-11-23T15:29:14+00:00"
+    },
+    "25": {
+     "status": "downloaded",
+     "at": "2026-11-23T15:24:00+00:00"
+    },
+    "26": {
+     "status": "failed",
+     "at": "2026-11-23T15:33:10+00:00",
+     "err": "timeout>900s"
+    },
+    "27": {
+     "status": "downloaded",
+     "at": "2026-11-23T15:21:23+00:00"
+    },
+    "42": {
+     "status": "failed",
+     "at": "2026-11-27T22:41:56+00:00",
+     "err": "timeout>900s"
+    },
+    "34": {
+     "status": "uploaded",
+     "at": "2026-11-25T21:29:00+00:00"
+    },
+    "32": {
+     "status": "uploaded",
+     "at": "2026-11-25T21:09:34+00:00"
+    },
+    "45": {
+     "status": "downloaded",
+     "at": "2026-11-27T22:33:05+00:00"
+    },
+    "36": {
+     "status": "failed",
+     "at": "2026-11-27T22:41:56+00:00",
+     "err": "timeout>900s"
+    },
+    "46": {
+     "status": "downloaded",
+     "at": "2026-11-27T22:39:35+00:00"
+    },
+    "47": {
+     "status": "downloaded",
+     "at": "2026-11-27T22:36:22+00:00"
+    }
+   },
+   "created_at": "2026-11-23T13:34:55+00:00",
+   "updated_at": "2026-12-12T01:15:34+00:00",
+   "download_fail_count": 0,
+   "last_download_fail_at": "2026-11-27T22:42:00.737676+00:00",
+   "upload_fail_count": 0,
+   "cooldown_reset_at": "2026-12-12T01:15:34+00:00"
+  },
+  "مسلسلات تركية مترجمة||مسلسل ابواب القدر الموسم الثاني": {
+   "status": "active",
+   "episodes": {
+    "5": {
+     "status": "uploaded",
+     "at": "2026-11-23T16:16:51+00:00"
+    },
+    "1": {
+     "status": "uploaded",
+     "at": "2026-11-23T16:02:12+00:00"
+    }
+   },
+   "created_at": "2026-11-23T15:56:29+00:00",
+   "updated_at": "2026-11-23T16:16:51+00:00"
+  },
+  "مسلسلات عربية||المنظمة": {
+   "status": "active",
+   "episodes": {
+    "126": {
+     "status": "failed",
+     "at": "2026-11-23T16:41:07+00:00",
+     "err": "timeout>900s"
+    },
+    "127": {
+     "status": "failed",
+     "at": "2026-11-23T16:41:07+00:00",
+     "err": "timeout>900s"
+    },
+    "128": {
+     "status": "failed",
+     "at": "2026-11-23T16:41:07+00:00",
+     "err": "timeout>900s"
+    },
+    "130": {
+     "status": "failed",
+     "at": "2026-11-23T16:41:07+00:00",
+     "err": "timeout>900s"
+    },
+    "131": {
+     "status": "failed",
+     "at": "2026-11-23T16:41:07+00:00",
+     "err": "timeout>900s"
+    },
+    "113": {
+     "status": "uploaded",
+     "at": "2026-12-19T14:52:38+00:00"
+    },
+    "187": {
+     "status": "uploaded",
+     "at": "2026-12-19T17:01:05+00:00"
+    },
+    "193": {
+     "status": "uploaded",
+     "at": "2026-12-19T23:45:44+00:00"
+    },
+    "194": {
+     "status": "uploaded",
+     "at": "2026-12-20T00:03:17+00:00"
+    },
+    "195": {
+     "status": "uploaded",
+     "at": "2026-12-20T00:22:30+00:00"
+    },
+    "196": {
+     "status": "uploaded",
+     "at": "2026-12-20T02:38:59+00:00"
+    },
+    "197": {
+     "status": "uploaded",
+     "at": "2026-12-20T04:12:30+00:00"
+    },
+    "198": {
+     "status": "uploaded",
+     "at": "2026-12-20T08:48:12+00:00"
+    }
+   },
+   "created_at": "2026-11-23T16:41:07+00:00",
+   "updated_at": "2026-12-20T08:48:12+00:00",
+   "download_fail_count": 0,
+   "last_download_fail_at": "2026-12-20T07:27:45.632231+00:00",
+   "upload_fail_count": 0
+  },
+  "مسلسلات تركية مدبلجة||مازلت في 17": {
+   "status": "active",
+   "episodes": {
+    "126": {
+     "status": "downloaded",
+     "at": "2026-11-23T18:36:11+00:00"
+    },
+    "123": {
+     "status": "failed",
+     "at": "2026-11-23T18:39:44+00:00",
+     "err": "timeout>900s"
+    },
+    "124": {
+     "status": "failed",
+     "at": "2026-11-23T18:39:44+00:00",
+     "err": "timeout>900s"
+    },
+    "122": {
+     "status": "uploaded",
+     "at": "2026-11-23T18:16:55+00:00"
+    },
+    "125": {
+     "status": "downloaded",
+     "at": "2026-11-23T18:39:13+00:00"
+    }
+   },
+   "created_at": "2026-11-23T18:05:46+00:00",
+   "updated_at": "2026-12-12T01:15:34+00:00",
+   "download_fail_count": 0,
+   "last_download_fail_at": "2026-11-23T18:39:48.152913+00:00",
+   "upload_fail_count": 0,
+   "cooldown_reset_at": "2026-12-12T01:15:34+00:00"
+  },
+  "مسلسلات تركية مترجمة||مسلسل عائشة": {
+   "status": "active",
+   "episodes": {
+    "2": {
+     "status": "uploaded",
+     "at": "2026-11-23T23:49:29+00:00"
+    },
+    "6": {
+     "status": "downloaded",
+     "at": "2026-11-28T23:11:06+00:00"
+    },
+    "5": {
+     "status": "uploaded",
+     "at": "2026-11-25T18:36:36+00:00"
+    },
+    "3": {
+     "status": "downloaded",
+     "at": "2026-11-30T10:48:54+00:00"
+    },
+    "4": {
+     "status": "exists",
+     "at": "2026-11-25T18:21:20+00:00"
+    },
+    "7": {
+     "status": "downloaded",
+     "at": "2026-11-28T23:07:39+00:00"
+    },
+    "8": {
+     "status": "downloaded",
+     "at": "2026-11-28T23:14:25+00:00"
+    },
+    "9": {
+     "status": "downloaded",
+     "at": "2026-11-30T10:51:57+00:00"
+    }
+   },
+   "created_at": "2026-11-23T23:39:29+00:00",
+   "updated_at": "2026-11-30T10:51:57+00:00",
+   "download_fail_count": 0,
+   "last_download_fail_at": "2026-11-28T23:14:54.850266+00:00",
+   "upload_fail_count": 0
+  },
+  "مسلسلات عربية||مسلسل صحاب الارض": {
+   "status": "active",
+   "episodes": {
+    "13": {
+     "status": "uploaded",
+     "at": "2026-11-24T00:37:49+00:00"
+    },
+    "14": {
+     "status": "uploaded",
+     "at": "2026-11-24T00:52:46+00:00"
+    },
+    "15": {
+     "status": "uploaded",
+     "at": "2026-11-24T01:05:58+00:00"
+    }
+   },
+   "created_at": "2026-11-24T00:30:09+00:00",
+   "updated_at": "2026-11-24T01:05:58+00:00"
+  },
+  "مسلسلات تركية مترجمة||مسلسل المنظمة": {
+   "status": "active",
+   "episodes": {
+    "7": {
+     "status": "uploaded",
+     "at": "2026-11-24T01:30:26+00:00"
+    },
+    "17": {
+     "status": "exists",
+     "at": "2026-12-19T10:41:21+00:00"
+    },
+    "21": {
+     "status": "failed",
+     "at": "2026-12-19T10:43:45+00:00",
+     "err": "download_failed"
+    },
+    "19": {
+     "status": "failed",
+     "at": "2026-12-19T10:42:33+00:00",
+     "err": "download_failed"
+    },
+    "23": {
+     "status": "failed",
+     "at": "2026-12-19T10:44:58+00:00",
+     "err": "download_failed"
+    },
+    "28": {
+     "status": "failed",
+     "at": "2026-12-19T10:46:09+00:00",
+     "err": "download_failed"
+    },
+    "29": {
+     "status": "failed",
+     "at": "2026-12-19T10:47:21+00:00",
+     "err": "download_failed"
+    },
+    "31": {
+     "status": "failed",
+     "at": "2026-12-19T10:48:33+00:00",
+     "err": "download_failed"
+    },
+    "32": {
+     "status": "failed",
+     "at": "2026-12-19T10:49:47+00:00",
+     "err": "download_failed"
+    }
+   },
+   "created_at": "2026-11-24T01:19:28+00:00",
+   "updated_at": "2026-12-19T10:49:47+00:00",
+   "download_fail_count": 7,
+   "last_download_fail_at": "2026-12-19T10:49:47.080638+00:00",
+   "upload_fail_count": 0
+  },
+  "مسلسلات عربية||مسلسل المداح : أسطورة النهاية": {
+   "status": "active",
+   "episodes": {
+    "23": {
+     "status": "uploaded",
+     "at": "2026-11-24T03:25:57+00:00"
+    },
+    "17": {
+     "status": "uploaded",
+     "at": "2026-11-24T02:33:37+00:00"
+    },
+    "21": {
+     "status": "uploaded",
+     "at": "2026-11-24T03:10:50+00:00"
+    },
+    "19": {
+     "status": "uploaded",
+     "at": "2026-11-24T02:53:33+00:00"
+    }
+   },
+   "created_at": "2026-11-24T02:23:23+00:00",
+   "updated_at": "2026-11-24T03:25:57+00:00",
+   "download_fail_count": 1,
+   "last_download_fail_at": "2026-11-24T02:33:32.273865+00:00"
+  },
+  "مسلسلات تركية مدبلجة||الوريث": {
+   "status": "completed",
+   "episodes": {
+    "5": {
+     "status": "uploaded",
+     "at": "2026-12-22T18:28:43+00:00"
+    },
+    "1": {
+     "status": "exists",
+     "at": "2026-12-21T00:44:30+00:00"
+    },
+    "2": {
+     "status": "uploaded",
+     "at": "2026-12-21T00:54:16+00:00"
+    },
+    "3": {
+     "status": "uploaded",
+     "at": "2026-12-22T18:02:25+00:00"
+    },
+    "4": {
+     "status": "uploaded",
+     "at": "2026-12-22T18:23:04+00:00"
+    },
+    "6": {
+     "status": "uploaded",
+     "at": "2026-12-22T18:40:37+00:00"
+    },
+    "7": {
+     "status": "uploaded",
+     "at": "2026-12-22T18:47:13+00:00"
+    },
+    "8": {
+     "status": "uploaded",
+     "at": "2026-12-22T19:00:13+00:00"
+    },
+    "14": {
+     "status": "uploaded",
+     "at": "2026-12-22T19:19:23+00:00"
+    },
+    "15": {
+     "status": "uploaded",
+     "at": "2026-12-22T19:41:55+00:00"
+    }
+   },
+   "created_at": "2026-11-24T04:05:26+00:00",
+   "updated_at": "2026-12-22T19:41:55+00:00",
+   "note": "reset for retry missing eps 1-15 (user request 2026-12-20)",
+   "download_fail_count": 0,
+   "upload_fail_count": 0,
+   "last_download_fail_at": "2026-12-21T18:37:38.801350+00:00",
+   "completed_at": "2026-12-22T19:42:10.525930+00:00"
+  },
+  "مسلسلات تركية مدبلجة||مسلسل الوريث - ولي العهد مدبلج": {
+   "status": "skipped_download_failures",
+   "episodes": {
+    "1": {
+     "status": "failed",
+     "at": "2026-11-24T05:52:40+00:00",
+     "err": "timeout>900s"
+    },
+    "2": {
+     "status": "failed",
+     "at": "2026-11-24T05:52:40+00:00",
+     "err": "timeout>900s"
+    },
+    "3": {
+     "status": "failed",
+     "at": "2026-11-24T05:52:40+00:00",
+     "err": "timeout>900s"
+    },
+    "4": {
+     "status": "failed",
+     "at": "2026-11-24T05:52:40+00:00",
+     "err": "timeout>900s"
+    },
+    "5": {
+     "status": "failed",
+     "at": "2026-11-24T05:52:40+00:00",
+     "err": "timeout>900s"
+    }
+   },
+   "created_at": "2026-11-24T05:52:40+00:00",
+   "updated_at": "2026-11-24T05:52:40+00:00",
+   "download_fail_count": 5,
+   "last_download_fail_at": "2026-11-24T05:52:44.243783+00:00",
+   "skipped_at": "2026-11-24T05:52:44.245618+00:00"
+  },
+  "مسلسلات تركية مدبلجة||مسلسل ما زلت في 17": {
+   "status": "completed",
+   "episodes": {
+    "123": {
+     "status": "uploaded",
+     "at": "2026-11-24T07:24:47+00:00"
+    },
+    "124": {
+     "status": "uploaded",
+     "at": "2026-11-24T07:44:50+00:00"
+    },
+    "125": {
+     "status": "uploaded",
+     "at": "2026-11-24T08:02:24+00:00"
+    }
+   },
+   "created_at": "2026-11-24T07:19:06+00:00",
+   "updated_at": "2026-11-24T08:02:24+00:00",
+   "completed_at": "2026-11-24T08:02:39.467152+00:00"
+  },
+  "مسلسلات تركية مدبلجة||مسلسل العبقري مدبلج": {
+   "status": "active",
+   "episodes": {
+    "9": {
+     "status": "uploaded",
+     "at": "2026-11-25T14:48:13+00:00"
+    },
+    "7": {
+     "status": "uploaded",
+     "at": "2026-11-25T14:33:31+00:00"
+    },
+    "5": {
+     "status": "uploaded",
+     "at": "2026-11-25T14:14:43+00:00"
+    },
+    "3": {
+     "status": "uploaded",
+     "at": "2026-11-24T12:04:09+00:00"
+    },
+    "4": {
+     "status": "uploaded",
+     "at": "2026-11-24T12:24:42+00:00"
+    },
+    "11": {
+     "status": "uploaded",
+     "at": "2026-11-25T15:03:15+00:00"
+    },
+    "12": {
+     "status": "uploaded",
+     "at": "2026-11-30T18:39:15+00:00"
+    },
+    "13": {
+     "status": "uploaded",
+     "at": "2026-11-30T18:39:48+00:00"
+    },
+    "14": {
+     "status": "uploaded",
+     "at": "2026-11-30T18:43:57+00:00"
+    },
+    "15": {
+     "status": "uploaded",
+     "at": "2026-11-30T18:52:21+00:00"
+    },
+    "16": {
+     "status": "uploaded",
+     "at": "2026-11-30T19:06:52+00:00"
+    },
+    "17": {
+     "status": "uploaded",
+     "at": "2026-11-30T19:11:02+00:00"
+    },
+    "18": {
+     "status": "uploaded",
+     "at": "2026-11-30T19:26:42+00:00"
+    },
+    "19": {
+     "status": "uploaded",
+     "at": "2026-11-30T19:41:14+00:00"
+    },
+    "20": {
+     "status": "uploaded",
+     "at": "2026-11-30T20:09:11+00:00"
+    },
+    "21": {
+     "status": "uploaded",
+     "at": "2026-11-30T20:22:51+00:00"
+    },
+    "22": {
+     "status": "uploaded",
+     "at": "2026-11-30T20:35:58+00:00"
+    },
+    "23": {
+     "status": "uploaded",
+     "at": "2026-11-30T20:41:16+00:00"
+    },
+    "24": {
+     "status": "uploaded",
+     "at": "2026-11-30T20:51:01+00:00"
+    },
+    "25": {
+     "status": "uploaded",
+     "at": "2026-11-30T21:05:02+00:00"
+    },
+    "26": {
+     "status": "uploaded",
+     "at": "2026-11-30T21:17:17+00:00"
+    },
+    "27": {
+     "status": "uploaded",
+     "at": "2026-11-30T21:21:39+00:00"
+    },
+    "28": {
+     "status": "uploaded",
+     "at": "2026-11-30T21:30:06+00:00"
+    },
+    "29": {
+     "status": "uploaded",
+     "at": "2026-11-30T21:34:01+00:00"
+    },
+    "30": {
+     "status": "uploaded",
+     "at": "2026-11-30T21:43:14+00:00"
+    },
+    "31": {
+     "status": "uploaded",
+     "at": "2026-11-30T21:47:35+00:00"
+    },
+    "32": {
+     "status": "uploaded",
+     "at": "2026-11-30T22:15:13+00:00"
+    },
+    "33": {
+     "status": "uploaded",
+     "at": "2026-11-30T22:20:22+00:00"
+    },
+    "34": {
+     "status": "uploaded",
+     "at": "2026-11-30T22:28:18+00:00"
+    },
+    "35": {
+     "status": "uploaded",
+     "at": "2026-11-30T23:03:45+00:00"
+    },
+    "36": {
+     "status": "uploaded",
+     "at": "2026-11-30T23:16:35+00:00"
+    },
+    "37": {
+     "status": "uploaded",
+     "at": "2026-11-30T23:20:46+00:00"
+    },
+    "38": {
+     "status": "uploaded",
+     "at": "2026-12-01T00:08:33+00:00"
+    },
+    "39": {
+     "status": "uploaded",
+     "at": "2026-12-01T00:23:53+00:00"
+    },
+    "40": {
+     "status": "uploaded",
+     "at": "2026-12-01T00:35:10+00:00"
+    },
+    "41": {
+     "status": "uploaded",
+     "at": "2026-12-01T00:38:21+00:00"
+    },
+    "42": {
+     "status": "uploaded",
+     "at": "2026-12-01T00:40:21+00:00"
+    },
+    "43": {
+     "status": "uploaded",
+     "at": "2026-12-01T01:07:46+00:00"
+    },
+    "44": {
+     "status": "uploaded",
+     "at": "2026-12-01T01:19:26+00:00"
+    },
+    "45": {
+     "status": "uploaded",
+     "at": "2026-12-01T01:23:57+00:00"
+    },
+    "46": {
+     "status": "uploaded",
+     "at": "2026-12-01T01:45:54+00:00"
+    },
+    "47": {
+     "status": "uploaded",
+     "at": "2026-12-01T01:50:22+00:00"
+    },
+    "48": {
+     "status": "uploaded",
+     "at": "2026-12-02T22:50:29+00:00"
+    },
+    "49": {
+     "status": "uploaded",
+     "at": "2026-12-02T22:54:52+00:00"
+    },
+    "50": {
+     "status": "uploaded",
+     "at": "2026-12-02T23:48:04+00:00"
+    },
+    "51": {
+     "status": "uploaded",
+     "at": "2026-12-03T00:42:58+00:00"
+    },
+    "52": {
+     "status": "uploaded",
+     "at": "2026-12-03T00:47:16+00:00"
+    },
+    "53": {
+     "status": "uploaded",
+     "at": "2026-12-03T02:28:41+00:00"
+    },
+    "54": {
+     "status": "uploaded",
+     "at": "2026-12-03T06:04:52+00:00"
+    },
+    "55": {
+     "status": "uploaded",
+     "at": "2026-12-03T06:09:10+00:00"
+    },
+    "56": {
+     "status": "uploaded",
+     "at": "2026-12-03T15:54:44+00:00"
+    },
+    "57": {
+     "status": "uploaded",
+     "at": "2026-12-03T15:59:24+00:00"
+    },
+    "58": {
+     "status": "uploaded",
+     "at": "2026-12-04T05:06:06+00:00"
+    },
+    "59": {
+     "status": "uploaded",
+     "at": "2026-12-04T05:10:26+00:00"
+    },
+    "60": {
+     "status": "uploaded",
+     "at": "2026-12-05T02:24:11+00:00"
+    },
+    "61": {
+     "status": "uploaded",
+     "at": "2026-12-05T02:28:23+00:00"
+    },
+    "62": {
+     "status": "uploaded",
+     "at": "2026-12-05T05:57:44+00:00"
+    },
+    "63": {
+     "status": "uploaded",
+     "at": "2026-12-05T06:01:05+00:00"
+    },
+    "64": {
+     "status": "uploaded",
+     "at": "2026-12-05T06:04:14+00:00"
+    },
+    "65": {
+     "status": "uploaded",
+     "at": "2026-12-05T10:54:08+00:00"
+    },
+    "66": {
+     "status": "uploaded",
+     "at": "2026-12-05T10:58:03+00:00"
+    },
+    "67": {
+     "status": "uploaded",
+     "at": "2026-12-05T15:59:40+00:00"
+    },
+    "68": {
+     "status": "uploaded",
+     "at": "2026-12-05T16:03:57+00:00"
+    },
+    "69": {
+     "status": "uploaded",
+     "at": "2026-12-05T21:40:10+00:00"
+    },
+    "70": {
+     "status": "uploaded",
+     "at": "2026-12-05T21:44:12+00:00"
+    },
+    "71": {
+     "status": "failed",
+     "at": "2026-12-12T01:03:33+00:00",
+     "err": "download_failed"
+    },
+    "72": {
+     "status": "failed",
+     "at": "2026-12-12T01:04:10+00:00",
+     "err": "download_failed"
+    },
+    "73": {
+     "status": "failed",
+     "at": "2026-12-12T01:04:48+00:00",
+     "err": "download_failed"
+    },
+    "74": {
+     "status": "failed",
+     "at": "2026-12-12T01:05:25+00:00",
+     "err": "download_failed"
+    },
+    "75": {
+     "status": "failed",
+     "at": "2026-12-12T01:06:02+00:00",
+     "err": "download_failed"
+    },
+    "76": {
+     "status": "failed",
+     "at": "2026-12-12T01:06:39+00:00",
+     "err": "download_failed"
+    },
+    "77": {
+     "status": "failed",
+     "at": "2026-12-12T01:07:16+00:00",
+     "err": "download_failed"
+    }
+   },
+   "created_at": "2026-11-24T11:57:04+00:00",
+   "updated_at": "2026-12-19T15:20:26+00:00",
+   "download_fail_count": 1,
+   "last_download_fail_at": "2026-12-19T15:20:38.999466+00:00",
+   "upload_fail_count": 0,
+   "cooldown_reason": "3 download failures 2026-11-24 12:37 UTC; cooldown expired, manual audit reset"
+  },
+  "مسلسلات تركية مترجمة||المنظمة الموسم السادس": {
+   "status": "active",
+   "episodes": {
+    "3": {
+     "status": "failed",
+     "at": "2026-11-25T09:14:55+00:00",
+     "err": "timeout>900s"
+    }
+   },
+   "created_at": "2026-11-24T13:09:54+00:00",
+   "updated_at": "2026-11-25T09:14:55+00:00",
+   "download_fail_count": 2,
+   "last_download_fail_at": "2026-11-25T09:14:58.746147+00:00"
+  },
+  "مسلسلات تركية مدبلجة||مسلسل ورود وذنوب": {
+   "status": "active",
+   "episodes": {
+    "119": {
+     "status": "uploaded",
+     "at": "2026-11-25T17:32:52+00:00"
+    }
+   },
+   "created_at": "2026-11-25T17:32:32+00:00",
+   "updated_at": "2026-11-25T17:32:52+00:00"
+  },
+  "مسلسلات تركية مترجمة||مسلسل ما هو ذنب فاطمة جول": {
+   "status": "active",
+   "episodes": {
+    "8": {
+     "status": "uploaded",
+     "at": "2026-11-25T19:50:34+00:00"
+    },
+    "44": {
+     "status": "uploaded",
+     "at": "2026-11-25T20:13:42+00:00"
+    },
+    "75": {
+     "status": "downloaded",
+     "at": "2026-11-27T21:19:54+00:00"
+    },
+    "31": {
+     "status": "failed",
+     "at": "2026-11-27T21:26:54+00:00",
+     "err": "timeout>900s"
+    }
+   },
+   "created_at": "2026-11-25T19:40:10+00:00",
+   "updated_at": "2026-12-12T01:15:34+00:00",
+   "download_fail_count": 0,
+   "last_download_fail_at": "2026-11-27T21:26:56.710472+00:00",
+   "upload_fail_count": 0,
+   "cooldown_reset_at": "2026-12-12T01:15:34+00:00"
+  },
+  "مسلسلات تركية مدبلجة||مسلسل العبقري": {
+   "status": "active",
+   "episodes": {
+    "121": {
+     "status": "uploaded",
+     "at": "2026-12-20T09:46:47+00:00"
+    },
+    "122": {
+     "status": "uploaded",
+     "at": "2026-12-20T10:01:38+00:00"
+    },
+    "123": {
+     "status": "uploaded",
+     "at": "2026-12-20T10:06:47+00:00"
+    },
+    "124": {
+     "status": "uploaded",
+     "at": "2026-12-20T10:19:10+00:00"
+    },
+    "125": {
+     "status": "uploaded",
+     "at": "2026-12-20T10:23:44+00:00"
+    },
+    "126": {
+     "status": "uploaded",
+     "at": "2026-12-20T10:27:32+00:00"
+    },
+    "127": {
+     "status": "uploaded",
+     "at": "2026-12-20T10:39:40+00:00"
+    },
+    "128": {
+     "status": "uploaded",
+     "at": "2026-12-20T10:44:23+00:00"
+    },
+    "129": {
+     "status": "uploaded",
+     "at": "2026-12-20T10:48:52+00:00"
+    },
+    "130": {
+     "status": "uploaded",
+     "at": "2026-12-21T12:41:42+00:00"
+    },
+    "133": {
+     "status": "uploaded",
+     "at": "2026-12-21T12:46:29+00:00"
+    },
+    "134": {
+     "status": "uploaded",
+     "at": "2026-12-21T12:51:30+00:00"
+    },
+    "135": {
+     "status": "uploaded",
+     "at": "2026-12-21T13:00:59+00:00"
+    },
+    "136": {
+     "status": "uploaded",
+     "at": "2026-12-21T13:04:53+00:00"
+    },
+    "137": {
+     "status": "uploaded",
+     "at": "2026-12-21T13:08:41+00:00"
+    },
+    "138": {
+     "status": "exists",
+     "at": "2026-12-21T13:16:02+00:00"
+    },
+    "139": {
+     "status": "uploaded",
+     "at": "2026-12-21T13:19:48+00:00"
+    },
+    "140": {
+     "status": "uploaded",
+     "at": "2026-12-21T13:24:10+00:00"
+    },
+    "141": {
+     "status": "uploaded",
+     "at": "2026-12-21T13:29:42+00:00"
+    },
+    "142": {
+     "status": "uploaded",
+     "at": "2026-12-21T13:41:49+00:00"
+    },
+    "143": {
+     "status": "uploaded",
+     "at": "2026-12-21T13:47:04+00:00"
+    },
+    "144": {
+     "status": "uploaded",
+     "at": "2026-12-21T14:02:42+00:00"
+    },
+    "145": {
+     "status": "uploaded",
+     "at": "2026-12-21T14:07:01+00:00"
+    },
+    "146": {
+     "status": "uploaded",
+     "at": "2026-12-21T14:11:53+00:00"
+    },
+    "147": {
+     "status": "uploaded",
+     "at": "2026-12-21T14:18:22+00:00"
+    },
+    "148": {
+     "status": "uploaded",
+     "at": "2026-12-21T14:23:13+00:00"
+    },
+    "149": {
+     "status": "uploaded",
+     "at": "2026-12-21T14:28:41+00:00"
+    },
+    "150": {
+     "status": "uploaded",
+     "at": "2026-12-21T14:38:46+00:00"
+    },
+    "151": {
+     "status": "uploaded",
+     "at": "2026-12-21T14:43:35+00:00"
+    },
+    "152": {
+     "status": "uploaded",
+     "at": "2026-12-21T14:47:58+00:00"
+    },
+    "153": {
+     "status": "uploaded",
+     "at": "2026-12-21T14:54:46+00:00"
+    },
+    "154": {
+     "status": "uploaded",
+     "at": "2026-12-21T14:59:34+00:00"
+    },
+    "155": {
+     "status": "uploaded",
+     "at": "2026-12-21T15:04:12+00:00"
+    }
+   },
+   "created_at": "2026-12-20T09:46:38+00:00",
+   "updated_at": "2026-12-21T15:04:12+00:00",
+   "download_fail_count": 0,
+   "upload_fail_count": 0
+  },
+  "مسلسلات تركية مدبلجة||الوصال": {
+   "status": "active",
+   "episodes": {
+    "1": {
+     "status": "uploaded",
+     "at": "2026-12-23T15:45:06+00:00"
+    }
+   },
+   "created_at": "2026-12-21T15:10:48+00:00",
+   "updated_at": "2026-12-25T06:19:19+00:00",
+   "download_fail_count": 0,
+   "upload_fail_count": 0
+  }
+ },
+ "batch_size": 2,
+ "paused_manual": false,
+ "updated_at": "2026-12-25T06:19:19+00:00"
 }
