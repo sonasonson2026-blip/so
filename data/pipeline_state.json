@@ -1212,10 +1212,14 @@
         "29": {
           "status": "uploaded",
           "at": "2026-12-25T07:04:25+00:00"
+        },
+        "30": {
+          "status": "uploaded",
+          "at": "2026-12-25T07:05:48+00:00"
         }
       },
       "created_at": "2026-12-21T15:10:48+00:00",
-      "updated_at": "2026-12-25T07:04:25+00:00",
+      "updated_at": "2026-12-25T07:05:48+00:00",
       "download_fail_count": 0,
       "upload_fail_count": 0,
       "last_download_fail_at": "2026-12-25T06:38:00.521108+00:00"
@@ -1223,5 +1227,5 @@
   },
   "batch_size": 2,
   "paused_manual": false,
-  "updated_at": "2026-12-25T07:04:34+00:00"
+  "updated_at": "2026-12-25T07:05:48+00:00"
 }
