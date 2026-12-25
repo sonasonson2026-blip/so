@@ -1,7 +1,7 @@
 {
   "_note": "سجل تصنيفات شوف المرجعي: يُطبَّق بقوة عند كل مزامنة، ويمنع إضافة أي عمل جديد قبل تسجيل تصنيفه هنا.",
   "version": 1,
-  "updated_at": "2026-12-25T20:25:20Z",
+  "updated_at": "2026-12-25T21:12:38+00:00",
   "categories": [
     "مسلسلات عربية",
     "مسلسلات تركية مدبلجة",
@@ -755,7 +755,50 @@
     "خفقان": "الخفقان",
     "ورود وذنوب الموسم 2": "ورود وذنوب"
   },
-  "known_new_works": {},
+  "known_new_works": {
+    "لعبه الحياه": {
+      "name": "لعبة الحياة",
+      "category": "مسلسلات تركية مدبلجة",
+      "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/tr-luebat-alhayah-yam.jpg",
+      "is_movie": false,
+      "source": "yam-dubbed"
+    },
+    "اسطنبول راسا علي عقب": {
+      "name": "اسطنبول راسا على عقب",
+      "category": "مسلسلات تركية مدبلجة",
+      "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/tr-istanbul-rasa-ala-aqab-yam.jpg",
+      "is_movie": false,
+      "source": "yam-dubbed"
+    },
+    "محكوم": {
+      "name": "محكوم",
+      "category": "مسلسلات تركية مدبلجة",
+      "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/tr-mahkum-yam.jpg",
+      "is_movie": false,
+      "source": "yam-dubbed"
+    },
+    "الصيف الاخير": {
+      "name": "الصيف الأخير",
+      "category": "مسلسلات تركية مدبلجة",
+      "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/tr-alsayf-alakhir-yam.jpg",
+      "is_movie": false,
+      "source": "yam-dubbed"
+    },
+    "امراه الموسم الثالث": {
+      "name": "امرأة الموسم الثالث",
+      "category": "مسلسلات تركية مدبلجة",
+      "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/tr-amraa-mawsam-3-yam.jpg",
+      "is_movie": false,
+      "source": "yam-dubbed"
+    },
+    "حب للايجار الموسم الثاني": {
+      "name": "حب للايجار الموسم الثاني",
+      "category": "مسلسلات تركية مدبلجة",
+      "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/tr-hub-lilijar-mawsam-2-yam.jpg",
+      "is_movie": false,
+      "source": "yam-dubbed"
+    }
+  },
   "blocked_patterns": [
     "مترجم",
     "ترجمة",
