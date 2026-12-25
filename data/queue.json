@@ -2,22 +2,6 @@
   "items": [
     {
       "name": "لعبة الحياة",
-      "num": 2,
-      "url": "https://u.3seq.com/video/modablaj-hayat-bugun-episode-02-yn3y/",
-      "urls": [
-        "https://u.3seq.com/video/modablaj-hayat-bugun-episode-02-yn3y/"
-      ],
-      "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/tr-luebat-alhayah-yam.jpg",
-      "category": "مسلسلات تركية مدبلجة",
-      "source": "u3seq-dubbed",
-      "status": "downloading",
-      "added_at": "2026-12-25T21:12:38+00:00",
-      "num_verified": true,
-      "requeued_from": "https://yam.ahwaktv.net/watch.php?vid=bd9e39a6c",
-      "requeued_at": "2026-12-25T21:16:02.468138+00:00"
-    },
-    {
-      "name": "لعبة الحياة",
       "num": 3,
       "url": "https://u.3seq.com/video/modablaj-hayat-bugun-episode-03-xlcb/",
       "urls": [
@@ -519,5 +503,5 @@
       "requeued_at": "2026-12-25T21:16:14.519746+00:00"
     }
   ],
-  "updated_at": "2026-12-25T21:17:55.948034+00:00"
+  "updated_at": "2026-12-25T21:18:14.217572+00:00"
 }
