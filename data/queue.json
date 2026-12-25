@@ -2,20 +2,6 @@
   "items": [
     {
       "name": "الصيف الأخير",
-      "num": 4,
-      "url": "https://yam.ahwaktv.net/watch.php?vid=ddd8ad6e1",
-      "urls": [
-        "https://yam.ahwaktv.net/watch.php?vid=ddd8ad6e1"
-      ],
-      "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/tr-alsayf-alakhir-yam.jpg",
-      "category": "مسلسلات تركية مدبلجة",
-      "source": "yam-dubbed",
-      "status": "downloading",
-      "added_at": "2026-12-25T21:12:38+00:00",
-      "num_verified": true
-    },
-    {
-      "name": "الصيف الأخير",
       "num": 5,
       "url": "https://yam.ahwaktv.net/watch.php?vid=7def87a16",
       "urls": [
@@ -205,5 +191,5 @@
       "requeued_at": "2026-12-25T21:16:14.519746+00:00"
     }
   ],
-  "updated_at": "2026-12-25T21:59:34.091221+00:00"
+  "updated_at": "2026-12-25T21:59:53.798366+00:00"
 }
