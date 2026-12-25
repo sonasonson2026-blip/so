@@ -2,22 +2,6 @@
   "items": [
     {
       "name": "اسطنبول راسا على عقب",
-      "num": 1,
-      "url": "https://u.3seq.com/video/modablaj-alti-ustu-istanbul-episode-01/",
-      "urls": [
-        "https://u.3seq.com/video/modablaj-alti-ustu-istanbul-episode-01/"
-      ],
-      "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/tr-istanbul-rasa-ala-aqab-yam.jpg",
-      "category": "مسلسلات تركية مدبلجة",
-      "source": "u3seq-dubbed",
-      "status": "pending",
-      "added_at": "2026-12-25T21:12:38+00:00",
-      "num_verified": true,
-      "requeued_from": "https://yam.ahwaktv.net/watch.php?vid=807aa3811",
-      "requeued_at": "2026-12-25T21:16:04.952571+00:00"
-    },
-    {
-      "name": "اسطنبول راسا على عقب",
       "num": 2,
       "url": "https://u.3seq.com/video/modablaj-alti-ustu-istanbul-episode-02/",
       "urls": [
@@ -26,7 +10,7 @@
       "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/tr-istanbul-rasa-ala-aqab-yam.jpg",
       "category": "مسلسلات تركية مدبلجة",
       "source": "u3seq-dubbed",
-      "status": "pending",
+      "status": "downloading",
       "added_at": "2026-12-25T21:12:38+00:00",
       "num_verified": true,
       "requeued_from": "https://yam.ahwaktv.net/watch.php?vid=970145475",
@@ -439,5 +423,5 @@
       "requeued_at": "2026-12-25T21:16:14.519746+00:00"
     }
   ],
-  "updated_at": "2026-12-25T21:22:14.021172+00:00"
+  "updated_at": "2026-12-25T21:28:52.026378+00:00"
 }

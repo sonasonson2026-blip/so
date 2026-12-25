@@ -1068,6 +1068,38 @@
         }
       }
     },
+    "s11-s1001604.97bf1.com": {
+      "download": [
+        "curl_segments"
+      ],
+      "impersonation": "safari17_0",
+      "kind": "m3u8",
+      "last_ok": "2026-12-25T21:25:13Z",
+      "stats": {
+        "curl_segments": {
+          "avg_sec": 148.25,
+          "fail": 0,
+          "last_ok": "2026-12-25T21:25:13Z",
+          "ok": 1
+        }
+      }
+    },
+    "s12-s501740.s1q2105.com": {
+      "download": [
+        "curl_segments"
+      ],
+      "impersonation": "safari17_0",
+      "kind": "m3u8",
+      "last_ok": "2026-12-25T21:23:37Z",
+      "stats": {
+        "curl_segments": {
+          "avg_sec": 53.72,
+          "fail": 0,
+          "last_ok": "2026-12-25T21:23:37Z",
+          "ok": 1
+        }
+      }
+    },
     "s12u2yvcvdfgtrgtngyjyzswa.1vid.online": {
       "download": [
         "curl_segments",
@@ -2187,7 +2219,7 @@
         "html_m3u8",
         "vidsp_player"
       ],
-      "extract_updated": "2026-12-25T21:20:33Z",
+      "extract_updated": "2026-12-25T21:22:21Z",
       "impersonation": "safari17_0",
       "kind": "m3u8",
       "last_ok": "2026-12-25T21:20:52Z",
@@ -2315,12 +2347,12 @@
       "extract": [
         "api_stream"
       ],
-      "extract_updated": "2026-12-25T04:51:20Z",
+      "extract_updated": "2026-12-25T21:22:36Z",
       "impersonation": "safari17_0",
-      "last_ok": "2026-12-25T04:52:32Z",
+      "last_ok": "2026-12-25T21:25:13Z",
       "result": {
         "fail": 0,
-        "ok": 17
+        "ok": 19
       }
     },
     "vidhideplus.com": {
@@ -3239,6 +3271,6 @@
       }
     }
   },
-  "updated": "2026-12-25T21:20:52Z",
+  "updated": "2026-12-25T21:25:13Z",
   "version": 1
 }
