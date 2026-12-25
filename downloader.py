@@ -1060,12 +1060,16 @@ def _ytdlp_simple(url, out_path, referer, cookies=""):
         _ck = (getattr(config, "YT_COOKIES_FILE", "") or "").strip()
         if _ck and os.path.exists(_ck):
             base += ["--cookies", _ck]
-        # دقة منخفضة (≤240p) + mp4/m4a لتقليل الحجم
+        # دقة منخفضة (≤240p) لتقليل استهلاك بيانات المشاهد. ★ تفضيل
+        #   H.264 (avc1) + صوت AAC منخفض بتريت: ملف متوافق نهائيًا، وحجمه
+        #   (~40MB لـ45د) يمرّ عبر "النسخ السريع" دون إعادة ترميز، ويتفادى
+        #   فحص الرافع الذي كان يعيد ترميز AV1 إلى H.264.
         _h = int(getattr(config, "YT_MAX_HEIGHT", 240) or 240)
         base += [
-            "-f", (f"bv*[height<={_h}][ext=mp4]+ba[ext=m4a]/"
-                   f"bv*[height<={_h}]+ba/b[height<={_h}][ext=mp4]/"
-                   f"b[height<={_h}]/bv*[height<=480]+ba/b"),
+            "-f", (f"bv*[vcodec^=avc1][height<={_h}]+ba[ext=m4a][abr<=64]/"
+                   f"bv*[vcodec^=avc1][height<={_h}]+ba[ext=m4a]/"
+                   f"bv*[height<={_h}]+ba/"
+                   f"b[height<={_h}][ext=mp4]/b[height<={_h}]/b"),
             "--merge-output-format", "mp4",
         ]
         variants = [
