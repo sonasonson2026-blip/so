@@ -1074,13 +1074,13 @@
       ],
       "impersonation": "safari17_0",
       "kind": "m3u8",
-      "last_ok": "2026-12-25T21:25:13Z",
+      "last_ok": "2026-12-25T21:32:18Z",
       "stats": {
         "curl_segments": {
-          "avg_sec": 148.25,
+          "avg_sec": 147.61,
           "fail": 0,
-          "last_ok": "2026-12-25T21:25:13Z",
-          "ok": 1
+          "last_ok": "2026-12-25T21:32:18Z",
+          "ok": 2
         }
       }
     },
@@ -1090,13 +1090,13 @@
       ],
       "impersonation": "safari17_0",
       "kind": "m3u8",
-      "last_ok": "2026-12-25T21:23:37Z",
+      "last_ok": "2026-12-25T21:30:39Z",
       "stats": {
         "curl_segments": {
-          "avg_sec": 53.72,
+          "avg_sec": 51.52,
           "fail": 0,
-          "last_ok": "2026-12-25T21:23:37Z",
-          "ok": 1
+          "last_ok": "2026-12-25T21:30:39Z",
+          "ok": 2
         }
       }
     },
@@ -2219,7 +2219,7 @@
         "html_m3u8",
         "vidsp_player"
       ],
-      "extract_updated": "2026-12-25T21:22:21Z",
+      "extract_updated": "2026-12-25T21:29:28Z",
       "impersonation": "safari17_0",
       "kind": "m3u8",
       "last_ok": "2026-12-25T21:20:52Z",
@@ -2347,12 +2347,12 @@
       "extract": [
         "api_stream"
       ],
-      "extract_updated": "2026-12-25T21:22:36Z",
+      "extract_updated": "2026-12-25T21:29:43Z",
       "impersonation": "safari17_0",
-      "last_ok": "2026-12-25T21:25:13Z",
+      "last_ok": "2026-12-25T21:32:18Z",
       "result": {
         "fail": 0,
-        "ok": 19
+        "ok": 21
       }
     },
     "vidhideplus.com": {
@@ -3271,6 +3271,6 @@
       }
     }
   },
-  "updated": "2026-12-25T21:25:13Z",
+  "updated": "2026-12-25T21:32:18Z",
   "version": 1
 }

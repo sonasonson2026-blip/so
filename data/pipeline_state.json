@@ -1268,15 +1268,23 @@
         "2": {
           "status": "uploaded",
           "at": "2026-12-25T21:29:08+00:00"
+        },
+        "4": {
+          "status": "downloaded",
+          "at": "2026-12-25T21:33:15+00:00"
+        },
+        "3": {
+          "status": "uploaded",
+          "at": "2026-12-25T21:35:55+00:00"
         }
       },
       "created_at": "2026-12-25T21:26:02+00:00",
-      "updated_at": "2026-12-25T21:29:08+00:00",
+      "updated_at": "2026-12-25T21:35:55+00:00",
       "download_fail_count": 0,
       "upload_fail_count": 0
     }
   },
   "batch_size": 2,
   "paused_manual": false,
-  "updated_at": "2026-12-25T21:29:20+00:00"
+  "updated_at": "2026-12-25T21:35:55+00:00"
 }
