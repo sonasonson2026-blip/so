@@ -14,23 +14,7 @@
       "added_at": "2026-12-24T19:22:55+00:00",
       "num_verified": true,
       "error": "download_failed",
-      "last_try": "2026-12-25T06:59:26.155797+00:00"
-    },
-    {
-      "name": "الوصال",
-      "num": 26,
-      "url": "https://www.youtube.com/watch?v=ATOgE5s9tws",
-      "urls": [
-        "https://www.youtube.com/watch?v=ATOgE5s9tws"
-      ],
-      "poster": "",
-      "category": "مسلسلات تركية مدبلجة",
-      "source": "youtube-tabii",
-      "status": "failed",
-      "added_at": "2026-12-24T19:22:55+00:00",
-      "num_verified": true,
-      "error": "download_failed",
-      "last_try": "2026-12-25T06:24:13.033386+00:00"
+      "last_try": "2026-12-25T07:01:00.605513+00:00"
     },
     {
       "name": "الوصال",
@@ -42,7 +26,7 @@
       "poster": "",
       "category": "مسلسلات تركية مدبلجة",
       "source": "youtube-tabii",
-      "status": "failed",
+      "status": "downloading",
       "added_at": "2026-12-24T19:22:55+00:00",
       "num_verified": true,
       "error": "download_failed",
@@ -97,5 +81,5 @@
       "last_try": "2026-12-25T06:24:13.033395+00:00"
     }
   ],
-  "updated_at": "2026-12-25T06:59:26.155834+00:00"
+  "updated_at": "2026-12-25T07:01:00.605546+00:00"
 }
