@@ -3138,7 +3138,21 @@
       }
     },
     "www.youtube.com": {
-      "impersonation": "safari17_0"
+      "download": [],
+      "impersonation": "safari17_0",
+      "kind": "ytdlp",
+      "last_ok": "",
+      "result": {
+        "fail": 2,
+        "ok": 0
+      },
+      "stats": {
+        "ytdlp": {
+          "avg_sec": 0.0,
+          "fail": 2,
+          "ok": 0
+        }
+      }
     },
     "wy4rm8quoyny3xa0gwy4rm8quoyny3xa0gwy4rm8quoyny3xa0gwy4rm8qu.okprimeone.site": {
       "download": [
@@ -3222,6 +3236,6 @@
       }
     }
   },
-  "updated": "2026-12-25T04:52:32Z",
+  "updated": "2026-12-25T06:22:51Z",
   "version": 1
 }
