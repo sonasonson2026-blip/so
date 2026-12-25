@@ -1,5 +1,5 @@
 {
-  "category_cursor": 1,
+  "category_cursor": 0,
   "category_order": [
     "مسلسلات تركية مدبلجة",
     "مسلسلات عربية",
@@ -8,7 +8,11 @@
     "مسلسلات كورية مدبلجة",
     "مسلسلات هندية مدبلجة"
   ],
-  "active_work": null,
+  "active_work": {
+    "name": "امرأة الموسم الثالث",
+    "category": "مسلسلات تركية مدبلجة",
+    "key": "مسلسلات تركية مدبلجة||امرأة الموسم الثالث"
+  },
   "work_status": {
     "مسلسلات تركية مدبلجة||مسلسل فاطمة الموسم الاول": {
       "status": "active",
@@ -1355,9 +1359,25 @@
       "download_fail_count": 0,
       "upload_fail_count": 0,
       "completed_at": "2026-12-25T22:02:05.128525+00:00"
+    },
+    "مسلسلات تركية مدبلجة||امرأة الموسم الثالث": {
+      "status": "active",
+      "episodes": {
+        "1": {
+          "status": "uploaded",
+          "at": "2026-12-25T22:03:24+00:00"
+        },
+        "2": {
+          "status": "downloaded",
+          "at": "2026-12-25T22:03:15+00:00"
+        }
+      },
+      "created_at": "2026-12-25T22:02:49+00:00",
+      "updated_at": "2026-12-25T22:03:24+00:00",
+      "download_fail_count": 0
     }
   },
   "batch_size": 2,
   "paused_manual": false,
-  "updated_at": "2026-12-25T22:02:05+00:00"
+  "updated_at": "2026-12-25T22:03:24+00:00"
 }
