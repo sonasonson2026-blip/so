@@ -1,4 +1,4 @@
-# steplog dlup — pid 3893
+# steplog dlup — pid 3811
 📝 السجل: data/dlup.log
 ⚠️ فشل تطبيق قائمة المنع: ModuleNotFoundError No module named 'fix_numbering'
 ✅ إعادة توجيه للمدبلج: 0 حلقة
@@ -27,355 +27,35 @@
 
 📦 دفعة: حلقات [2, 3] (متبقٍ بعد الدفعة 27)
    ⬇️  تنزيل الدفعة (2)...
-    ↳ تحميل ep002...
-   🎯 المصدر: u3seq
-   🔎 1 مرشّح (يُجرَّب تكيّفياً)
     ↳ تحميل ep003...
+   🎯 المصدر: u3seq
+   🔎 1 مرشّح (يُجرَّب تكيّفياً)
+    ↳ تحميل ep002...
    ▶️  [1/1] www.youtube.com · ytdlp/ytdlp
       [yt-dlp]
    🎯 المصدر: u3seq
    🔎 1 مرشّح (يُجرَّب تكيّفياً)
    ▶️  [1/1] www.youtube.com · ytdlp/ytdlp
       [yt-dlp]
-      ⚠️ yt-dlp: ntication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
-      ⚠️ yt-dlp: ntication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
-   ❌ فشلت كل المرشّحات (1)
-    ⚠️ فشل
-   ⚠️ حلقة 3: فشل تنزيل — تخطٍّ
-   ❌ فشلت كل المرشّحات (1)
-    ⚠️ فشل
-   ⚠️ حلقة 2: فشل تنزيل — تخطٍّ
-   ⚠️  فشل التحميل 2 مرات — سنكمل بقية حلقات العمل.
-   ⚠️ لم ينجح تنزيل أي عنصر في هذه الدفعة — استبعاد الفاشل والمتابعة للحلقات التالية.
-   🚀 تم دفع الموقع إلى GitHub
-
-📦 دفعة: حلقات [4, 5] (متبقٍ بعد الدفعة 25)
-   ⬇️  تنزيل الدفعة (2)...
-    ↳ تحميل ep004...
-   🎯 المصدر: u3seq
-   🔎 1 مرشّح (يُجرَّب تكيّفياً)
-   ▶️  [1/1] www.youtube.com · ytdlp/ytdlp
-      [yt-dlp]    ↳ تحميل ep005...
-
-   🎯 المصدر: u3seq
-   🔎 1 مرشّح (يُجرَّب تكيّفياً)
-   ▶️  [1/1] www.youtube.com · ytdlp/ytdlp
-      [yt-dlp]
-      ⚠️ yt-dlp: ntication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
-      ⚠️ yt-dlp: ntication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
-   ❌ فشلت كل المرشّحات (1)
-    ⚠️ فشل
-   ⚠️ حلقة 5: فشل تنزيل — تخطٍّ
-   ❌ فشلت كل المرشّحات (1)
-    ⚠️ فشل
-   ⚠️ حلقة 4: فشل تنزيل — تخطٍّ
-   ⚠️  فشل التحميل 4 مرات — سنكمل بقية حلقات العمل.
-   ⚠️ لم ينجح تنزيل أي عنصر في هذه الدفعة — استبعاد الفاشل والمتابعة للحلقات التالية.
-   🚀 تم دفع الموقع إلى GitHub
-
-📦 دفعة: حلقات [6, 7] (متبقٍ بعد الدفعة 23)
-   ⬇️  تنزيل الدفعة (2)...
-    ↳ تحميل ep007...    ↳ تحميل ep006...
-
-   🎯 المصدر: u3seq
-   🔎 1 مرشّح (يُجرَّب تكيّفياً)
-   🎯 المصدر: u3seq
-   🔎 1 مرشّح (يُجرَّب تكيّفياً)
-   ▶️  [1/1] www.youtube.com · ytdlp/ytdlp
-      [yt-dlp]
-   ▶️  [1/1] www.youtube.com · ytdlp/ytdlp
-      [yt-dlp]
-      ⚠️ yt-dlp: ntication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
-      ⚠️ yt-dlp: ntication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
-   ❌ فشلت كل المرشّحات (1)
-    ⚠️ فشل
-   ⚠️ حلقة 7: فشل تنزيل — تخطٍّ
-   ❌ فشلت كل المرشّحات (1)
-    ⚠️ فشل
-   ⚠️ حلقة 6: فشل تنزيل — تخطٍّ
-   ⚠️  فشل التحميل 6 مرات — سنكمل بقية حلقات العمل.
-   ⚠️ لم ينجح تنزيل أي عنصر في هذه الدفعة — استبعاد الفاشل والمتابعة للحلقات التالية.
-   🚀 تم دفع الموقع إلى GitHub
-
-📦 دفعة: حلقات [8, 9] (متبقٍ بعد الدفعة 21)
-   ⬇️  تنزيل الدفعة (2)...
-    ↳ تحميل ep008...
-    ↳ تحميل ep009...
-   🎯 المصدر: u3seq
-   🎯 المصدر: u3seq
-   🔎 1 مرشّح (يُجرَّب تكيّفياً)
-   🔎 1 مرشّح (يُجرَّب تكيّفياً)
-   ▶️  [1/1] www.youtube.com · ytdlp/ytdlp
-      [yt-dlp]
-   ▶️  [1/1] www.youtube.com · ytdlp/ytdlp
-      [yt-dlp]
-      ⚠️ yt-dlp: ntication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
-      ⚠️ yt-dlp: ntication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
-   ❌ فشلت كل المرشّحات (1)
-    ⚠️ فشل
-   ⚠️ حلقة 8: فشل تنزيل — تخطٍّ
-   ❌ فشلت كل المرشّحات (1)
-    ⚠️ فشل
-   ⚠️ حلقة 9: فشل تنزيل — تخطٍّ
-   ⚠️  فشل التحميل 8 مرات — سنكمل بقية حلقات العمل.
-   ⚠️ لم ينجح تنزيل أي عنصر في هذه الدفعة — استبعاد الفاشل والمتابعة للحلقات التالية.
-   🚀 تم دفع الموقع إلى GitHub
-
-📦 دفعة: حلقات [10, 11] (متبقٍ بعد الدفعة 19)
-   ⬇️  تنزيل الدفعة (2)...
-    ↳ تحميل ep011...
-   🎯 المصدر: u3seq
-    ↳ تحميل ep010...
-   🔎 1 مرشّح (يُجرَّب تكيّفياً)
-   🎯 المصدر: u3seq
-   🔎 1 مرشّح (يُجرَّب تكيّفياً)
-   ▶️  [1/1] www.youtube.com · ytdlp/ytdlp
-   ▶️  [1/1] www.youtube.com · ytdlp/ytdlp
-      [yt-dlp]
-      [yt-dlp]
-      ⚠️ yt-dlp: ntication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
-      ⚠️ yt-dlp: ntication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
-   ❌ فشلت كل المرشّحات (1)
-    ⚠️ فشل
-   ⚠️ حلقة 11: فشل تنزيل — تخطٍّ
-   ❌ فشلت كل المرشّحات (1)
-    ⚠️ فشل
-   ⚠️ حلقة 10: فشل تنزيل — تخطٍّ
-   ⚠️  فشل التحميل 10 مرات — سنكمل بقية حلقات العمل.
-   ⚠️ لم ينجح تنزيل أي عنصر في هذه الدفعة — استبعاد الفاشل والمتابعة للحلقات التالية.
-   🚀 تم دفع الموقع إلى GitHub
-
-📦 دفعة: حلقات [12, 13] (متبقٍ بعد الدفعة 17)
-   ⬇️  تنزيل الدفعة (2)...
-    ↳ تحميل ep012...
-    ↳ تحميل ep013...
-   🎯 المصدر: u3seq
-   🎯 المصدر: u3seq
-   🔎 1 مرشّح (يُجرَّب تكيّفياً)
-   🔎 1 مرشّح (يُجرَّب تكيّفياً)
-   ▶️  [1/1] www.youtube.com · ytdlp/ytdlp
-   ▶️  [1/1] www.youtube.com · ytdlp/ytdlp
-      [yt-dlp]
-      [yt-dlp]
-      ⚠️ yt-dlp: ntication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
-      ⚠️ yt-dlp: ntication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
-   ❌ فشلت كل المرشّحات (1)
-    ⚠️ فشل
-   ⚠️ حلقة 12: فشل تنزيل — تخطٍّ
-   ❌ فشلت كل المرشّحات (1)
-    ⚠️ فشل
-   ⚠️ حلقة 13: فشل تنزيل — تخطٍّ
-   ⚠️  فشل التحميل 12 مرات — سنكمل بقية حلقات العمل.
-   ⚠️ لم ينجح تنزيل أي عنصر في هذه الدفعة — استبعاد الفاشل والمتابعة للحلقات التالية.
-   🚀 تم دفع الموقع إلى GitHub
-
-📦 دفعة: حلقات [14, 15] (متبقٍ بعد الدفعة 15)
-   ⬇️  تنزيل الدفعة (2)...
-    ↳ تحميل ep014...
-    ↳ تحميل ep015...
-   🎯 المصدر: u3seq
-   🎯 المصدر: u3seq
-   🔎 1 مرشّح (يُجرَّب تكيّفياً)
-   🔎 1 مرشّح (يُجرَّب تكيّفياً)
-   ▶️  [1/1] www.youtube.com · ytdlp/ytdlp
-   ▶️  [1/1] www.youtube.com · ytdlp/ytdlp
-      [yt-dlp]      [yt-dlp]
-
-      ⚠️ yt-dlp: ntication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
-      ⚠️ yt-dlp: ntication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
-   ❌ فشلت كل المرشّحات (1)
-    ⚠️ فشل
-   ⚠️ حلقة 15: فشل تنزيل — تخطٍّ
-   ❌ فشلت كل المرشّحات (1)
-    ⚠️ فشل
-   ⚠️ حلقة 14: فشل تنزيل — تخطٍّ
-   ⚠️  فشل التحميل 14 مرات — سنكمل بقية حلقات العمل.
-   ⚠️ لم ينجح تنزيل أي عنصر في هذه الدفعة — استبعاد الفاشل والمتابعة للحلقات التالية.
-   🚀 تم دفع الموقع إلى GitHub
-
-📦 دفعة: حلقات [16, 17] (متبقٍ بعد الدفعة 13)
-   ⬇️  تنزيل الدفعة (2)...
-    ↳ تحميل ep016...
-   🎯 المصدر: u3seq
-    ↳ تحميل ep017...
-   🔎 1 مرشّح (يُجرَّب تكيّفياً)
-   🎯 المصدر: u3seq
-   ▶️  [1/1] www.youtube.com · ytdlp/ytdlp
-   🔎 1 مرشّح (يُجرَّب تكيّفياً)
-   ▶️  [1/1] www.youtube.com · ytdlp/ytdlp
-      [yt-dlp]
-      [yt-dlp]
-      ⚠️ yt-dlp: ntication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
-      ⚠️ yt-dlp: ntication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
-   ❌ فشلت كل المرشّحات (1)
-    ⚠️ فشل
-   ⚠️ حلقة 16: فشل تنزيل — تخطٍّ
-   ❌ فشلت كل المرشّحات (1)
-    ⚠️ فشل
-   ⚠️ حلقة 17: فشل تنزيل — تخطٍّ
-   ⚠️  فشل التحميل 16 مرات — سنكمل بقية حلقات العمل.
-   ⚠️ لم ينجح تنزيل أي عنصر في هذه الدفعة — استبعاد الفاشل والمتابعة للحلقات التالية.
-   🚀 تم دفع الموقع إلى GitHub
-
-📦 دفعة: حلقات [18, 19] (متبقٍ بعد الدفعة 11)
-   ⬇️  تنزيل الدفعة (2)...
-    ↳ تحميل ep019...
-    ↳ تحميل ep018...
-   🎯 المصدر: u3seq   🎯 المصدر: u3seq
-
-   🔎 1 مرشّح (يُجرَّب تكيّفياً)
-   🔎 1 مرشّح (يُجرَّب تكيّفياً)
-   ▶️  [1/1] www.youtube.com · ytdlp/ytdlp
-   ▶️  [1/1] www.youtube.com · ytdlp/ytdlp
-      [yt-dlp]
-      [yt-dlp]
-      ⚠️ yt-dlp: ntication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
-      ⚠️ yt-dlp: ntication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
-   ❌ فشلت كل المرشّحات (1)
-    ⚠️ فشل
-   ⚠️ حلقة 18: فشل تنزيل — تخطٍّ
-   ❌ فشلت كل المرشّحات (1)
-    ⚠️ فشل
-   ⚠️ حلقة 19: فشل تنزيل — تخطٍّ
-   ⚠️  فشل التحميل 18 مرات — سنكمل بقية حلقات العمل.
-   ⚠️ لم ينجح تنزيل أي عنصر في هذه الدفعة — استبعاد الفاشل والمتابعة للحلقات التالية.
-   🚀 تم دفع الموقع إلى GitHub
-
-📦 دفعة: حلقات [20, 21] (متبقٍ بعد الدفعة 9)
-   ⬇️  تنزيل الدفعة (2)...
-    ↳ تحميل ep021...
-    ↳ تحميل ep020...   🎯 المصدر: u3seq
-
-   🔎 1 مرشّح (يُجرَّب تكيّفياً)   🎯 المصدر: u3seq
-
-   🔎 1 مرشّح (يُجرَّب تكيّفياً)
-   ▶️  [1/1] www.youtube.com · ytdlp/ytdlp
-   ▶️  [1/1] www.youtube.com · ytdlp/ytdlp
-      [yt-dlp]
-      [yt-dlp]
-      ⚠️ yt-dlp: ntication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
-      ⚠️ yt-dlp: ntication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
-   ❌ فشلت كل المرشّحات (1)
-    ⚠️ فشل
-   ⚠️ حلقة 20: فشل تنزيل — تخطٍّ
-   ❌ فشلت كل المرشّحات (1)
-    ⚠️ فشل
-   ⚠️ حلقة 21: فشل تنزيل — تخطٍّ
-   ⚠️  فشل التحميل 20 مرات — سنكمل بقية حلقات العمل.
-   ⚠️ لم ينجح تنزيل أي عنصر في هذه الدفعة — استبعاد الفاشل والمتابعة للحلقات التالية.
-   🚀 تم دفع الموقع إلى GitHub
-
-📦 دفعة: حلقات [22, 23] (متبقٍ بعد الدفعة 7)
-   ⬇️  تنزيل الدفعة (2)...
-    ↳ تحميل ep022...
-    ↳ تحميل ep023...   🎯 المصدر: u3seq
-
-   🔎 1 مرشّح (يُجرَّب تكيّفياً)   🎯 المصدر: u3seq
-
-   🔎 1 مرشّح (يُجرَّب تكيّفياً)   ▶️  [1/1] www.youtube.com · ytdlp/ytdlp
-
-      [yt-dlp]
-   ▶️  [1/1] www.youtube.com · ytdlp/ytdlp
-      [yt-dlp]
-      ⚠️ yt-dlp: ntication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
-      ⚠️ yt-dlp: ntication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
-   ❌ فشلت كل المرشّحات (1)
-    ⚠️ فشل
-   ⚠️ حلقة 22: فشل تنزيل — تخطٍّ
-   ❌ فشلت كل المرشّحات (1)
-    ⚠️ فشل
-   ⚠️ حلقة 23: فشل تنزيل — تخطٍّ
-   ⚠️  فشل التحميل 22 مرات — سنكمل بقية حلقات العمل.
-   ⚠️ لم ينجح تنزيل أي عنصر في هذه الدفعة — استبعاد الفاشل والمتابعة للحلقات التالية.
-   🚀 تم دفع الموقع إلى GitHub
-
-📦 دفعة: حلقات [24, 25] (متبقٍ بعد الدفعة 5)
-   ⬇️  تنزيل الدفعة (2)...
-    ↳ تحميل ep024...
-    ↳ تحميل ep025...
-   🎯 المصدر: u3seq
-   🎯 المصدر: u3seq
-   🔎 1 مرشّح (يُجرَّب تكيّفياً)
-   🔎 1 مرشّح (يُجرَّب تكيّفياً)
-   ▶️  [1/1] www.youtube.com · ytdlp/ytdlp
-   ▶️  [1/1] www.youtube.com · ytdlp/ytdlp
-      [yt-dlp]
-      [yt-dlp]
-      ⚠️ yt-dlp: ntication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
-      ⚠️ yt-dlp: ntication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
-   ❌ فشلت كل المرشّحات (1)
-    ⚠️ فشل
-   ⚠️ حلقة 24: فشل تنزيل — تخطٍّ
-   ❌ فشلت كل المرشّحات (1)
-    ⚠️ فشل
-   ⚠️ حلقة 25: فشل تنزيل — تخطٍّ
-   ⚠️  فشل التحميل 24 مرات — سنكمل بقية حلقات العمل.
-   ⚠️ لم ينجح تنزيل أي عنصر في هذه الدفعة — استبعاد الفاشل والمتابعة للحلقات التالية.
-   🚀 تم دفع الموقع إلى GitHub
-
-📦 دفعة: حلقات [26, 27] (متبقٍ بعد الدفعة 3)
-   ⬇️  تنزيل الدفعة (2)...
-    ↳ تحميل ep026...
-   🎯 المصدر: u3seq
-   🔎 1 مرشّح (يُجرَّب تكيّفياً)
-    ↳ تحميل ep027...
-   🎯 المصدر: u3seq
-   ▶️  [1/1] www.youtube.com · ytdlp/ytdlp
-      [yt-dlp]
-   🔎 1 مرشّح (يُجرَّب تكيّفياً)
-   ▶️  [1/1] www.youtube.com · ytdlp/ytdlp
-      [yt-dlp]
-      ⚠️ yt-dlp: ntication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
-      ⚠️ yt-dlp: ntication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
-   ❌ فشلت كل المرشّحات (1)
-    ⚠️ فشل
-   ⚠️ حلقة 26: فشل تنزيل — تخطٍّ
-   ❌ فشلت كل المرشّحات (1)
-    ⚠️ فشل
-   ⚠️ حلقة 27: فشل تنزيل — تخطٍّ
-   ⚠️  فشل التحميل 26 مرات — سنكمل بقية حلقات العمل.
-   ⚠️ لم ينجح تنزيل أي عنصر في هذه الدفعة — استبعاد الفاشل والمتابعة للحلقات التالية.
-   🚀 تم دفع الموقع إلى GitHub
-
-📦 دفعة: حلقات [28, 29] (متبقٍ بعد الدفعة 1)
-   ⬇️  تنزيل الدفعة (2)...
-    ↳ تحميل ep028...
-    ↳ تحميل ep029...
-   🎯 المصدر: u3seq
-   🔎 1 مرشّح (يُجرَّب تكيّفياً)
-   🎯 المصدر: u3seq
-   🔎 1 مرشّح (يُجرَّب تكيّفياً)
-   ▶️  [1/1] www.youtube.com · ytdlp/ytdlp
-   ▶️  [1/1] www.youtube.com · ytdlp/ytdlp
-      [yt-dlp]
-      [yt-dlp]
-      ⚠️ yt-dlp: ntication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
-      ⚠️ yt-dlp: ntication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
-   ❌ فشلت كل المرشّحات (1)
-    ⚠️ فشل
-   ⚠️ حلقة 28: فشل تنزيل — تخطٍّ
-   ❌ فشلت كل المرشّحات (1)
-    ⚠️ فشل
-   ⚠️ حلقة 29: فشل تنزيل — تخطٍّ
-   ⚠️  فشل التحميل 28 مرات — سنكمل بقية حلقات العمل.
-   ⚠️ لم ينجح تنزيل أي عنصر في هذه الدفعة — استبعاد الفاشل والمتابعة للحلقات التالية.
-   🚀 تم دفع الموقع إلى GitHub
-
-📦 دفعة: حلقات [30] (متبقٍ بعد الدفعة 0)
-   ⬇️  تنزيل الدفعة (1)...
-    ↳ تحميل ep030...
-   🎯 المصدر: u3seq
-   🔎 1 مرشّح (يُجرَّب تكيّفياً)
-   ▶️  [1/1] www.youtube.com · ytdlp/ytdlp
-      [yt-dlp]
-      ⚠️ yt-dlp: ntication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
-   ❌ فشلت كل المرشّحات (1)
-    ⚠️ فشل
-   ⚠️ حلقة 30: فشل تنزيل — تخطٍّ
-   ⚠️  فشل التحميل 29 مرات — سنكمل بقية حلقات العمل.
-   ⚠️ لم ينجح تنزيل أي عنصر في هذه الدفعة — استبعاد الفاشل والمتابعة للحلقات التالية.
-   🚀 تم دفع الموقع إلى GitHub
-⏸️  توقّف مؤقت في «الوصال»: 29 حلقة فشلت في هذه الدورة — ستعاد في دورة لاحقة
-   🚀 تم دفع الموقع إلى GitHub
-
-⏱️  انتهى في 1.4د | ✅ 0 حلقة مرفوعة | ❌ 29 فشل | متبقٍّ 29
+      ✅ yt-dlp: 64.5MB
+   ⏱️  المدة: 42 دقيقة | الحجم: 64.5MB | الحد: 100MB
+   ⚡ المصدر 64.5MB ≤ 100MB — نسخ سريع بلا إعادة ترميز...
+   ✅ نسخ 64.5→64.5MB في 1s
+    ✅ ep002.mp4 (64.5MB)
+      ✅ yt-dlp: 65.6MB
+   ⏱️  المدة: 43 دقيقة | الحجم: 65.6MB | الحد: 100MB
+   ⚡ المصدر 65.6MB ≤ 100MB — نسخ سريع بلا إعادة ترميز...
+   ✅ نسخ 65.6→65.6MB في 1s
+    ✅ ep003.mp4 (65.6MB)
+   ⬆️  رفع الدفعة (2 ملف جاهز)...
+   ✔️  [1/2] حلقة 2: جاهزة للرفع (64.5MB)
+   🔍 فحص الفيديو قبل الرفع...
+   ⚠️ codec فيديو غير صالح: av1
+   🔄 محاولة إعادة الترميز...
+   🔄 إعادة ترميز H.264 + AAC...
+   ✅ أُعيد الترميز: 41.4MB
+   ✅ صالح: h264+aac, 426x240, 2543s
+   📤 «الوصال الحلقة 2» | 41.4MB | 426x240 | 2543s
+   ✅ msg_id=4808
+   ✅ [1/2] حلقة 2 رُفعت — 41.4MB msg=4808
+   🧹 تنظيف كاش الوصال — ep002

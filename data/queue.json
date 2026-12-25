@@ -2,22 +2,6 @@
   "items": [
     {
       "name": "الوصال",
-      "num": 2,
-      "url": "https://www.youtube.com/watch?v=fHLatXIpETM",
-      "urls": [
-        "https://www.youtube.com/watch?v=fHLatXIpETM"
-      ],
-      "poster": "",
-      "category": "مسلسلات تركية مدبلجة",
-      "source": "youtube-tabii",
-      "status": "failed",
-      "added_at": "2026-12-24T19:22:55+00:00",
-      "num_verified": true,
-      "error": "download_failed",
-      "last_try": "2026-12-25T06:24:13.033316+00:00"
-    },
-    {
-      "name": "الوصال",
       "num": 3,
       "url": "https://www.youtube.com/watch?v=GGluWeso3Ho",
       "urls": [
@@ -26,7 +10,7 @@
       "poster": "",
       "category": "مسلسلات تركية مدبلجة",
       "source": "youtube-tabii",
-      "status": "failed",
+      "status": "downloading",
       "added_at": "2026-12-24T19:22:55+00:00",
       "num_verified": true,
       "error": "download_failed",
@@ -465,5 +449,5 @@
       "last_try": "2026-12-25T06:24:13.033395+00:00"
     }
   ],
-  "updated_at": "2026-12-25T06:24:13.033397+00:00"
+  "updated_at": "2026-12-25T06:31:40.804455+00:00"
 }

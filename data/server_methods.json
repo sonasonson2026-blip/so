@@ -3138,19 +3138,22 @@
       }
     },
     "www.youtube.com": {
-      "download": [],
+      "download": [
+        "ytdlp"
+      ],
       "impersonation": "safari17_0",
       "kind": "ytdlp",
-      "last_ok": "",
+      "last_ok": "2026-12-25T06:30:33Z",
       "result": {
         "fail": 29,
-        "ok": 0
+        "ok": 2
       },
       "stats": {
         "ytdlp": {
-          "avg_sec": 0.0,
+          "avg_sec": 21.67,
           "fail": 29,
-          "ok": 0
+          "last_ok": "2026-12-25T06:30:33Z",
+          "ok": 2
         }
       }
     },
@@ -3236,6 +3239,6 @@
       }
     }
   },
-  "updated": "2026-12-25T06:24:10Z",
+  "updated": "2026-12-25T06:30:33Z",
   "version": 1
 }
