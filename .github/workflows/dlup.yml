@@ -142,6 +142,13 @@ jobs:
           ulimit -n 65535 || true
           python dlup.py
 
+      - name: 📱 نشر حلقات الكتالوج إلى تطبيق shof
+        if: always()
+        env:
+          APP_REPO_PAT: ${{ secrets.APP_REPO_PAT }}
+        run: |
+          python tools/sync_app_catalog.py || true
+
       - name: 🩺 Upload diagnostics (عيّنات فشل الوسائط)
         if: always()
         uses: actions/upload-artifact@v4
