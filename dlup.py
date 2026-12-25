@@ -701,6 +701,18 @@ async def amain():
                     PSTATE.mark_episode(pst2, wkey, num, "exists"); PSTATE.save_state(pst2)
                 except Exception: pass
             return None
+        # ★ مسار يوتيوب غير متاح (لا WARP ولا بروكسي/كوكيز): لا نحرق المحاولات
+        #   ولا نضخّم عداد فشل العمل — نؤجّل بصيغة youtube_route_down وتُعاد
+        #   المحاولة في الدورة القادمة التي ينجح فيها المسار.
+        try:
+            from downloader import yt_route_unavailable as _yt_unavail
+            if _yt_unavail(url) or any(_yt_unavail(u) for u in (it.get("urls") or [])):
+                print(f"   ⛔ حلقة {num}: مسار يوتيوب غير متاح هذه الدورة — "
+                      f"ستُعاد المحاولة لاحقًا", flush=True)
+                _skip_reason(it, "youtube_route_down")
+                return None
+        except Exception:
+            pass
         it["status"] = "downloading"
         gb_flag, dl_err = [], ""
         try:

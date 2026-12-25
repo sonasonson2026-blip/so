@@ -978,6 +978,44 @@ def _attempt_candidate(c, out_path, sess, referer):
 # ══════════════════════════════════════════════════════════════════════════════
 # yt-dlp (للمواقع المدعومة مباشرةً مثل ok.ru)
 # ══════════════════════════════════════════════════════════════════════════════
+# ★ فحص جاهزية مسار يوتيوب مرة واحدة لكل عملية (توفيرًا من محاولات محكوم
+#   عليها بالفشل حين لا يوجد WARP/بروكسي/كوكيز): محاكاة --simulate قصيرة.
+_YT_ROUTE_STATE = {"checked": False, "ok": False}
+
+
+def _yt_preflight_ok():
+    yt_proxy = (getattr(config, "YT_PROXY", "") or "").strip()
+    ck = (getattr(config, "YT_COOKIES_FILE", "") or "").strip()
+    if yt_proxy or (ck and os.path.exists(ck)):
+        _YT_ROUTE_STATE["checked"] = True
+        _YT_ROUTE_STATE["ok"] = True
+        return True
+    if _YT_ROUTE_STATE["checked"]:
+        return _YT_ROUTE_STATE["ok"]
+    canary = "https://www.youtube.com/watch?v=fHLatXIpETM"
+    cmd = ["yt-dlp", "--no-warnings", "--no-playlist", "--simulate",
+           "--socket-timeout", "15",
+           "--extractor-args", "youtube:player_client=default"]
+    if yt_proxy:
+        cmd += ["--proxy", yt_proxy]
+    cmd += [canary]
+    rc, _o, _e = _run_cmd(cmd, timeout=75)
+    ok = rc == 0
+    _YT_ROUTE_STATE["checked"] = True
+    _YT_ROUTE_STATE["ok"] = ok
+    print("      ✅ مسار يوتيوب جاهز (محاكاة ناجحة)" if ok else
+          "      ⛔ مسار يوتيوب غير متاح هذه الدورة (بلا WARP/كوكيز)", flush=True)
+    return ok
+
+
+def yt_route_unavailable(url):
+    """True إذا كان الرابط يوتيوب والمسار المحليّ/fallback غير شغّال."""
+    u = url or ""
+    if "youtube.com" not in u and "youtu.be/" not in u:
+        return False
+    return not _yt_preflight_ok()
+
+
 def _ytdlp_simple(url, out_path, referer, cookies=""):
     print(f"      [yt-dlp]", flush=True)
     try:
@@ -1012,6 +1050,10 @@ def _ytdlp_simple(url, out_path, referer, cookies=""):
     #   (SOCKS5 محلي يشغّله tools/warp_up.sh). المحاولات المباشرة تفشل في Actions
     #   برسالة Sign in to confirm you're not a bot.
     if _is_yt:
+        if not _yt_preflight_ok():
+            print("      ⛔ yt-dlp: تخطّي يوتيوب — المسار غير متاح "
+                  "(شغّل WARP أو أضف YT_PROXY/كوكيز)", flush=True)
+            return False
         yt_proxy = (getattr(config, "YT_PROXY", "") or "").strip()
         if yt_proxy:
             base += ["--proxy", yt_proxy]
