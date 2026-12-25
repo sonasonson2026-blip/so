@@ -14,7 +14,7 @@
       "added_at": "2026-12-24T19:22:55+00:00",
       "num_verified": true,
       "error": "download_failed",
-      "last_try": "2026-12-25T06:23:07.958110+00:00"
+      "last_try": "2026-12-25T06:23:13.588905+00:00"
     },
     {
       "name": "الوصال",
@@ -30,7 +30,7 @@
       "added_at": "2026-12-24T19:22:55+00:00",
       "num_verified": true,
       "error": "download_failed",
-      "last_try": "2026-12-25T06:23:07.958119+00:00"
+      "last_try": "2026-12-25T06:23:13.588911+00:00"
     },
     {
       "name": "الوصال",
@@ -46,7 +46,7 @@
       "added_at": "2026-12-24T19:22:55+00:00",
       "num_verified": true,
       "error": "download_failed",
-      "last_try": "2026-12-25T06:23:07.958122+00:00"
+      "last_try": "2026-12-25T06:23:13.588913+00:00"
     },
     {
       "name": "الوصال",
@@ -62,7 +62,7 @@
       "added_at": "2026-12-24T19:22:55+00:00",
       "num_verified": true,
       "error": "download_failed",
-      "last_try": "2026-12-25T06:23:07.958124+00:00"
+      "last_try": "2026-12-25T06:23:13.588915+00:00"
     },
     {
       "name": "الوصال",
@@ -78,7 +78,7 @@
       "added_at": "2026-12-24T19:22:55+00:00",
       "num_verified": true,
       "error": "download_failed",
-      "last_try": "2026-12-25T06:23:07.958127+00:00"
+      "last_try": "2026-12-25T06:23:13.588917+00:00"
     },
     {
       "name": "الوصال",
@@ -94,7 +94,7 @@
       "added_at": "2026-12-24T19:22:55+00:00",
       "num_verified": true,
       "error": "download_failed",
-      "last_try": "2026-12-25T06:23:07.958129+00:00"
+      "last_try": "2026-12-25T06:23:13.588919+00:00"
     },
     {
       "name": "الوصال",
@@ -110,7 +110,7 @@
       "added_at": "2026-12-24T19:22:55+00:00",
       "num_verified": true,
       "error": "download_failed",
-      "last_try": "2026-12-25T06:23:07.958132+00:00"
+      "last_try": "2026-12-25T06:23:13.588921+00:00"
     },
     {
       "name": "الوصال",
@@ -126,7 +126,7 @@
       "added_at": "2026-12-24T19:22:55+00:00",
       "num_verified": true,
       "error": "download_failed",
-      "last_try": "2026-12-25T06:23:07.958134+00:00"
+      "last_try": "2026-12-25T06:23:13.588922+00:00"
     },
     {
       "name": "الوصال",
@@ -138,9 +138,11 @@
       "poster": "",
       "category": "مسلسلات تركية مدبلجة",
       "source": "youtube-tabii",
-      "status": "pending",
+      "status": "failed",
       "added_at": "2026-12-24T19:22:55+00:00",
-      "num_verified": true
+      "num_verified": true,
+      "error": "download_failed",
+      "last_try": "2026-12-25T06:23:13.588924+00:00"
     },
     {
       "name": "الوصال",
@@ -152,9 +154,11 @@
       "poster": "",
       "category": "مسلسلات تركية مدبلجة",
       "source": "youtube-tabii",
-      "status": "pending",
+      "status": "failed",
       "added_at": "2026-12-24T19:22:55+00:00",
-      "num_verified": true
+      "num_verified": true,
+      "error": "download_failed",
+      "last_try": "2026-12-25T06:23:13.588926+00:00"
     },
     {
       "name": "الوصال",
@@ -423,5 +427,5 @@
       "num_verified": true
     }
   ],
-  "updated_at": "2026-12-25T06:23:07.958150+00:00"
+  "updated_at": "2026-12-25T06:23:13.588935+00:00"
 }
