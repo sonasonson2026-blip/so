@@ -4,8 +4,9 @@
 
 آمن always-append:
 • يضيف فقط الحلقات المرفوعة فعليًا (message_id) وغير الموجودة في videos.json.
-• يطابق اسم العمل مع سجل موجود (تطبيع +containment فريد)، وإلا يتخطى وي_report.
-• أعمال جديدة مسموحة صراحةً عبر NEW_SERIES_ALLOWED (افتراضي: الوال).
+• يطابق اسم العمل مع سجل موجود (تطبيع)، وإلا يتخطى ويُبلّغ.
+• التصنيفات مثبّتة بقوة من data/series_categories.json (لا تتغيّر أبدًا).
+• عمل جديد لا يُضاف إلا بعد تسجيله مسبقًا في known_new_works بتصنيف صريح.
 • لا يحذف أبدًا ولا يصغّر الكتالوج.
 يتطلب البيئة: APP_REPO_PAT (توكن يملك push على مستودعات الكتالوج).
 """
@@ -25,9 +26,29 @@ HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(HERE, "data")
 CATALOG_REPOS = ["sonasnsn20262026-alt/shoof-apk", "sonasnsn20262026-alt/cima-data"]
 CH_DEFAULT = os.environ.get("CATALOG_CH", "shoofcima")
-NEW_SERIES_ALLOWED = [s.strip() for s in os.environ.get(
-    "NEW_SERIES_ALLOWED", "الوصال").split(",") if s.strip()]
+ALIAS_BACKFILL = os.environ.get("CATALOG_ALIAS_BACKFILL", "0") == "1"
 TOKEN = os.environ.get("APP_REPO_PAT", "").strip()
+
+def clean(s):
+    s = re.sub(r"^\s*(فيلم|مسلسل)\s+", "", str(s or "")).strip()
+    return re.sub(r"\s+", " ", s)
+
+
+def norm(s):
+    s = clean(s).replace("أ", "ا").replace("إ", "ا").replace("آ", "ا")
+    s = s.replace("ة", "ه").replace("ى", "ي")
+    s = re.sub(r"[\u064B-\u065F\u0640]", "", s)
+    return re.sub(r"\s+", " ", re.sub(r"[^\w\s\u0600-\u06FF]", " ", s)).strip().lower()
+
+
+REG_PATH = os.path.join(DATA, "series_categories.json")
+with open(REG_PATH, encoding="utf-8") as _f:
+    REG = json.load(_f)
+LOCKED = REG.get("locked", {})
+ALIASES = {norm(k): norm(v) for k, v in REG.get("aliases", {}).items()}
+KNOWN_NEW = REG.get("known_new_works", {})
+CATEGORIES = set(REG.get("categories", []))
+BLOCKED_PATTERNS = [p.lower() for p in REG.get("blocked_patterns", [])]
 
 API = "https://api.github.com"
 
@@ -64,18 +85,6 @@ def put_file(repo, path, obj, sha, msg):
     })
 
 
-def clean(s):
-    s = re.sub(r"^\s*(فيلم|مسلسل)\s+", "", str(s or "")).strip()
-    return re.sub(r"\s+", " ", s)
-
-
-def norm(s):
-    s = clean(s).replace("أ", "ا").replace("إ", "ا").replace("آ", "ا")
-    s = s.replace("ة", "ه").replace("ى", "ي")
-    s = re.sub(r"[\u064B-\u065F\u0640]", "", s)
-    return re.sub(r"\s+", " ", re.sub(r"[^\w\s\u0600-\u06FF]", " ", s)).strip().lower()
-
-
 def main():
     if not TOKEN:
         print("sync-app-catalog: لا يوجد APP_REPO_PAT — تخطّي", flush=True)
@@ -99,10 +108,34 @@ def main():
             continue
         if not isinstance(videos, list):
             continue
-        mids = {int(v["mid"]) for v in videos if str(v.get("mid", "")).isdigit()}
+        series_orig = json.dumps(series, ensure_ascii=False, sort_keys=True)
+        videos_orig = json.dumps(videos, ensure_ascii=False, sort_keys=True)
+
+        # ★ تثبيت التصنيفات/الأسماء/البوسترات من السجل المرجعي قبل أي إضافة
         snorm = {}
+        rename_map = {}
         for s in series.get("series", []):
+            nk = norm(s.get("name"))
+            entry = LOCKED.get(nk)
+            if entry:
+                if s.get("name") != entry["name"]:
+                    rename_map[nk] = entry["name"]
+                    s["name"] = entry["name"]
+                s["category"] = entry["category"]
+                s["poster"] = entry["poster"]
+                s["is_movie"] = entry["is_movie"]
             snorm[norm(s.get("name"))] = s
+        if rename_map:
+            for v in videos:
+                nk = norm(v.get("series"))
+                if nk in rename_map:
+                    old = str(v.get("series", ""))
+                    v["series"] = rename_map[nk]
+                    title = str(v.get("title", ""))
+                    if title.startswith(old):
+                        v["title"] = rename_map[nk] + title[len(old):]
+
+        mids = {int(v["mid"]) for v in videos if str(v.get("mid", "")).isdigit()}
         by_norm_count = {}
         for v in videos:
             k = norm(v.get("series"))
@@ -110,6 +143,8 @@ def main():
 
         new_videos = []
         skipped_unmatched = []
+        blocked_skipped = []
+        unregistered = []
         for key, rec in up.items():
             if not isinstance(rec, dict) or not rec.get("done"):
                 continue
@@ -123,24 +158,43 @@ def main():
             epn = int(m.group(1))
             sr = clean(name)
             nn = norm(sr)
-            target = snorm.get(nn)
-            if target is None and nn in {norm(x) for x in NEW_SERIES_ALLOWED}:
-                # عمل جديد مصرّح به: ننشئ سجل مسلسله
-                target = {
-                    "name": sr, "base_name": sr, "season": 1,
-                    "slug": re.sub(r"\s+", "-", sr) + "-" +
-                            hashlib.md5(sr.encode()).hexdigest()[:8],
-                    "poster": "", "episodes_count": 0, "eps": 0,
-                    "genre": "", "category": "مسلسلات تركية مدبلجة",
-                    "source": "youtube", "source_category": "", "origin": "",
-                    "is_movie": False, "lang": "", "last_updated": "",
-                    "label": "", "last_ep": 0, "last_date": "",
-                }
-                series.setdefault("series", []).append(target)
-                snorm[nn] = target
-            if target is None:
-                skipped_unmatched.append(key)
+            if any(p in nn for p in BLOCKED_PATTERNS):
+                blocked_skipped.append(key)
                 continue
+            alias_nn = ALIASES.get(nn)
+            target = snorm.get(nn)
+            if target is None and ALIAS_BACKFILL and alias_nn:
+                target = snorm.get(alias_nn)
+            if target is None:
+                # ★ لا إضافة بلا تصنيف مسجّل مسبقًا في known_new_works
+                reg_key = nn if nn in KNOWN_NEW else (
+                    alias_nn if alias_nn in KNOWN_NEW else None)
+                if reg_key:
+                    spec = KNOWN_NEW[reg_key]
+                    cat = spec.get("category")
+                    if cat not in CATEGORIES:
+                        unregistered.append(f"{name} (تصنيف غير معتمد: {cat})")
+                        continue
+                    canonical = spec.get("name") or sr
+                    target = {
+                        "name": canonical, "base_name": canonical, "season": 1,
+                        "slug": re.sub(r"\s+", "-", canonical) + "-" +
+                                hashlib.md5(canonical.encode()).hexdigest()[:8],
+                        "poster": spec.get("poster", ""),
+                        "episodes_count": 0, "eps": 0,
+                        "genre": "", "category": cat,
+                        "source": spec.get("source", "youtube"),
+                        "source_category": "", "origin": "",
+                        "is_movie": bool(spec.get("is_movie", False)),
+                        "lang": "", "last_updated": "",
+                        "label": "", "last_ep": 0, "last_date": "",
+                    }
+                    series.setdefault("series", []).append(target)
+                    snorm[norm(canonical)] = target
+                else:
+                    unregistered.append(name)
+                    skipped_unmatched.append(key)
+                    continue
             new_videos.append({
                 "id": f"{CH_DEFAULT}:{mid}",
                 "mid": mid,
@@ -178,21 +232,27 @@ def main():
                              if norm(v.get("series")) == k]
                     s["last_date"] = max(dates) if dates else s.get("last_date", "")
 
-        if not new_videos and not any(
-                norm(s.get("name")) in affected for s in series.get("series", [])):
-            print(f"sync-app-catalog [{repo}]: لا جديد", flush=True)
-            continue
+        series_changed = json.dumps(series, ensure_ascii=False, sort_keys=True) != series_orig
         merged = videos + new_videos
-        if len(merged) < len(videos):
-            print(f"sync-app-catalog [{repo}]: رفض (تصغير!) — تخطّي", flush=True)
-            continue
-        put_file(repo, "videos.json", merged, vsha,
-                 f"كتالوج: إضافة {len(new_videos)} حلقة مرفوعة (sync)")
-        added_total += len(new_videos)
-        put_file(repo, "series.json", series, ssha,
-                 "كتالوج: تحديث سجلات المسلسلات (sync)")
-        print(f"sync-app-catalog [{repo}]: +{len(new_videos)} حلقة | "
-              f"متخطّى (بلا مطابقة): {len(skipped_unmatched)}", flush=True)
+        videos_changed = json.dumps(merged, ensure_ascii=False, sort_keys=True) != videos_orig
+        if not series_changed and not videos_changed:
+            print(f"sync-app-catalog [{repo}]: لا جديد", flush=True)
+        else:
+            if videos_changed:
+                put_file(repo, "videos.json", merged, vsha,
+                         f"كتالوج: إضافة {len(new_videos)} حلقة مرفوعة (sync)")
+                added_total += len(new_videos)
+            if series_changed:
+                put_file(repo, "series.json", series, ssha,
+                         "كتالوج: تثبيت التصنيفات وتحديث سجلات المسلسلات (sync)")
+            print(f"sync-app-catalog [{repo}]: +{len(new_videos)} حلقة | "
+                  f"تصنيفات مثبّتة: {'نعم' if series_changed else 'لا'} | "
+                  f"بلا مطابقة: {len(skipped_unmatched)} | "
+                  f"مترجم مستبعد: {len(blocked_skipped)}", flush=True)
+        if unregistered:
+            print("  أعمال جديدة بلا تصنيف مسجّل (سجّلها في "
+                  "data/series_categories.json ← known_new_works):",
+                  sorted(set(unregistered))[:8], flush=True)
         if skipped_unmatched:
             print("  أمثلة متخطاة:", skipped_unmatched[:5], flush=True)
     print(f"sync-app-catalog: إجمالي المضاف {added_total}", flush=True)
