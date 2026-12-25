@@ -3143,13 +3143,13 @@
       "kind": "ytdlp",
       "last_ok": "",
       "result": {
-        "fail": 26,
+        "fail": 28,
         "ok": 0
       },
       "stats": {
         "ytdlp": {
           "avg_sec": 0.0,
-          "fail": 26,
+          "fail": 28,
           "ok": 0
         }
       }
@@ -3236,6 +3236,6 @@
       }
     }
   },
-  "updated": "2026-12-25T06:23:58Z",
+  "updated": "2026-12-25T06:24:04Z",
   "version": 1
 }
