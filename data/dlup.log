@@ -1263,3 +1263,63 @@
    ✅ [2/2] حلقة 4 رُفعت — 55.5MB msg=4864
    🧹 تنظيف كاش امرأة الموسم الثالث — ep004
    🚀 تم دفع الموقع إلى GitHub
+   🚀 تم دفع الموقع إلى GitHub
+
+📦 دفعة: حلقات [5, 6] (متبقٍ بعد الدفعة 0)
+   ⬇️  تنزيل الدفعة (2)...
+    ↳ تحميل ep006...
+    ↳ تحميل ep005...
+   🎯 المصدر: yam
+   🎯 المصدر: yam
+   [vidsp] no playerddl ids
+   [vidsp] no playerddl ids
+   🔎 2 مرشّح (يُجرَّب تكيّفياً)
+   ▶️  [1/2] www.vidspeed.org · dean/m3u8
+   🔎 2 مرشّح (يُجرَّب تكيّفياً)
+   ▶️  [1/2] www.vidspeed.org · dean/m3u8
+      🎞️  2 variants: 320p@188kbps, 480p@471kbps
+      🎯 اخترنا: 320p@188kbps
+      📋 134 مقطع — فحص أول مقطع...
+      ⚡ (cache) السيرفر vsped-store6-kmj.cdnz.quest مسموح — تخطّي الفحص
+      ✅ السيرفر يسمح بالتنزيل
+      ⚠️ لا مقاطع في m3u8
+      [ffmpeg-hls]
+      ⚠️ ffmpeg: Error opening input files: Server returned 403 Forbidden (access denied)
+      [yt-dlp]
+         ↳ 64660KB 3s (20602 KB/s) [128/134 seg]
+         ↳ 67832KB 4s (15765 KB/s) [134/134 seg]
+      🔗 دمج 134 مقطع (binary)...
+         ↳ 100/134
+      ✅ دمج ثنائي: 66.2MB في 0.0s
+      📼 تحويل TS → MP4...
+      ✅ remux: 62.7MB في 0.4s
+      ✅ تنزيل: 62.7MB
+   ⏱️  المدة: 44 دقيقة | الحجم: 62.7MB | الحد: 60MB
+   🎯 بتريت الفيديو المستهدف: 137 kbps (لضمان ≤ 60MB)
+   🎬 240p CRF=28 (ultrafast, threads=4)
+   🗜️  [1/2] 240p CRF=28 maxrate=137k (62.7MB → ?)
+      ⚠️ yt-dlp: ERROR: [generic] master.m3u8?t=KxC7YpvwTxBPuCy8qW-kfa4UwMNwENOMAPcBDT2ooDo&s=1798236343&e=43200&v=1390505&i=0: Unable to download webpage: HTTP Error 403: Forbidden (caused by <HTTPError 403: Forbidden>)
+      [yt-dlp]
+   ✅ 62.7→56.1MB في 27s
+    ✅ ep005.mp4 (56.1MB)
+      ⚠️ yt-dlp: ERROR: Unsupported URL: https://vidspeeds.org/embed-y8ru1xmxmzkv.html
+   ▶️  [2/2] www.vidspeed.org · ytdlp/ytdlp
+      [yt-dlp]
+      ⚠️ yt-dlp: ERROR: Unsupported URL: https://vidspeeds.org/embed-y8ru1xmxmzkv.html
+      📋 55 مقطع — فحص أول مقطع...
+      ⛔ الملف منتهٍ/محذوف على السيرفر (404) — تخطٍّ
+      [ffmpeg-hls]
+      ⚠️ ffmpeg: Error opening input files: Invalid data found when processing input
+      [yt-dlp]
+      ⚠️ yt-dlp: ERROR: Unsupported URL: https://vidspeeds.org/embed-y8ru1xmxmzkv.html
+   ❌ فشلت كل المرشّحات (2)
+    ⚠️ فشل
+   ⚠️ حلقة 6: فشل تنزيل — تخطٍّ
+   ⬆️  رفع الدفعة (1 ملف جاهز)...
+   ✔️  [1/1] حلقة 5: جاهزة للرفع (56.1MB)
+   🔍 فحص الفيديو قبل الرفع...
+   ✅ صالح: h264+aac, 426x240, 2677s
+   📤 «امرأة الموسم الثالث الحلقة 5» | 56.1MB | 426x240 | 2677s
+   ✅ msg_id=4865
+   ✅ [1/1] حلقة 5 رُفعت — 56.1MB msg=4865
+   🧹 تنظيف كاش امرأة الموسم الثالث — ep005
