@@ -1,5 +1,5 @@
 {
-  "category_cursor": 1,
+  "category_cursor": 0,
   "category_order": [
     "مسلسلات تركية مدبلجة",
     "مسلسلات عربية",
@@ -8,7 +8,11 @@
     "مسلسلات كورية مدبلجة",
     "مسلسلات هندية مدبلجة"
   ],
-  "active_work": null,
+  "active_work": {
+    "name": "لعبة الحياة",
+    "category": "مسلسلات تركية مدبلجة",
+    "key": "مسلسلات تركية مدبلجة||لعبة الحياة"
+  },
   "work_status": {
     "مسلسلات تركية مدبلجة||مسلسل فاطمة الموسم الاول": {
       "status": "active",
@@ -1219,9 +1223,25 @@
       "upload_fail_count": 0,
       "last_download_fail_at": "2026-12-25T15:29:31.323226+00:00",
       "completed_at": "2026-12-25T21:08:18.053897+00:00"
+    },
+    "مسلسلات تركية مدبلجة||لعبة الحياة": {
+      "status": "active",
+      "episodes": {
+        "1": {
+          "status": "uploaded",
+          "at": "2026-12-25T21:17:49+00:00"
+        },
+        "2": {
+          "status": "downloaded",
+          "at": "2026-12-25T21:17:39+00:00"
+        }
+      },
+      "created_at": "2026-12-25T21:17:16+00:00",
+      "updated_at": "2026-12-25T21:17:49+00:00",
+      "download_fail_count": 0
     }
   },
   "batch_size": 2,
   "paused_manual": false,
-  "updated_at": "2026-12-25T21:08:18+00:00"
+  "updated_at": "2026-12-25T21:17:49+00:00"
 }
