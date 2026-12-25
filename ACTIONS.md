@@ -41,6 +41,15 @@
 - لتطبيق قائمة تصنيفات/بوسترات جديدة على المستودعين: `python3 tools/apply_catalog_rules.py` (يتطلب `APP_REPO_PAT`).
 - لتوليد السجل من الكتالوج بعد تحديث `data/series.json`: `python3 tools/build_category_registry.py`.
 
+## فحص الأعمال التركية المدبلجة الجديدة
+- الأداة: `python3 tools/scan_new_dubbed.py` (أو `--fast`) تفحص `yam` و`larooza` و`cima4u` و`egybest` و`u3seq` و`shahid4u` و`youtube-tabii`، وتكتب `data/new_dubbed_scan.json` بثلاث درجات: `confirmed` (مدبلج مؤكّد بتصنيف/رابط صريح)، `likely`، `hold` (غير مؤكّد — لا يُضاف).
+- **لا تُضاف أي حلقة قبل تأكيد `dubbed=True`** عبر `yam.search_series` أو رابط `-مد/مترجم` مستبعد؛ ثم تُسجَّل في `known_new_works` وتُوضع في `data/queue.json` عبر `tools/queue_new_dubbed.py` (يرفع البوستر إلى المستودعين أولًا).
+- حالة المصادر عند آخر فحص (2026-12-25): `yam` / `larooza` / `cima4u` / `egybest` / `youtube-tabii` تعمل؛ `u3seq` معطّل (يعيد توجيه إلى `wwv.3seq.*` غير موجود DNS)، و`shahid4u` لا يُرجع أعمالًا.
+
+## البث وجدول العمل
+- البث يعمل على النشر القائم `https://stream2-production-05388869.up.railway.app` (لا نشر Railway جديد)؛ `stream_config.json` في `shoof-apk` يشير إليه، و`/health` يُظهر `mtproto_connected: true`، و`/stream` يُرجع `206 video/mp4` مع Range.
+- جدول دورات التنزيل: `0 */8 * * *` (00:00 / 08:00 / 16:00 UTC = 02:00 / 10:00 / 18:00 بتوقيت مصر شتاءً)، مدة قصوى 180 دقيقة لكل دورة، وتُزامَن الكتالوج تلقائيًا بعد كل دورة. لا يوجد تجديد/إعادة تشغيل مجدولة للسكربت من جانبنا (يُقرأ من `main` في كل دورة)، ولا موعد انتهاء معروف لبث Railway من هذا المستودع.
+
 ## ملاحظات
 - الضغط داخل حلقة الحلول البديلة: فشل المصدر/الضغط يجرّب المصدر التالي بدل حرق الحلقة.
 - لا `pkill` عام — الإيقاف يستهدف عمليات الخيط نفسه فقط.
