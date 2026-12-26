@@ -18,22 +18,6 @@
     },
     {
       "name": "حب للايجار الموسم الثاني",
-      "num": 3,
-      "url": "https://u.3seq.com/video/modablaj-kiralik-ask-episode-s02e03-3o1a/",
-      "urls": [
-        "https://u.3seq.com/video/modablaj-kiralik-ask-episode-s02e03-3o1a/"
-      ],
-      "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/tr-hub-lilijar-mawsam-2-yam.jpg",
-      "category": "مسلسلات تركية مدبلجة",
-      "source": "u3seq-dubbed",
-      "status": "pending",
-      "added_at": "2026-12-25T21:12:38+00:00",
-      "num_verified": true,
-      "requeued_from": "https://yam.ahwaktv.net/watch.php?vid=c9e3520c3",
-      "requeued_at": "2026-12-25T21:16:14.519731+00:00"
-    },
-    {
-      "name": "حب للايجار الموسم الثاني",
       "num": 4,
       "url": "https://yam.ahwaktv.net/watch.php?vid=5125f18ad",
       "urls": [
@@ -42,7 +26,7 @@
       "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/tr-hub-lilijar-mawsam-2-yam.jpg",
       "category": "مسلسلات تركية مدبلجة",
       "source": "yam-dubbed",
-      "status": "pending",
+      "status": "downloading",
       "added_at": "2026-12-25T21:12:38+00:00",
       "num_verified": true
     },
@@ -63,5 +47,5 @@
       "requeued_at": "2026-12-25T21:16:14.519746+00:00"
     }
   ],
-  "updated_at": "2026-12-26T20:03:19.175198+00:00"
+  "updated_at": "2026-12-26T20:06:23.886752+00:00"
 }
