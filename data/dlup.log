@@ -4,3 +4,57 @@
    🎯 ShoofFilm (@shoofFilm)
    🎯 ShoofCima (shoofcima)
 🚫 قائمة المنع: حُذفت 0 رسالة
+   🚀 تم دفع الموقع إلى GitHub
+   ⚠️ 400 — لا نستمر مع هذه المعطيات
+✅ إعادة توجيه للمدبلج: 0 حلقة
+╔══════════════════════════════════════════════════════════╗
+║          شوف — Download + Upload (dlup)            ║
+╚══════════════════════════════════════════════════════════╝
+✅ الإعدادات صحيحة
+🎯 العمل النشط: امرأة الموسم الثالث | التصنيف: مسلسلات تركية مدبلجة | حلقات معلقة: 1
+
+════════════════════════════════════════════════════════════
+📡 [الخطوة 1] فحص قنوات Telegram أولاً...
+════════════════════════════════════════════════════════════
+
+📡 فحص القنوات: shoofcima, shoofFilm
+   ✅ @shoofcima: 2063 حلقة
+   ✅ @shoofFilm: 752 حلقة
+   📊 الإجمالي: 2815 حلقة في 131 مسلسل
+   📊 Telegram: 131 مسلسل | 2570 حلقة
+[Uploader] ✅ Sona
+[Uploader] 🎯 هدف الرفع: ShoofCima (@shoofcima → -1003538733863)
+
+════════════════════════════════════════════════════════════
+🎬 العمل: امرأة الموسم الثالث | التصنيف: مسلسلات تركية مدبلجة | حجم الدفعة: 2
+════════════════════════════════════════════════════════════
+   ⚠️ تنبيه: لا يوجد بوستر مسجل للعمل «امرأة الموسم الثالث» — سيستمر الرفع مع الميتاداتا المتاحة.
+
+📦 دفعة: حلقات [6] (متبقٍ بعد الدفعة 0)
+   ⬇️  تنزيل الدفعة (1)...
+    ↳ تحميل ep006...
+   🎯 المصدر: yam
+   [vidsp] no playerddl ids
+   🔎 2 مرشّح (يُجرَّب تكيّفياً)
+   ▶️  [1/2] www.vidspeed.org · dean/m3u8
+      ⚠️ لا مقاطع في m3u8
+      [ffmpeg-hls]
+      ⚠️ ffmpeg: Error opening input files: Server returned 403 Forbidden (access denied)
+      [yt-dlp]
+      ⚠️ yt-dlp: ERROR: [generic] master.m3u8?t=Td7I7O8H5vLwSSTG-_6VRF4CalaHfDjP1_htpFCw5YU&s=1798260035&e=43200&v=271127&i=0: Unable to download webpage: HTTP Error 403: Forbidden (caused by <HTTPError 403: Forbidden>)
+      [yt-dlp]
+      ⚠️ yt-dlp: ERROR: Unsupported URL: https://vidspeeds.org/embed-y8ru1xmxmzkv.html
+   ▶️  [2/2] www.vidspeed.org · ytdlp/ytdlp
+      [yt-dlp]
+      ⚠️ yt-dlp: ERROR: Unsupported URL: https://vidspeeds.org/embed-y8ru1xmxmzkv.html
+      📋 55 مقطع — فحص أول مقطع...
+      ⛔ الملف منتهٍ/محذوف على السيرفر (404) — تخطٍّ
+      [ffmpeg-hls]
+      ⚠️ ffmpeg: Error opening input files: Invalid data found when processing input
+      [yt-dlp]
+      ⚠️ yt-dlp: ERROR: Unsupported URL: https://vidspeeds.org/embed-y8ru1xmxmzkv.html
+   ❌ فشلت كل المرشّحات (2)
+    ⚠️ فشل
+   ⚠️ حلقة 6: فشل تنزيل — تخطٍّ
+   ⚠️  فشل التحميل 2 مرات — سنكمل بقية حلقات العمل.
+   ⚠️ لم ينجح تنزيل أي عنصر في هذه الدفعة — استبعاد الفاشل والمتابعة للحلقات التالية.
