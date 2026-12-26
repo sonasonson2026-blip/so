@@ -1,5 +1,5 @@
 {
-  "category_cursor": 0,
+  "category_cursor": 1,
   "category_order": [
     "مسلسلات تركية مدبلجة",
     "مسلسلات عربية",
@@ -8,11 +8,7 @@
     "مسلسلات كورية مدبلجة",
     "مسلسلات هندية مدبلجة"
   ],
-  "active_work": {
-    "name": "حب للايجار الموسم الثاني",
-    "category": "مسلسلات تركية مدبلجة",
-    "key": "مسلسلات تركية مدبلجة||حب للايجار الموسم الثاني"
-  },
+  "active_work": null,
   "work_status": {
     "مسلسلات تركية مدبلجة||مسلسل فاطمة الموسم الاول": {
       "status": "active",
@@ -1396,7 +1392,7 @@
       "last_download_fail_at": "2026-12-26T14:43:28.876866+00:00"
     },
     "مسلسلات تركية مدبلجة||حب للايجار الموسم الثاني": {
-      "status": "active",
+      "status": "completed",
       "episodes": {
         "2": {
           "status": "uploaded",
@@ -1422,10 +1418,11 @@
       "created_at": "2026-12-26T20:01:05+00:00",
       "updated_at": "2026-12-26T20:09:01+00:00",
       "download_fail_count": 0,
-      "upload_fail_count": 0
+      "upload_fail_count": 0,
+      "completed_at": "2026-12-26T20:09:13.471062+00:00"
     }
   },
   "batch_size": 2,
   "paused_manual": false,
-  "updated_at": "2026-12-26T20:09:11+00:00"
+  "updated_at": "2026-12-26T20:09:13+00:00"
 }
