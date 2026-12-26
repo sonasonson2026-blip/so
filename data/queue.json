@@ -18,20 +18,6 @@
     },
     {
       "name": "حب للايجار الموسم الثاني",
-      "num": 4,
-      "url": "https://yam.ahwaktv.net/watch.php?vid=5125f18ad",
-      "urls": [
-        "https://yam.ahwaktv.net/watch.php?vid=5125f18ad"
-      ],
-      "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/tr-hub-lilijar-mawsam-2-yam.jpg",
-      "category": "مسلسلات تركية مدبلجة",
-      "source": "yam-dubbed",
-      "status": "downloading",
-      "added_at": "2026-12-25T21:12:38+00:00",
-      "num_verified": true
-    },
-    {
-      "name": "حب للايجار الموسم الثاني",
       "num": 5,
       "url": "https://u.3seq.com/video/modablaj-kiralik-ask-episode-s02e05-v9s3/",
       "urls": [
@@ -47,5 +33,5 @@
       "requeued_at": "2026-12-25T21:16:14.519746+00:00"
     }
   ],
-  "updated_at": "2026-12-26T20:06:23.886752+00:00"
+  "updated_at": "2026-12-26T20:06:45.971139+00:00"
 }
