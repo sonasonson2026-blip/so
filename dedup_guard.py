@@ -42,6 +42,25 @@ def _season(name):
         return 0
 
 
+_ALIAS_MAP = None
+
+
+def _aliases():
+    """خريطة الاسم المستعار ← الاسم المعتمد (من السجل المرجعي)."""
+    global _ALIAS_MAP
+    if _ALIAS_MAP is not None:
+        return _ALIAS_MAP
+    out = {}
+    try:
+        reg = json.loads((DATA / "series_categories.json").read_text(encoding="utf-8"))
+        for k, v in (reg.get("aliases") or {}).items():
+            out[_base(k)] = _base(v)
+    except Exception:
+        pass
+    _ALIAS_MAP = out
+    return out
+
+
 def canon(name, ep):
     """(الاسم الأساسي، الموسم أو 0، رقم الحلقة) أو None."""
     try:
@@ -51,7 +70,9 @@ def canon(name, ep):
         epn = int(m.group(1))
     except Exception:
         return None
-    return (_base(name), _season(name), epn)
+    base = _base(name)
+    base = _aliases().get(base, base)
+    return (base, _season(name), epn)
 
 
 def canon_from_key(key):
@@ -84,6 +105,15 @@ def urls(uploaded):
     return out
 
 
+def _superseded_urls():
+    """روابط حلقات أُزيلت نهائيًا (تكرار مستبدل) — لا تُرفع مجددًا بأي اسم."""
+    try:
+        reg = json.loads((DATA / "series_categories.json").read_text(encoding="utf-8"))
+        return {str(u).strip() for u in (reg.get("superseded_urls") or []) if u}
+    except Exception:
+        return set()
+
+
 def is_done(uploaded, name, ep, url="", idx=None):
     """هل هذه الحلقة مرفوعة فعلاً بأي اسم/موسم أو بأي رابط؟"""
     if idx is None:
@@ -92,7 +122,7 @@ def is_done(uploaded, name, ep, url="", idx=None):
     if ck and ck in idx:
         return True
     u = str(url or "").strip()
-    return bool(u and u in urls(uploaded))
+    return bool(u and (u in urls(uploaded) or u in _superseded_urls()))
 
 
 def _audit(key, mids):
