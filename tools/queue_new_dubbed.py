@@ -46,6 +46,15 @@ def norm(s):
     return re.sub(r"\s+", " ", re.sub(r"[^\w\s\u0600-\u06FF]", " ", s)).strip().lower()
 
 
+def canon_norm(s):
+    """تطبيع موحّد يحول «الموسم الثاني» ← s2 (يتطابق مع names.norm في dlup)."""
+    try:
+        import names
+        return names.norm(s)
+    except Exception:
+        return norm(s)
+
+
 def gh(method, path, payload=None, raw=False):
     hdr = {"Authorization": "Bearer " + TOKEN, "Accept": "application/vnd.github+json",
            "User-Agent": "shoof-wave", "Content-Type": "application/json"}
@@ -83,12 +92,21 @@ def main():
     known = reg.setdefault("known_new_works", {})
     locked = reg.get("locked", {})
     aliases = {norm(k): norm(v) for k, v in reg.get("aliases", {}).items()}
+    locked_c = {canon_norm(v.get("name", k)): v for k, v in locked.items()}
+    aliases_c = {canon_norm(k): canon_norm(v) for k, v in reg.get("aliases", {}).items()}
+    known_c = {canon_norm(k) for k in known}
+    known_alias_c = set(aliases_c.values()) | known_c
     items = []
     now = time.strftime("%Y-%m-%dT%H:%M:%S+00:00", time.gmtime())
     for name, fname, count in WAVE:
         nk = norm(name)
+        ck = canon_norm(name)
+        ct = aliases_c.get(ck, "")
         # ★ منع إضافة أي عمل موجود بالفعل في الكتالوج أو مرتبط باسم مستعار
-        if nk in locked or nk in aliases or aliases.get(nk) in locked or nk in known:
+        #   (بالتطبيعين البسيط والموحّد، بما في ذلك «الموسم الثاني» ← s2)
+        if (nk in locked or nk in aliases or aliases.get(nk) in locked or nk in known or
+                ck in locked_c or ck in aliases_c or ck in known_c or
+                ct in locked_c or ct in known_alias_c):
             print(f"  ⏭️  {name}: موجود مسبقًا في الكتالوج/السجل — تخطي", flush=True)
             continue
         s = yam.search_series(name, 0.72)
