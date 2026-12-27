@@ -1813,8 +1813,8 @@
           "at": "2026-12-27T20:45:53+00:00"
         },
         "51": {
-          "status": "downloaded",
-          "at": "2026-12-27T20:47:36+00:00"
+          "status": "uploaded",
+          "at": "2026-12-27T20:48:51+00:00"
         },
         "50": {
           "status": "uploaded",
@@ -1822,12 +1822,12 @@
         }
       },
       "created_at": "2026-12-27T17:21:43+00:00",
-      "updated_at": "2026-12-27T20:48:30+00:00",
+      "updated_at": "2026-12-27T20:48:51+00:00",
       "download_fail_count": 0,
       "upload_fail_count": 0
     }
   },
   "batch_size": 2,
   "paused_manual": false,
-  "updated_at": "2026-12-27T20:48:30+00:00"
+  "updated_at": "2026-12-27T20:48:51+00:00"
 }
