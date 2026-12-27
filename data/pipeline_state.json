@@ -319,7 +319,7 @@
       "episodes": {
         "126": {
           "status": "downloaded",
-          "at": "2026-11-23T18:36:11+00:00"
+          "at": "2026-12-27T21:40:17+00:00"
         },
         "123": {
           "status": "uploaded",
@@ -334,12 +334,12 @@
           "at": "2026-11-23T18:16:55+00:00"
         },
         "125": {
-          "status": "downloaded",
-          "at": "2026-11-23T18:39:13+00:00"
+          "status": "uploaded",
+          "at": "2026-12-27T21:40:26+00:00"
         }
       },
       "created_at": "2026-11-23T18:05:46+00:00",
-      "updated_at": "2026-12-27T21:34:23+00:00",
+      "updated_at": "2026-12-27T21:40:26+00:00",
       "download_fail_count": 0,
       "last_download_fail_at": "2026-11-23T18:39:48.152913+00:00",
       "upload_fail_count": 0,
@@ -1912,5 +1912,5 @@
   },
   "batch_size": 2,
   "paused_manual": false,
-  "updated_at": "2026-12-27T21:34:34+00:00"
+  "updated_at": "2026-12-27T21:40:26+00:00"
 }

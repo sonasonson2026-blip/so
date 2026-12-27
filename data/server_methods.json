@@ -216,7 +216,7 @@
       ],
       "impersonation": "safari17_0",
       "kind": "m3u8",
-      "last_ok": "2026-12-11T19:21:46Z",
+      "last_ok": "2026-12-27T21:39:01Z",
       "stats": {
         "curl_segments": {
           "avg_sec": 21.04,
@@ -225,10 +225,10 @@
           "ok": 3
         },
         "ffmpeg": {
-          "avg_sec": 245.75,
+          "avg_sec": 246.02,
           "fail": 0,
-          "last_ok": "2026-12-11T19:21:46Z",
-          "ok": 47
+          "last_ok": "2026-12-27T21:39:01Z",
+          "ok": 48
         },
         "ytdlp": {
           "avg_sec": 0.0,
@@ -487,13 +487,13 @@
       ],
       "impersonation": "safari17_0",
       "kind": "m3u8",
-      "last_ok": "2026-12-20T08:35:20Z",
+      "last_ok": "2026-12-27T21:35:21Z",
       "stats": {
         "curl_segments": {
-          "avg_sec": 145.86,
+          "avg_sec": 137.7,
           "fail": 6,
-          "last_ok": "2026-12-20T08:35:20Z",
-          "ok": 12
+          "last_ok": "2026-12-27T21:35:21Z",
+          "ok": 13
         },
         "ffmpeg": {
           "avg_sec": 107.08,
@@ -753,13 +753,13 @@
       "extract": [
         "dean"
       ],
-      "extract_updated": "2026-12-27T21:31:11Z",
+      "extract_updated": "2026-12-27T21:34:40Z",
       "impersonation": "safari17_0",
       "kind": "m3u8",
-      "last_ok": "2026-12-27T21:31:41Z",
+      "last_ok": "2026-12-27T21:39:01Z",
       "result": {
         "fail": 219,
-        "ok": 348
+        "ok": 350
       },
       "stats": {
         "curl_segments": {
@@ -3290,6 +3290,6 @@
       }
     }
   },
-  "updated": "2026-12-27T21:31:41Z",
+  "updated": "2026-12-27T21:39:01Z",
   "version": 1
 }
