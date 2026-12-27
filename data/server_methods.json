@@ -3099,28 +3099,28 @@
       "extract": [
         "dean"
       ],
-      "extract_updated": "2026-12-26T20:09:20Z",
+      "extract_updated": "2026-12-27T04:31:40Z",
       "impersonation": "chrome124",
       "kind": "m3u8",
       "last_ok": "2026-12-25T22:05:51Z",
       "result": {
-        "fail": 694,
+        "fail": 696,
         "ok": 370
       },
       "stats": {
         "curl_segments": {
           "avg_sec": 0.0,
-          "fail": 688,
+          "fail": 690,
           "ok": 0
         },
         "ffmpeg": {
           "avg_sec": 0.0,
-          "fail": 688,
+          "fail": 690,
           "ok": 0
         },
         "ytdlp": {
           "avg_sec": 0.0,
-          "fail": 1374,
+          "fail": 1378,
           "ok": 0
         }
       }
@@ -3271,6 +3271,6 @@
       }
     }
   },
-  "updated": "2026-12-26T20:11:46Z",
+  "updated": "2026-12-27T04:33:12Z",
   "version": 1
 }
