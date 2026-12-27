@@ -486,20 +486,6 @@
     },
     {
       "name": "جودا أكبر الجزء الرابع",
-      "num": 59,
-      "url": "https://yam.ahwaktv.net/watch.php?vid=96aedb6c0",
-      "urls": [
-        "https://yam.ahwaktv.net/watch.php?vid=96aedb6c0"
-      ],
-      "poster": "",
-      "category": "مسلسلات هندية مدبلجة",
-      "source": "yam-dubbed",
-      "status": "downloading",
-      "added_at": "2026-12-27T15:42:03+00:00",
-      "num_verified": true
-    },
-    {
-      "name": "جودا أكبر الجزء الرابع",
       "num": 60,
       "url": "https://yam.ahwaktv.net/watch.php?vid=9a44c90c3",
       "urls": [
@@ -1345,5 +1331,5 @@
       "num_verified": true
     }
   ],
-  "updated_at": "2026-12-27T21:01:42.161804+00:00"
+  "updated_at": "2026-12-27T21:02:03.813511+00:00"
 }
