@@ -753,30 +753,30 @@
       "extract": [
         "dean"
       ],
-      "extract_updated": "2026-12-27T21:54:51Z",
+      "extract_updated": "2026-12-27T21:58:28Z",
       "impersonation": "safari17_0",
       "kind": "m3u8",
-      "last_ok": "2026-12-27T21:56:06Z",
+      "last_ok": "2026-12-27T21:59:27Z",
       "result": {
-        "fail": 219,
-        "ok": 358
+        "fail": 221,
+        "ok": 359
       },
       "stats": {
         "curl_segments": {
           "avg_sec": 162.45,
-          "fail": 104,
+          "fail": 105,
           "last_ok": "2026-11-05T06:27:19Z",
           "ok": 3
         },
         "ffmpeg": {
           "avg_sec": 16.69,
-          "fail": 112,
+          "fail": 113,
           "last_ok": "2026-11-04T21:49:04Z",
           "ok": 1
         },
         "ytdlp": {
           "avg_sec": 27.78,
-          "fail": 326,
+          "fail": 329,
           "last_ok": "2026-11-12T15:24:12Z",
           "ok": 9
         }
@@ -838,13 +838,13 @@
       ],
       "impersonation": "safari17_0",
       "kind": "m3u8",
-      "last_ok": "2026-12-27T21:56:06Z",
+      "last_ok": "2026-12-27T21:59:27Z",
       "stats": {
         "curl_segments": {
-          "avg_sec": 62.36,
+          "avg_sec": 61.81,
           "fail": 3,
-          "last_ok": "2026-12-27T21:56:06Z",
-          "ok": 10
+          "last_ok": "2026-12-27T21:59:27Z",
+          "ok": 11
         },
         "ffmpeg": {
           "avg_sec": 0.0,
@@ -937,19 +937,19 @@
       "stats": {
         "curl_segments": {
           "avg_sec": 302.64,
-          "fail": 52,
+          "fail": 53,
           "last_ok": "2026-11-12T14:04:19Z",
           "ok": 15
         },
         "ffmpeg": {
           "avg_sec": 338.84,
-          "fail": 35,
+          "fail": 36,
           "last_ok": "2026-11-12T12:17:35Z",
           "ok": 5
         },
         "ytdlp": {
           "avg_sec": 0.0,
-          "fail": 47,
+          "fail": 48,
           "ok": 0
         }
       }
@@ -3290,6 +3290,6 @@
       }
     }
   },
-  "updated": "2026-12-27T21:56:06Z",
+  "updated": "2026-12-27T22:21:30Z",
   "version": 1
 }

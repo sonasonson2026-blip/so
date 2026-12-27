@@ -1818,3 +1818,68 @@
    ✅ [2/2] حلقة 134 رُفعت — 54.1MB msg=4981
    🧹 تنظيف كاش مازلت في 17 — ep134
    🚀 تم دفع الموقع إلى GitHub
+   🚀 تم دفع الموقع إلى GitHub
+
+📦 دفعة: حلقات [135, 136] (متبقٍ بعد الدفعة 15)
+   ⬇️  تنزيل الدفعة (2)...
+    ↳ تحميل ep136...
+    ↳ تحميل ep135...
+   🎯 المصدر: egybest
+   🎯 المصدر: egybest
+   🔎 2 مرشّح (يُجرَّب تكيّفياً)
+   ▶️  [1/2] mp5.okhd.site · dean/m3u8
+   🔎 2 مرشّح (يُجرَّب تكيّفياً)
+   ▶️  [1/2] mp5.okhd.site · dean/m3u8
+      ℹ️ variant واحد فقط (720p@895kbps) — نستخدمه مباشرة
+      ℹ️ variant واحد فقط (720p@1139kbps) — نستخدمه مباشرة
+      📋 169 مقطع 🔐 مشفّر AES-128 — فحص أول مقطع...
+      📋 173 مقطع 🔐 مشفّر AES-128 — فحص أول مقطع...
+      ⚡ (cache) السيرفر ncpkbtjayevn.okprimeone.site مسموح — تخطّي الفحص
+      ✅ السيرفر يسمح بالتنزيل
+      ✅ السيرفر يسمح بالتنزيل
+         ↻ إعادة 124 مقطع ناقص (جولة 1/3)
+         ↻ إعادة 56 مقطع ناقص (جولة 1/3)
+         ↳ 144789KB 39s (3729 KB/s) [128/173 seg]
+         ↳ 194755KB 55s (3513 KB/s) [173/173 seg]
+      🔗 دمج 173 مقطع (binary)...
+         ↳ 100/173
+      ✅ دمج ثنائي: 190.2MB في 0.1s
+      📼 تحويل TS → MP4...
+      ✅ remux: 184.7MB في 0.8s
+      ✅ تنزيل: 184.7MB
+   ⏱️  المدة: 28 دقيقة | الحجم: 184.7MB | الحد: 60MB
+   🎯 بتريت الفيديو المستهدف: 232 kbps (لضمان ≤ 60MB)
+   🎬 240p CRF=28 (ultrafast, threads=4)
+   🗜️  [1/2] 240p CRF=28 maxrate=232k (184.7MB → ?)
+   ✅ 184.7→50.1MB في 64s
+    ✅ ep135.mp4 (50.1MB)
+         ↻ إعادة 104 مقطع ناقص (جولة 2/3)
+         ↻ إعادة 100 مقطع ناقص (جولة 3/3)
+         ↳ 76435KB 562s (136 KB/s) [52/169 seg]
+         ↻ إعادة 37 مقطع ناقص (جولة 1/3)
+         ↻ إعادة 33 مقطع ناقص (جولة 2/3)
+         ↻ إعادة 29 مقطع ناقص (جولة 3/3)
+         ↳ 100714KB 615s (164 KB/s) [69/169 seg]
+      ⚠️ نجح 69/169 فقط (<50%) — تخطٍّ
+      [yt-dlp]
+      ⚠️ yt-dlp: 
+[download] Got error: HTTP Error 503: Service Unavailable. Giving up after 5 retries
+ERROR: 
+[download] Got error: HTTP Error 503: Service Unavailable. Giving up after 5 retries
+ERROR: cannot access local variable 'err' where it is not associated with a value
+      [ffmpeg-hls]
+      ⚠️ ffmpeg: Command '['ffmpeg', '-nostdin', '-hide_banner', '-loglevel', 'warning', '-protocol_whitelist', 'file
+      [yt-dlp]
+      ⚠️ yt-dlp: ERROR: Unsupported URL: https://mp5.okhd.site/embed-akmbmdmfivfy.html
+   ▶️  [2/2] mp5.okhd.site · ytdlp/ytdlp
+      [yt-dlp]
+      ⚠️ yt-dlp: ERROR: Unsupported URL: https://mp5.okhd.site/embed-akmbmdmfivfy.html
+      [ffmpeg-hls]
+      ⚠️ ffmpeg: Error opening input files: Invalid data found when processing input
+      [yt-dlp]
+      ⚠️ yt-dlp: ERROR: Unsupported URL: https://mp5.okhd.site/embed-akmbmdmfivfy.html
+      📋 61 مقطع — فحص أول مقطع...
+      ⛔ الملف منتهٍ/محذوف على السيرفر (404) — تخطٍّ
+   ❌ فشلت كل المرشّحات (2)
+    ⚠️ فشل
+   ⚠️ حلقة 136: فشل تنزيل — تخطٍّ

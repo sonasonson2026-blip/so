@@ -12457,6 +12457,11 @@
       "reason": "download_failed",
       "at": "2026-11-23T18:39:44.285793+00:00",
       "err": "timeout>900s"
+    },
+    {
+      "episode": 136,
+      "reason": "download_failed",
+      "at": "2026-12-27T22:21:30.804370+00:00"
     }
   ],
   "الصندوق": [
