@@ -10,18 +10,18 @@
       "extract": [
         "dean"
       ],
-      "extract_updated": "2026-12-27T21:17:48Z",
+      "extract_updated": "2026-12-27T21:22:30Z",
       "impersonation": "safari17_0",
       "kind": "ytdlp",
-      "last_ok": "2026-12-27T21:18:18Z",
+      "last_ok": "2026-12-27T21:22:52Z",
       "result": {
-        "fail": 257,
-        "ok": 1022
+        "fail": 258,
+        "ok": 1023
       },
       "stats": {
         "ytdlp": {
           "avg_sec": 2.45,
-          "fail": 257,
+          "fail": 258,
           "last_ok": "2026-11-04T02:34:29Z",
           "ok": 1
         }
@@ -1782,13 +1782,13 @@
       ],
       "impersonation": "safari17_0",
       "kind": "m3u8",
-      "last_ok": "2026-12-27T21:18:18Z",
+      "last_ok": "2026-12-27T21:22:52Z",
       "stats": {
         "curl_segments": {
-          "avg_sec": 33.01,
+          "avg_sec": 32.98,
           "fail": 0,
-          "last_ok": "2026-12-27T21:18:18Z",
-          "ok": 597
+          "last_ok": "2026-12-27T21:22:52Z",
+          "ok": 598
         }
       }
     },
@@ -1897,13 +1897,13 @@
       ],
       "impersonation": "safari17_0",
       "kind": "m3u8",
-      "last_ok": "2026-12-05T16:00:51Z",
+      "last_ok": "2026-12-27T21:26:48Z",
       "stats": {
         "curl_segments": {
-          "avg_sec": 16.91,
+          "avg_sec": 18.92,
           "fail": 0,
-          "last_ok": "2026-12-05T16:00:51Z",
-          "ok": 50
+          "last_ok": "2026-12-27T21:26:48Z",
+          "ok": 51
         }
       }
     },
@@ -2177,13 +2177,13 @@
       "extract": [
         "dean"
       ],
-      "extract_updated": "2026-12-27T21:18:06Z",
+      "extract_updated": "2026-12-27T21:24:35Z",
       "impersonation": "safari17_0",
       "kind": "ytdlp",
-      "last_ok": "2026-12-27T20:38:43Z",
+      "last_ok": "2026-12-27T21:26:48Z",
       "result": {
         "fail": 740,
-        "ok": 618
+        "ok": 619
       },
       "stats": {
         "curl_segments": {
@@ -3115,7 +3115,7 @@
       "extract": [
         "dean"
       ],
-      "extract_updated": "2026-12-27T21:18:11Z",
+      "extract_updated": "2026-12-27T21:22:51Z",
       "impersonation": "chrome124",
       "kind": "m3u8",
       "last_ok": "2026-12-27T21:21:03Z",
@@ -3287,6 +3287,6 @@
       }
     }
   },
-  "updated": "2026-12-27T21:21:03Z",
+  "updated": "2026-12-27T21:26:48Z",
   "version": 1
 }
