@@ -14,7 +14,7 @@
       "added_at": "2026-12-27T08:42:41+00:00",
       "num_verified": true,
       "error": "download_failed",
-      "last_try": "2026-12-27T16:33:15.916907+00:00"
+      "last_try": "2026-12-27T16:33:20.732445+00:00"
     },
     {
       "name": "الوصال",
@@ -30,7 +30,7 @@
       "added_at": "2026-12-27T08:42:41+00:00",
       "num_verified": true,
       "error": "download_failed",
-      "last_try": "2026-12-27T16:33:15.916915+00:00"
+      "last_try": "2026-12-27T16:33:20.732454+00:00"
     },
     {
       "name": "الوصال",
@@ -46,7 +46,7 @@
       "added_at": "2026-12-27T08:42:41+00:00",
       "num_verified": true,
       "error": "download_failed",
-      "last_try": "2026-12-27T16:33:15.916919+00:00"
+      "last_try": "2026-12-27T16:33:20.732457+00:00"
     },
     {
       "name": "الوصال",
@@ -62,7 +62,7 @@
       "added_at": "2026-12-27T08:42:41+00:00",
       "num_verified": true,
       "error": "download_failed",
-      "last_try": "2026-12-27T16:33:15.916923+00:00"
+      "last_try": "2026-12-27T16:33:20.732460+00:00"
     },
     {
       "name": "الوصال",
@@ -78,7 +78,7 @@
       "added_at": "2026-12-27T08:42:41+00:00",
       "num_verified": true,
       "error": "download_failed",
-      "last_try": "2026-12-27T16:33:15.916926+00:00"
+      "last_try": "2026-12-27T16:33:20.732464+00:00"
     },
     {
       "name": "الوصال",
@@ -94,7 +94,7 @@
       "added_at": "2026-12-27T08:42:41+00:00",
       "num_verified": true,
       "error": "download_failed",
-      "last_try": "2026-12-27T16:33:15.916929+00:00"
+      "last_try": "2026-12-27T16:33:20.732467+00:00"
     },
     {
       "name": "الوصال",
@@ -110,7 +110,7 @@
       "added_at": "2026-12-27T08:42:41+00:00",
       "num_verified": true,
       "error": "download_failed",
-      "last_try": "2026-12-27T16:33:15.916933+00:00"
+      "last_try": "2026-12-27T16:33:20.732471+00:00"
     },
     {
       "name": "الوصال",
@@ -122,9 +122,11 @@
       "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/wasal-s1.jpg",
       "category": "مسلسلات تركية مدبلجة",
       "source": "youtube-tabii",
-      "status": "pending",
+      "status": "failed",
       "added_at": "2026-12-27T08:42:41+00:00",
-      "num_verified": true
+      "num_verified": true,
+      "error": "download_failed",
+      "last_try": "2026-12-27T16:33:20.732474+00:00"
     },
     {
       "name": "الوصال",
@@ -136,9 +138,11 @@
       "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/wasal-s1.jpg",
       "category": "مسلسلات تركية مدبلجة",
       "source": "youtube-tabii",
-      "status": "pending",
+      "status": "failed",
       "added_at": "2026-12-27T08:42:41+00:00",
-      "num_verified": true
+      "num_verified": true,
+      "error": "download_failed",
+      "last_try": "2026-12-27T16:33:20.732476+00:00"
     },
     {
       "name": "الوصال",
@@ -2073,5 +2077,5 @@
       "requeued_at": "2026-12-27T15:48:17.355189+00:00"
     }
   ],
-  "updated_at": "2026-12-27T16:33:15.917007+00:00"
+  "updated_at": "2026-12-27T16:33:20.732548+00:00"
 }
