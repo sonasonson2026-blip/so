@@ -8,7 +8,11 @@
     "مسلسلات كورية مدبلجة",
     "مسلسلات هندية مدبلجة"
   ],
-  "active_work": null,
+  "active_work": {
+    "name": "الوصال",
+    "category": "مسلسلات تركية مدبلجة",
+    "key": "مسلسلات تركية مدبلجة||الوصال"
+  },
   "work_status": {
     "مسلسلات تركية مدبلجة||مسلسل فاطمة الموسم الاول": {
       "status": "active",
@@ -1090,7 +1094,7 @@
       "upload_fail_count": 0
     },
     "مسلسلات تركية مدبلجة||الوصال": {
-      "status": "completed",
+      "status": "active",
       "episodes": {
         "1": {
           "status": "uploaded",
@@ -1211,13 +1215,22 @@
         "30": {
           "status": "uploaded",
           "at": "2026-12-25T07:05:48+00:00"
+        },
+        "32": {
+          "status": "failed",
+          "at": "2026-12-27T16:32:38+00:00",
+          "err": "download_failed"
+        },
+        "31": {
+          "status": "uploaded",
+          "at": "2026-12-27T16:32:50+00:00"
         }
       },
       "created_at": "2026-12-21T15:10:48+00:00",
-      "updated_at": "2026-12-25T21:08:06+00:00",
-      "download_fail_count": 0,
+      "updated_at": "2026-12-27T16:32:50+00:00",
+      "download_fail_count": 1,
       "upload_fail_count": 0,
-      "last_download_fail_at": "2026-12-25T15:29:31.323226+00:00",
+      "last_download_fail_at": "2026-12-27T16:32:44.372866+00:00",
       "completed_at": "2026-12-25T21:08:18.053897+00:00"
     },
     "مسلسلات تركية مدبلجة||لعبة الحياة": {
@@ -1566,5 +1579,5 @@
   },
   "batch_size": 2,
   "paused_manual": false,
-  "updated_at": "2026-12-27T16:32:34+00:00"
+  "updated_at": "2026-12-27T16:32:50+00:00"
 }

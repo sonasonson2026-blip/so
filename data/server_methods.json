@@ -3191,17 +3191,17 @@
       ],
       "impersonation": "safari17_0",
       "kind": "ytdlp",
-      "last_ok": "2026-12-25T21:07:59Z",
+      "last_ok": "2026-12-27T16:32:43Z",
       "result": {
-        "fail": 31,
-        "ok": 29
+        "fail": 32,
+        "ok": 30
       },
       "stats": {
         "ytdlp": {
-          "avg_sec": 11.28,
-          "fail": 31,
-          "last_ok": "2026-12-25T21:07:59Z",
-          "ok": 29
+          "avg_sec": 11.16,
+          "fail": 32,
+          "last_ok": "2026-12-27T16:32:43Z",
+          "ok": 30
         }
       }
     },
@@ -3287,6 +3287,6 @@
       }
     }
   },
-  "updated": "2026-12-27T16:31:33Z",
+  "updated": "2026-12-27T16:32:43Z",
   "version": 1
 }

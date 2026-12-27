@@ -2,20 +2,6 @@
   "items": [
     {
       "name": "الوصال",
-      "num": 31,
-      "url": "https://www.youtube.com/watch?v=f2UERzdXVj0",
-      "urls": [
-        "https://www.youtube.com/watch?v=f2UERzdXVj0"
-      ],
-      "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/wasal-s1.jpg",
-      "category": "مسلسلات تركية مدبلجة",
-      "source": "youtube-tabii",
-      "status": "pending",
-      "added_at": "2026-12-27T08:42:41+00:00",
-      "num_verified": true
-    },
-    {
-      "name": "الوصال",
       "num": 32,
       "url": "https://www.youtube.com/watch?v=tk9EjYbi9HQ",
       "urls": [
@@ -24,9 +10,11 @@
       "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/wasal-s1.jpg",
       "category": "مسلسلات تركية مدبلجة",
       "source": "youtube-tabii",
-      "status": "pending",
+      "status": "failed",
       "added_at": "2026-12-27T08:42:41+00:00",
-      "num_verified": true
+      "num_verified": true,
+      "error": "download_failed",
+      "last_try": "2026-12-27T16:32:58.844453+00:00"
     },
     {
       "name": "الوصال",
@@ -2073,5 +2061,5 @@
       "requeued_at": "2026-12-27T15:48:17.355189+00:00"
     }
   ],
-  "updated_at": "2026-12-27T16:32:34.072969+00:00"
+  "updated_at": "2026-12-27T16:32:58.844606+00:00"
 }
