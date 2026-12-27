@@ -1883,15 +1883,23 @@
         "67": {
           "status": "uploaded",
           "at": "2026-12-27T21:17:36+00:00"
+        },
+        "69": {
+          "status": "downloaded",
+          "at": "2026-12-27T21:19:02+00:00"
+        },
+        "68": {
+          "status": "uploaded",
+          "at": "2026-12-27T21:21:54+00:00"
         }
       },
       "created_at": "2026-12-27T17:21:43+00:00",
-      "updated_at": "2026-12-27T21:17:36+00:00",
+      "updated_at": "2026-12-27T21:21:54+00:00",
       "download_fail_count": 0,
       "upload_fail_count": 0
     }
   },
   "batch_size": 2,
   "paused_manual": false,
-  "updated_at": "2026-12-27T21:17:44+00:00"
+  "updated_at": "2026-12-27T21:21:54+00:00"
 }

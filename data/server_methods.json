@@ -10,18 +10,18 @@
       "extract": [
         "dean"
       ],
-      "extract_updated": "2026-12-27T21:13:48Z",
+      "extract_updated": "2026-12-27T21:17:48Z",
       "impersonation": "safari17_0",
       "kind": "ytdlp",
-      "last_ok": "2026-12-27T21:15:59Z",
+      "last_ok": "2026-12-27T21:18:18Z",
       "result": {
-        "fail": 256,
-        "ok": 1021
+        "fail": 257,
+        "ok": 1022
       },
       "stats": {
         "ytdlp": {
           "avg_sec": 2.45,
-          "fail": 256,
+          "fail": 257,
           "last_ok": "2026-11-04T02:34:29Z",
           "ok": 1
         }
@@ -1782,13 +1782,13 @@
       ],
       "impersonation": "safari17_0",
       "kind": "m3u8",
-      "last_ok": "2026-12-27T21:15:59Z",
+      "last_ok": "2026-12-27T21:18:18Z",
       "stats": {
         "curl_segments": {
-          "avg_sec": 33.05,
+          "avg_sec": 33.01,
           "fail": 0,
-          "last_ok": "2026-12-27T21:15:59Z",
-          "ok": 596
+          "last_ok": "2026-12-27T21:18:18Z",
+          "ok": 597
         }
       }
     },
@@ -2177,12 +2177,12 @@
       "extract": [
         "dean"
       ],
-      "extract_updated": "2026-12-27T21:15:07Z",
+      "extract_updated": "2026-12-27T21:18:06Z",
       "impersonation": "safari17_0",
-      "kind": "m3u8",
+      "kind": "ytdlp",
       "last_ok": "2026-12-27T20:38:43Z",
       "result": {
-        "fail": 739,
+        "fail": 740,
         "ok": 618
       },
       "stats": {
@@ -2198,7 +2198,7 @@
         },
         "ytdlp": {
           "avg_sec": 3.85,
-          "fail": 786,
+          "fail": 787,
           "last_ok": "2026-11-05T12:49:23Z",
           "ok": 1
         }
@@ -3003,13 +3003,13 @@
       ],
       "impersonation": "safari17_0",
       "kind": "m3u8",
-      "last_ok": "2026-12-03T15:57:06Z",
+      "last_ok": "2026-12-27T21:21:03Z",
       "stats": {
         "curl_segments": {
-          "avg_sec": 16.19,
+          "avg_sec": 16.3,
           "fail": 0,
-          "last_ok": "2026-12-03T15:57:06Z",
-          "ok": 104
+          "last_ok": "2026-12-27T21:21:03Z",
+          "ok": 105
         }
       }
     },
@@ -3115,13 +3115,13 @@
       "extract": [
         "dean"
       ],
-      "extract_updated": "2026-12-27T21:13:53Z",
+      "extract_updated": "2026-12-27T21:18:11Z",
       "impersonation": "chrome124",
       "kind": "m3u8",
-      "last_ok": "2026-12-25T22:05:51Z",
+      "last_ok": "2026-12-27T21:21:03Z",
       "result": {
         "fail": 700,
-        "ok": 370
+        "ok": 371
       },
       "stats": {
         "curl_segments": {
@@ -3287,6 +3287,6 @@
       }
     }
   },
-  "updated": "2026-12-27T21:15:59Z",
+  "updated": "2026-12-27T21:21:03Z",
   "version": 1
 }
