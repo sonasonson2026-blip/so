@@ -1096,7 +1096,12 @@ def _ytdlp_simple(url, out_path, referer, cookies=""):
         ]
 
     last_err = ""
-    for extra, to in variants:
+    for _vi, (extra, to) in enumerate(variants):
+        if _is_yt:
+            # يوتيوب يفرض فحص "Sign in to confirm you're not a bot" عند
+            # تتابع الطلبات من نفس IP خلال ثوانٍ (WARP). تهدئة صغيرة بين
+            # المحاولات ترفع نسبة نجاح الدفعات المتتالية دون تعطيل المسار.
+            time.sleep(4 if _vi == 0 else 6)
         try:
             os.remove(out_path)
         except Exception:
