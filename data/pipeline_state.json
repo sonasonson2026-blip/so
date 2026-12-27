@@ -1224,13 +1224,23 @@
         "31": {
           "status": "uploaded",
           "at": "2026-12-27T16:32:50+00:00"
+        },
+        "34": {
+          "status": "failed",
+          "at": "2026-12-27T16:33:05+00:00",
+          "err": "download_failed"
+        },
+        "33": {
+          "status": "failed",
+          "at": "2026-12-27T16:33:05+00:00",
+          "err": "download_failed"
         }
       },
       "created_at": "2026-12-21T15:10:48+00:00",
-      "updated_at": "2026-12-27T16:32:50+00:00",
-      "download_fail_count": 1,
+      "updated_at": "2026-12-27T16:33:05+00:00",
+      "download_fail_count": 3,
       "upload_fail_count": 0,
-      "last_download_fail_at": "2026-12-27T16:32:44.372866+00:00",
+      "last_download_fail_at": "2026-12-27T16:33:05.232939+00:00",
       "completed_at": "2026-12-25T21:08:18.053897+00:00"
     },
     "مسلسلات تركية مدبلجة||لعبة الحياة": {
@@ -1579,5 +1589,5 @@
   },
   "batch_size": 2,
   "paused_manual": false,
-  "updated_at": "2026-12-27T16:33:00+00:00"
+  "updated_at": "2026-12-27T16:33:05+00:00"
 }

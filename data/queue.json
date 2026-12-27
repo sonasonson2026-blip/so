@@ -14,7 +14,7 @@
       "added_at": "2026-12-27T08:42:41+00:00",
       "num_verified": true,
       "error": "download_failed",
-      "last_try": "2026-12-27T16:33:00.605599+00:00"
+      "last_try": "2026-12-27T16:33:05.234643+00:00"
     },
     {
       "name": "الوصال",
@@ -26,9 +26,11 @@
       "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/wasal-s1.jpg",
       "category": "مسلسلات تركية مدبلجة",
       "source": "youtube-tabii",
-      "status": "pending",
+      "status": "failed",
       "added_at": "2026-12-27T08:42:41+00:00",
-      "num_verified": true
+      "num_verified": true,
+      "error": "download_failed",
+      "last_try": "2026-12-27T16:33:05.234652+00:00"
     },
     {
       "name": "الوصال",
@@ -40,9 +42,11 @@
       "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/wasal-s1.jpg",
       "category": "مسلسلات تركية مدبلجة",
       "source": "youtube-tabii",
-      "status": "pending",
+      "status": "failed",
       "added_at": "2026-12-27T08:42:41+00:00",
-      "num_verified": true
+      "num_verified": true,
+      "error": "download_failed",
+      "last_try": "2026-12-27T16:33:05.234657+00:00"
     },
     {
       "name": "الوصال",
@@ -2061,5 +2065,5 @@
       "requeued_at": "2026-12-27T15:48:17.355189+00:00"
     }
   ],
-  "updated_at": "2026-12-27T16:33:00.605749+00:00"
+  "updated_at": "2026-12-27T16:33:05.234785+00:00"
 }
