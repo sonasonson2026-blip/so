@@ -1,5 +1,5 @@
 {
-  "category_cursor": 1,
+  "category_cursor": 5,
   "category_order": [
     "مسلسلات تركية مدبلجة",
     "مسلسلات عربية",
@@ -8,7 +8,11 @@
     "مسلسلات كورية مدبلجة",
     "مسلسلات هندية مدبلجة"
   ],
-  "active_work": null,
+  "active_work": {
+    "name": "جودا أكبر",
+    "category": "مسلسلات هندية مدبلجة",
+    "key": "مسلسلات هندية مدبلجة||جودا أكبر"
+  },
   "work_status": {
     "مسلسلات تركية مدبلجة||مسلسل فاطمة الموسم الاول": {
       "status": "active",
@@ -1420,9 +1424,25 @@
       "download_fail_count": 0,
       "upload_fail_count": 0,
       "completed_at": "2026-12-26T20:09:13.471062+00:00"
+    },
+    "مسلسلات هندية مدبلجة||جودا أكبر": {
+      "status": "active",
+      "episodes": {
+        "34": {
+          "status": "downloaded",
+          "at": "2026-12-27T15:49:23+00:00"
+        },
+        "32": {
+          "status": "uploaded",
+          "at": "2026-12-27T15:50:10+00:00"
+        }
+      },
+      "created_at": "2026-12-27T15:49:23+00:00",
+      "updated_at": "2026-12-27T15:50:10+00:00",
+      "download_fail_count": 0
     }
   },
   "batch_size": 2,
   "paused_manual": false,
-  "updated_at": "2026-12-27T15:07:02+00:00"
+  "updated_at": "2026-12-27T15:50:10+00:00"
 }
