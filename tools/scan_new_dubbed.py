@@ -32,6 +32,24 @@ def norm(s):
 
 
 ALIASES = {norm(k): norm(v) for k, v in REG["aliases"].items()}
+
+# ★ تطبيع موحّد (names.norm) يحوّل الترتيب العربي «الموسم الثاني» → s2
+#   ويمنع اعتبار اسم بديل لعمل موجود «عملًا جديدًا» (سبب تكرار حب للايجار).
+try:
+    import names as _names
+except Exception:  # pragma: no cover
+    _names = None
+
+
+def canon_norm(s):
+    return (_names.norm(s) if _names is not None else norm(s))
+
+
+LOCKED_CANON = {canon_norm(v["name"]): v for v in LOCKED.values()}
+ALIASES_CANON = {canon_norm(k): canon_norm(v) for k, v in REG["aliases"].items()}
+KNOWN_CANON = {canon_norm(k) for k in REG.get("known_new_works", {})}
+KNOWN_ALIAS_CANON = set(ALIASES_CANON.values()) | KNOWN_CANON
+
 BLOCK = ("مترجم", "مترجمه", "ترجمة", "ترجمه", "motrgma", "subtitled")
 DUB = ("مدبلج", "مدبلجه", "مدبلجة", "modblaj", "modblag", "modblga", "dubbed")
 
@@ -264,8 +282,18 @@ def main():
     alias_keys = {norm(v): k for k, v in REG["aliases"].items()}
     existing, confirmed_new, likely, hold = [], [], [], []
     for nn, w in merged.items():
+        cnn = canon_norm(w["name"])
+        cnn_target = ALIASES_CANON.get(cnn, "")
         canon = (LOCKED.get(nn) or LOCKED.get(alias_keys.get(nn, "")) or
-                 LOCKED.get(ALIASES.get(nn, "")))
+                 LOCKED.get(ALIASES.get(nn, "")) or
+                 LOCKED_CANON.get(cnn) or LOCKED_CANON.get(cnn_target))
+        # ★ حتى لو لم يكن الاسم في locked: أي اسم يطابق أسماء مستعارة/أعمال
+        #   مسجّلة مسبقًا بالتطبيع الموحّد يُعدّ موجودًا ولا يُقترح كعمل جديد.
+        if canon is None and (cnn in KNOWN_ALIAS_CANON or
+                              cnn_target in KNOWN_ALIAS_CANON or
+                              nn in ALIASES or nn in alias_keys.values()):
+            canon = (LOCKED_CANON.get(cnn_target) or LOCKED_CANON.get(cnn) or
+                     {"name": w["name"], "category": "مسلسلات تركية مدبلجة"})
         if canon:
             existing.append({"name": w["name"], "canonical": canon["name"],
                              "category": canon["category"],
