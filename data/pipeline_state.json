@@ -1555,15 +1555,19 @@
         "71": {
           "status": "uploaded",
           "at": "2026-12-27T16:30:47+00:00"
+        },
+        "73": {
+          "status": "uploaded",
+          "at": "2026-12-27T16:32:21+00:00"
         }
       },
       "created_at": "2026-12-27T15:49:23+00:00",
-      "updated_at": "2026-12-27T16:31:06+00:00",
+      "updated_at": "2026-12-27T16:32:21+00:00",
       "download_fail_count": 0,
       "upload_fail_count": 0
     }
   },
   "batch_size": 2,
   "paused_manual": false,
-  "updated_at": "2026-12-27T16:31:16+00:00"
+  "updated_at": "2026-12-27T16:32:21+00:00"
 }
