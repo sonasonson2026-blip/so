@@ -696,20 +696,6 @@
     },
     {
       "name": "جودا أكبر",
-      "num": 72,
-      "url": "https://yam.ahwaktv.net/watch.php?vid=df04d0884",
-      "urls": [
-        "https://yam.ahwaktv.net/watch.php?vid=df04d0884"
-      ],
-      "poster": "",
-      "category": "مسلسلات هندية مدبلجة",
-      "source": "yam-dubbed",
-      "status": "downloading",
-      "added_at": "2026-12-27T15:42:03+00:00",
-      "num_verified": true
-    },
-    {
-      "name": "جودا أكبر",
       "num": 73,
       "url": "https://yam.ahwaktv.net/watch.php?vid=62ae10a65",
       "urls": [
@@ -2101,5 +2087,5 @@
       "requeued_at": "2026-12-27T15:48:17.355189+00:00"
     }
   ],
-  "updated_at": "2026-12-27T16:30:57.252843+00:00"
+  "updated_at": "2026-12-27T16:31:14.931630+00:00"
 }
