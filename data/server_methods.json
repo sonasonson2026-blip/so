@@ -614,6 +614,9 @@
     "laroza.buzz": {
       "impersonation": "safari17_0"
     },
+    "laroza0.website": {
+      "impersonation": "safari17_0"
+    },
     "laroza1.bond": {
       "impersonation": "safari17_0"
     },
@@ -750,13 +753,13 @@
       "extract": [
         "dean"
       ],
-      "extract_updated": "2026-12-20T08:33:21Z",
+      "extract_updated": "2026-12-27T21:31:11Z",
       "impersonation": "safari17_0",
       "kind": "m3u8",
-      "last_ok": "2026-12-20T08:35:20Z",
+      "last_ok": "2026-12-27T21:31:41Z",
       "result": {
         "fail": 219,
-        "ok": 346
+        "ok": 348
       },
       "stats": {
         "curl_segments": {
@@ -2128,13 +2131,13 @@
       ],
       "impersonation": "safari17_0",
       "kind": "m3u8",
-      "last_ok": "2026-12-12T00:58:54Z",
+      "last_ok": "2026-12-27T21:31:41Z",
       "stats": {
         "curl_segments": {
-          "avg_sec": 8.55,
+          "avg_sec": 13.82,
           "fail": 0,
-          "last_ok": "2026-12-12T00:58:54Z",
-          "ok": 5
+          "last_ok": "2026-12-27T21:31:41Z",
+          "ok": 7
         }
       }
     },
@@ -3287,6 +3290,6 @@
       }
     }
   },
-  "updated": "2026-12-27T21:29:39Z",
+  "updated": "2026-12-27T21:31:41Z",
   "version": 1
 }
