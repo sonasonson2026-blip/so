@@ -14,21 +14,7 @@
       "added_at": "2026-12-27T15:42:03+00:00",
       "num_verified": true,
       "error": "download_failed",
-      "last_try": "2026-12-27T22:56:04.664883+00:00"
-    },
-    {
-      "name": "مازلت في 17",
-      "num": 151,
-      "url": "https://laroza0.website/video.php?vid=9c440b893",
-      "urls": [
-        "https://laroza0.website/video.php?vid=9c440b893"
-      ],
-      "poster": "",
-      "category": "مسلسلات تركية مدبلجة",
-      "source": "larooza-dubbed",
-      "status": "pending",
-      "added_at": "2026-12-27T15:42:03+00:00",
-      "num_verified": false
+      "last_try": "2026-12-27T23:00:48.613520+00:00"
     },
     {
       "name": "احتمال حب",
@@ -773,5 +759,5 @@
       "num_verified": true
     }
   ],
-  "updated_at": "2026-12-27T22:56:04.664977+00:00"
+  "updated_at": "2026-12-27T23:00:48.613613+00:00"
 }

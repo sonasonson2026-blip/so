@@ -216,7 +216,7 @@
       ],
       "impersonation": "safari17_0",
       "kind": "m3u8",
-      "last_ok": "2026-12-27T22:54:28Z",
+      "last_ok": "2026-12-27T22:59:34Z",
       "stats": {
         "curl_segments": {
           "avg_sec": 21.04,
@@ -225,10 +225,10 @@
           "ok": 3
         },
         "ffmpeg": {
-          "avg_sec": 242.99,
+          "avg_sec": 242.28,
           "fail": 0,
-          "last_ok": "2026-12-27T22:54:28Z",
-          "ok": 55
+          "last_ok": "2026-12-27T22:59:34Z",
+          "ok": 56
         },
         "ytdlp": {
           "avg_sec": 0.0,
@@ -753,13 +753,13 @@
       "extract": [
         "dean"
       ],
-      "extract_updated": "2026-12-27T22:51:02Z",
+      "extract_updated": "2026-12-27T22:56:09Z",
       "impersonation": "safari17_0",
       "kind": "m3u8",
-      "last_ok": "2026-12-27T22:54:28Z",
+      "last_ok": "2026-12-27T22:59:34Z",
       "result": {
         "fail": 221,
-        "ok": 373
+        "ok": 374
       },
       "stats": {
         "curl_segments": {
@@ -3290,6 +3290,6 @@
       }
     }
   },
-  "updated": "2026-12-27T22:54:28Z",
+  "updated": "2026-12-27T22:59:34Z",
   "version": 1
 }
