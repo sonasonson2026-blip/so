@@ -14,21 +14,7 @@
       "added_at": "2026-12-27T15:42:03+00:00",
       "num_verified": true,
       "error": "download_failed",
-      "last_try": "2026-12-27T22:55:43.569544+00:00"
-    },
-    {
-      "name": "مازلت في 17",
-      "num": 150,
-      "url": "https://laroza0.website/video.php?vid=5502c9532",
-      "urls": [
-        "https://laroza0.website/video.php?vid=5502c9532"
-      ],
-      "poster": "",
-      "category": "مسلسلات تركية مدبلجة",
-      "source": "larooza-dubbed",
-      "status": "downloading",
-      "added_at": "2026-12-27T15:42:03+00:00",
-      "num_verified": true
+      "last_try": "2026-12-27T22:56:02.937801+00:00"
     },
     {
       "name": "مازلت في 17",
@@ -787,5 +773,5 @@
       "num_verified": true
     }
   ],
-  "updated_at": "2026-12-27T22:55:43.569636+00:00"
+  "updated_at": "2026-12-27T22:56:02.937897+00:00"
 }
