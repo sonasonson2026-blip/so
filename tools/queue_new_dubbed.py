@@ -34,7 +34,6 @@ WAVE = [
     ("محكوم", "tr-mahkum-yam.jpg", 6),
     ("الصيف الأخير", "tr-alsayf-alakhir-yam.jpg", 6),
     ("امرأة الموسم الثالث", "tr-amraa-mawsam-3-yam.jpg", 6),
-    ("حب للايجار الموسم الثاني", "tr-hub-lilijar-mawsam-2-yam.jpg", 6),
 ]
 TOKEN = os.environ.get("APP_REPO_PAT", "").strip()
 
@@ -82,9 +81,16 @@ def main():
     from sources import yam
     reg = json.load(open(REG_PATH, encoding="utf-8"))
     known = reg.setdefault("known_new_works", {})
+    locked = reg.get("locked", {})
+    aliases = {norm(k): norm(v) for k, v in reg.get("aliases", {}).items()}
     items = []
     now = time.strftime("%Y-%m-%dT%H:%M:%S+00:00", time.gmtime())
     for name, fname, count in WAVE:
+        nk = norm(name)
+        # ★ منع إضافة أي عمل موجود بالفعل في الكتالوج أو مرتبط باسم مستعار
+        if nk in locked or nk in aliases or aliases.get(nk) in locked or nk in known:
+            print(f"  ⏭️  {name}: موجود مسبقًا في الكتالوج/السجل — تخطي", flush=True)
+            continue
         s = yam.search_series(name, 0.72)
         if not s or not s.get("dubbed"):
             raise RuntimeError(f"{name}: لم يُؤكَّد أنه مدبلج")
