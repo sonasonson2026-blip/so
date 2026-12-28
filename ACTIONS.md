@@ -47,7 +47,8 @@
 - حالة المصادر عند آخر فحص (2026-12-25): `yam` / `larooza` / `cima4u` / `egybest` / `youtube-tabii` تعمل؛ `u3seq` معطّل (يعيد توجيه إلى `wwv.3seq.*` غير موجود DNS)، و`shahid4u` لا يُرجع أعمالًا.
 
 ## البث وجدول العمل
-- البث يعمل على Bot-Hosting: `https://e6nz0lzy9p.apps.bot-hosting.cloud` (اسم مألوف: `https://shoof-stream.apps.bot-hosting.cloud`)؛ `stream_config.json` في `shoof-apk` و`docs/config.js` يشيران إليه، و`/health` يُظهر `mtproto_connected: true`، و`/stream` يُرجع `206 video/mp4` مع Range. رابط Railway القديم متوقّف (`Application not found`).
+- البث يعمل على Bot-Hosting بالاسم المألوف الثابت `https://shoof-stream.apps.bot-hosting.cloud`؛ `stream_config.json` في `shoof-apk` و`docs/config.js` يشيران إليه، و`/health` يُظهر `mtproto_connected: true`، و`/stream` يُرجع `206 video/mp4` مع Range. رابط Railway القديم متوقّف (`Application not found`).
+- التجديد التلقائي: مهمة مجدولة كل 20 دقيقة تفحص `/health`، ثم تعيد تشغيل النشر أو تعيد بناءه بالكامل (نفس الـslug) عند الانقطاع، وتحوّل `stream_config.json` إلى احتياطي Hugging Face إن تفعّل وتعذّر إصلاح الأساسي. لا تتطلب إصدار APK جديد.
 - جدول دورات التنزيل: `0 */8 * * *` (00:00 / 08:00 / 16:00 UTC = 02:00 / 10:00 / 18:00 بتوقيت مصر شتاءً)، مدة قصوى 180 دقيقة لكل دورة، وتُزامَن الكتالوج تلقائيًا بعد كل دورة. لا يوجد تجديد/إعادة تشغيل مجدولة للسكربت من جانبنا (يُقرأ من `main` في كل دورة)، ولا موعد انتهاء معروف لبث Railway من هذا المستودع.
 
 ## ملاحظات
