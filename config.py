@@ -101,7 +101,7 @@ class Config:
     # ★ الافتراضي كان خدمة محذوفة (auto-production-08b0 ⇒ 404)، فتكتب
     #   السكربتات القديمة config.js بعنوان ميت. الافتراضي الآن خادم البث الحيّ.
     API_BASE = os.environ.get(
-        "API_BASE", "https://stream2-production-05388869.up.railway.app"
+        "API_BASE", "https://e6nz0lzy9p.apps.bot-hosting.cloud"
     ).rstrip("/")
     AUTO_BUILD = os.environ.get("AUTO_BUILD", "true").lower() == "true"
     CHECK_INTERVAL = int(os.environ.get("CHECK_INTERVAL", "3600"))
