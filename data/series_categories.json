@@ -1,7 +1,7 @@
 {
   "_note": "سجل تصنيفات شوف المرجعي: يُطبَّق بقوة عند كل مزامنة، ويمنع إضافة أي عمل جديد قبل تسجيل تصنيفه هنا.",
   "version": 1,
-  "updated_at": "2026-12-27T12:03:40Z",
+  "updated_at": "2026-12-28T00:22:16+00:00",
   "categories": [
     "مسلسلات عربية",
     "مسلسلات تركية مدبلجة",
@@ -791,6 +791,216 @@
       "name": "امرأة الموسم الثالث",
       "category": "مسلسلات تركية مدبلجة",
       "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/tr-amraa-mawsam-3-yam.jpg",
+      "is_movie": false,
+      "source": "yam-dubbed"
+    },
+    "عطرالامس": {
+      "name": "عطر الأمس",
+      "category": "مسلسلات تركية مدبلجة",
+      "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/tr-new-b1-01-yam.jpg",
+      "is_movie": false,
+      "source": "yam-dubbed"
+    },
+    "اسراراللولو": {
+      "name": "اسرار اللؤلؤ",
+      "category": "مسلسلات تركية مدبلجة",
+      "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/tr-new-b1-02-yam.jpg",
+      "is_movie": false,
+      "source": "yam-dubbed"
+    },
+    "الجيلs3": {
+      "name": "الجيل الثالث",
+      "category": "مسلسلات تركية مدبلجة",
+      "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/tr-new-b1-03-yam.jpg",
+      "is_movie": false,
+      "source": "yam-dubbed"
+    },
+    "العشقالاسودs2": {
+      "name": "العشق الاسود الجزء الثاني",
+      "category": "مسلسلات تركية مدبلجة",
+      "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/tr-new-b1-04-yam.jpg",
+      "is_movie": false,
+      "source": "yam-dubbed"
+    },
+    "فضيلهوبناتهاs1": {
+      "name": "فضيلة وبناتها الجزء الاول",
+      "category": "مسلسلات تركية مدبلجة",
+      "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/tr-new-b1-05-yam.jpg",
+      "is_movie": false,
+      "source": "yam-dubbed"
+    },
+    "اسطنبولالظالمه": {
+      "name": "اسطنبول الظالمة",
+      "category": "مسلسلات تركية مدبلجة",
+      "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/tr-new-b1-06-yam.jpg",
+      "is_movie": false,
+      "source": "yam-dubbed"
+    },
+    "الرجلالخطا": {
+      "name": "الرجل الخطا",
+      "category": "مسلسلات تركية مدبلجة",
+      "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/tr-new-b1-07-yam.jpg",
+      "is_movie": false,
+      "source": "yam-dubbed"
+    },
+    "الثناييالعظيم": {
+      "name": "الثنائي العظيم",
+      "category": "مسلسلات تركية مدبلجة",
+      "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/tr-new-b1-08-yam.jpg",
+      "is_movie": false,
+      "source": "yam-dubbed"
+    },
+    "سيدهالقريه": {
+      "name": "سيدة القرية",
+      "category": "مسلسلات تركية مدبلجة",
+      "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/tr-new-b1-09-yam.jpg",
+      "is_movie": false,
+      "source": "yam-dubbed"
+    },
+    "ابيوعايلته": {
+      "name": "أبي وعائلته",
+      "category": "مسلسلات تركية مدبلجة",
+      "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/tr-new-b1-10-yam.jpg",
+      "is_movie": false,
+      "source": "yam-dubbed"
+    },
+    "حكايهخياليه": {
+      "name": "حكاية خيالية",
+      "category": "مسلسلات تركية مدبلجة",
+      "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/tr-new-b1-11-yam.jpg",
+      "is_movie": false,
+      "source": "yam-dubbed"
+    },
+    "دموعجناتs4": {
+      "name": "دموع جنات الموسم الرابع",
+      "category": "مسلسلات تركية مدبلجة",
+      "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/tr-new-b1-12-yam.jpg",
+      "is_movie": false,
+      "source": "yam-dubbed"
+    },
+    "زمهرير": {
+      "name": "زمهرير",
+      "category": "مسلسلات تركية مدبلجة",
+      "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/tr-new-b1-13-yam.jpg",
+      "is_movie": false,
+      "source": "yam-dubbed"
+    },
+    "الطيبه": {
+      "name": "الطيبة",
+      "category": "مسلسلات تركية مدبلجة",
+      "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/tr-new-b1-14-yam.jpg",
+      "is_movie": false,
+      "source": "yam-dubbed"
+    },
+    "فندقالاحلام": {
+      "name": "فندق الاحلام",
+      "category": "مسلسلات تركية مدبلجة",
+      "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/tr-new-b1-15-yam.jpg",
+      "is_movie": false,
+      "source": "yam-dubbed"
+    },
+    "الدخيلs2": {
+      "name": "الدخيل الجزء الثاني",
+      "category": "مسلسلات تركية مدبلجة",
+      "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/tr-new-b1-16-yam.jpg",
+      "is_movie": false,
+      "source": "yam-dubbed"
+    },
+    "الفخ": {
+      "name": "الفخ",
+      "category": "مسلسلات تركية مدبلجة",
+      "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/tr-new-b1-17-yam.jpg",
+      "is_movie": false,
+      "source": "yam-dubbed"
+    },
+    "الحقيقهالغايبه": {
+      "name": "الحقيقة الغائبة",
+      "category": "مسلسلات تركية مدبلجة",
+      "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/tr-new-b1-18-yam.jpg",
+      "is_movie": false,
+      "source": "yam-dubbed"
+    },
+    "ارضالعثمانيين": {
+      "name": "أرض العثمانيين",
+      "category": "مسلسلات تركية مدبلجة",
+      "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/tr-new-b1-19-yam.jpg",
+      "is_movie": false,
+      "source": "yam-dubbed"
+    },
+    "الحبالمستحيل": {
+      "name": "الحب المستحيل",
+      "category": "مسلسلات تركية مدبلجة",
+      "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/tr-new-b1-20-yam.jpg",
+      "is_movie": false,
+      "source": "yam-dubbed"
+    },
+    "دموعجناتs3": {
+      "name": "دموع جنات الموسم الثالث",
+      "category": "مسلسلات تركية مدبلجة",
+      "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/tr-new-b1-21-yam.jpg",
+      "is_movie": false,
+      "source": "yam-dubbed"
+    },
+    "الموسساورهان": {
+      "name": "المؤسس أورهان",
+      "category": "مسلسلات تركية مدبلجة",
+      "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/tr-new-b1-22-yam.jpg",
+      "is_movie": false,
+      "source": "yam-dubbed"
+    },
+    "دقهقلب": {
+      "name": "دقة قلب",
+      "category": "مسلسلات تركية مدبلجة",
+      "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/tr-new-b1-23-yam.jpg",
+      "is_movie": false,
+      "source": "yam-dubbed"
+    },
+    "الحبالخفي": {
+      "name": "الحب الخفي",
+      "category": "مسلسلات تركية مدبلجة",
+      "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/tr-new-b1-24-yam.jpg",
+      "is_movie": false,
+      "source": "yam-dubbed"
+    },
+    "رسالهوداع": {
+      "name": "رسالة وداع",
+      "category": "مسلسلات تركية مدبلجة",
+      "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/tr-new-b1-25-yam.jpg",
+      "is_movie": false,
+      "source": "yam-dubbed"
+    },
+    "احلامزينب": {
+      "name": "أحلام زينب",
+      "category": "مسلسلات تركية مدبلجة",
+      "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/tr-new-b1-26-yam.jpg",
+      "is_movie": false,
+      "source": "yam-dubbed"
+    },
+    "اسقفزجاجيه": {
+      "name": "اسقف زجاجية",
+      "category": "مسلسلات تركية مدبلجة",
+      "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/tr-new-b1-27-yam.jpg",
+      "is_movie": false,
+      "source": "yam-dubbed"
+    },
+    "عندمايعشقالرجل": {
+      "name": "عندما يعشق الرجل",
+      "category": "مسلسلات تركية مدبلجة",
+      "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/tr-new-b1-28-yam.jpg",
+      "is_movie": false,
+      "source": "yam-dubbed"
+    },
+    "الحديقهالسريه": {
+      "name": "الحديقة السرية",
+      "category": "مسلسلات تركية مدبلجة",
+      "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/tr-new-b1-29-yam.jpg",
+      "is_movie": false,
+      "source": "yam-dubbed"
+    },
+    "ساعطيكسرا": {
+      "name": "ساعطيك سرا",
+      "category": "مسلسلات تركية مدبلجة",
+      "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/tr-new-b1-30-yam.jpg",
       "is_movie": false,
       "source": "yam-dubbed"
     }
